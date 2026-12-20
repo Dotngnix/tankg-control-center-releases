@@ -19,9 +19,8 @@ de comandos (`tankg list`, etc.) no se bloquea.
 
 | Versión | Estado |
 |---|---|
-| 1.12.x | Soportada (última) |
-| 1.11.1 | Versión mínima obligatoria: funciona, pero ofrece actualizar |
-| 1.11.0 | Bloqueada hasta actualizar |
+| 1.19.1 | Soportada (última) y versión mínima obligatoria |
+| 1.11.1 – 1.19.0 | Bloqueadas hasta actualizar (revisión del 2026-12-20) |
 | ≤ 1.10.2 | Sin soporte: actualizar a mano a la 1.11.0 (estas versiones no conocen el bloqueo) |
 
 ## Cómo reportar una vulnerabilidad
@@ -30,6 +29,40 @@ Escribe en privado a **camiloferrei9@gmail.com** con el asunto «Seguridad Tank-
 la plataforma y los pasos para reproducirla. Por favor, no abras un issue público. Respuesta inicial:
 7 días como máximo. El arreglo sale como actualización obligatoria cuando el riesgo lo justifica, y la
 vulnerabilidad se publica en este archivo y en las notas del release (ISO/IEC 29147).
+
+## Revisión del 2026-12-20 (corregido en 1.19.1, actualización obligatoria)
+
+Revisión de todo lo agregado desde la anterior (UltraRig, packs, presets en línea, IA avanzada). Ninguno es
+crítico; se corrigen todos y la 1.19.1 pasa a ser la versión mínima.
+
+- **1. Cuenta de GitHub renombrada (riesgo de suplantación del canal de actualizaciones).** Las apps buscaban las
+  actualizaciones por el nombre del repositorio; tras el cambio de nombre de la cuenta, quien registrara el nombre
+  antiguo podía publicar «actualizaciones» (con su propio `SHA256SUMS`). Ahora las tres apps consultan la API por el
+  **identificador numérico** del repositorio (`RELEASES_REPO_ID`), que no cambia ni se puede reutilizar. Las
+  versiones anteriores quedan bloqueadas hasta actualizar (ISO 27002 8.24 / 8.30).
+- **2. Ranura sin comprobar al restaurar una copia de UltraRig (Media).** Un `.ultrarig.json` modificado podía
+  enviar `PSAVE 9999` o `PSAVE -1` a la pedalera. Ahora cada comando que escribe en una ranura o escena
+  (`PLOAD/PSAVE/PNAME/PDEL/SNAP*`) exige un entero en rango (`ultrarig.check_slot` / `checkSlot`), y los archivos se
+  validan enteros antes de tocar nada (`read_document` / `readDocument`: formato, forma de cada preset, ranuras
+  únicas, una por preset).
+- **3. Diseños en línea con forma inesperada (Baja).** Un banco publicado con un campo de otro tipo podía dejar la
+  biblioteca de UltraRig sin abrir. Ahora se exige la forma completa (`online.design_ok` / `designOk`) y
+  `publish_presets.py` rechaza lo que las apps descartarían.
+- **4. Claves del prototipo en el catálogo del APK (Baja).** Un bloque llamado `constructor` rompía la importación;
+  ahora se busca con `Object.hasOwn`.
+- **5. `.tgpack` con tipos inesperados (Baja).** Provocaba un error no controlado; ahora es «El pack está dañado».
+- **6. Texto de la IA y de presets mostrado como HTML en el escritorio (Baja).** Ahora se muestra como texto plano o
+  escapado.
+- **7. Navegación del WebView a cualquier esquema (Baja).** Un enlace podía abrir `intent:`, `market:`, `tel:`…
+  Ahora solo salen enlaces `http(s)`, igual que `openUrl`.
+- **8. Descargas sin tamaño máximo y redirecciones a `http://` en el escritorio (Baja).** Las descargas del escritorio
+  (actualizaciones, modelos de AMP, presets en línea) pasan por `tankg/net.py`: https en cada salto y tamaño máximo;
+  Android corta las respuestas a 200 MB.
+- **9. Nombres de presets en el reporte de diagnóstico (Privacidad).** Los mensajes de error los citaban; ahora todo
+  texto entre «» se enmascara (`diag.scrub` / `scrub`).
+- **10. Enlaces de privacidad y condiciones rotos (1.19.0).** Ahora se publican en el repositorio de descargas.
+
+**Recomendación al titular:** volver a registrar el nombre de usuario antiguo de GitHub para que nadie lo ocupe.
 
 ## Revisión del 2026-11-03 (corregido en 1.11.0)
 
