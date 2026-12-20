@@ -542,13 +542,13 @@
   },
   {
    "name": "Orange Completa",
-   "desc": "Orange Rockerverb: limpio, crunch, rítmica y solo; usa la captura NAM «Orange Rockerverb 100 MkIII - Dirty - A2» (bájala primero desde «Capturas e IR»).",
+   "desc": "Orange Rockerverb: limpio, crunch, rítmica y solo; usa la captura NAM «Orange Rockerverb 100» (la app ofrece subirla desde «Capturas e IR»).",
    "presets": [
     {
      "name": "Orange Completa Limpio",
      "explanation": "Limpio brillante del Orange, con compresor y spring corto.",
      "use_capture": true,
-     "capture": "Orange Rockerverb 100 MkIII - Dirty - A2",
+     "capture": "Orange Rockerverb 100",
      "cab_ir": "",
      "amp_on": true,
      "amp_tone": {
@@ -665,7 +665,7 @@
      "name": "Orange Completa Crunch",
      "explanation": "Crunch británico con BD2 empujando el ampli.",
      "use_capture": true,
-     "capture": "Orange Rockerverb 100 MkIII - Dirty - A2",
+     "capture": "Orange Rockerverb 100",
      "cab_ir": "",
      "amp_on": true,
      "amp_tone": {
@@ -782,7 +782,7 @@
      "name": "Orange Completa Rítmica",
      "explanation": "Rítmica de rock con TS9 y room corta.",
      "use_capture": true,
-     "capture": "Orange Rockerverb 100 MkIII - Dirty - A2",
+     "capture": "Orange Rockerverb 100",
      "cab_ir": "",
      "amp_on": true,
      "amp_tone": {
@@ -899,7 +899,7 @@
      "name": "Orange Completa Solo",
      "explanation": "Solo con Klon, más medios y delay.",
      "use_capture": true,
-     "capture": "Orange Rockerverb 100 MkIII - Dirty - A2",
+     "capture": "Orange Rockerverb 100",
      "cab_ir": "",
      "amp_on": true,
      "amp_tone": {
@@ -1044,13 +1044,13 @@
   },
   {
    "name": "Mesa Completa",
-   "desc": "Mesa Dual Rectifier: limpio, crunch, rítmica y solo; usa la captura NAM «Mesa Boogie Dual Rectifier - Orange Channel - Drive» (bájala primero desde «Capturas e IR»).",
+   "desc": "Mesa Dual Rectifier: limpio, crunch, rítmica y solo; usa la captura NAM «Mesa Recto Red Boost» (la app ofrece subirla desde «Capturas e IR»).",
    "presets": [
     {
      "name": "Mesa Completa Limpio",
      "explanation": "Limpio definido con compresor suave.",
      "use_capture": true,
-     "capture": "Mesa Boogie Dual Rectifier - Orange Channel - Drive",
+     "capture": "Mesa Recto Red Boost",
      "cab_ir": "",
      "amp_on": true,
      "amp_tone": {
@@ -1167,7 +1167,7 @@
      "name": "Mesa Completa Crunch",
      "explanation": "Crunch versátil con BD2.",
      "use_capture": true,
-     "capture": "Mesa Boogie Dual Rectifier - Orange Channel - Drive",
+     "capture": "Mesa Recto Red Boost",
      "cab_ir": "",
      "amp_on": true,
      "amp_tone": {
@@ -1284,7 +1284,7 @@
      "name": "Mesa Completa Rítmica",
      "explanation": "Rítmica de metal moderno con TS9.",
      "use_capture": true,
-     "capture": "Mesa Boogie Dual Rectifier - Orange Channel - Drive",
+     "capture": "Mesa Recto Red Boost",
      "cab_ir": "",
      "amp_on": true,
      "amp_tone": {
@@ -1401,7 +1401,7 @@
      "name": "Mesa Completa Solo",
      "explanation": "Solo con Klon, delay y reverb.",
      "use_capture": true,
-     "capture": "Mesa Boogie Dual Rectifier - Orange Channel - Drive",
+     "capture": "Mesa Recto Red Boost",
      "cab_ir": "",
      "amp_on": true,
      "amp_tone": {
@@ -1546,13 +1546,13 @@
   },
   {
    "name": "Bajo Ampeg Completo",
-   "desc": "Bajo con Ampeg SVT: limpio, crunch leve, rítmica y solo; usa la captura NAM «Ampeg SVT-CL - Clean - A2» o «Ampeg SVT-VR - Classic Rock - Drive» (bájala primero desde «Capturas e IR»).",
+   "desc": "Bajo con Ampeg SVT: limpio, crunch leve, rítmica y solo; usa la captura NAM «Ampeg SVT-CL» (la app ofrece subirla desde «Capturas e IR»).",
    "presets": [
     {
      "name": "Bajo Ampeg Limpio",
      "explanation": "Bajo limpio y definido con compresor.",
      "use_capture": true,
-     "capture": "Ampeg SVT-CL - Clean - A2",
+     "capture": "Ampeg SVT-CL",
      "cab_ir": "",
      "amp_on": true,
      "amp_tone": {
@@ -1669,7 +1669,7 @@
      "name": "Bajo Ampeg Crunch",
      "explanation": "Bajo con un poco de overdrive de válvula.",
      "use_capture": true,
-     "capture": "Ampeg SVT-VR - Classic Rock - Drive",
+     "capture": "Ampeg SVT-CL",
      "cab_ir": "",
      "amp_on": true,
      "amp_tone": {
@@ -1786,7 +1786,7 @@
      "name": "Bajo Ampeg Rítmica",
      "explanation": "Rítmica de bajo con más drive.",
      "use_capture": true,
-     "capture": "Ampeg SVT-VR - Classic Rock - Drive",
+     "capture": "Ampeg SVT-CL",
      "cab_ir": "",
      "amp_on": true,
      "amp_tone": {
@@ -1903,7 +1903,7 @@
      "name": "Bajo Ampeg Solo",
      "explanation": "Solo de bajo con delay corto.",
      "use_capture": true,
-     "capture": "Ampeg SVT-VR - Classic Rock - Drive",
+     "capture": "Ampeg SVT-CL",
      "cab_ir": "",
      "amp_on": true,
      "amp_tone": {
@@ -3073,6 +3073,886 @@
      "scenes": []
     }
    ]
+  },
+  {
+   "name": "Clásica Directa",
+   "desc": "Guitarra clásica con pastilla o piezo directo a la consola o a un ampli de acústica: dos limpios y dos con modulación suave, mismo volumen en los cuatro.",
+   "presets": [
+    {
+     "name": "Clásica Natural",
+     "explanation": "Limpio natural: compresor suave, menos retumbe de graves y una sala corta.",
+     "use_capture": false,
+     "capture": "",
+     "cab_ir": "",
+     "amp_on": true,
+     "amp_tone": {
+      "volume": 0,
+      "bass": 0,
+      "mid": 0,
+      "treble": 0,
+      "presence": 0,
+      "drive": 0
+     },
+     "pre": [
+      {
+       "type": "comp",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "umbral_db",
+         "value": -26
+        },
+        {
+         "name": "ratio_x10",
+         "value": 20
+        },
+        {
+         "name": "ataque_ms",
+         "value": 15
+        },
+        {
+         "name": "release_ms",
+         "value": 200
+        },
+        {
+         "name": "nivel_db",
+         "value": 3
+        }
+       ]
+      },
+      {
+       "type": "eq",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "graves_db",
+         "value": -3
+        },
+        {
+         "name": "medios_db",
+         "value": -2
+        },
+        {
+         "name": "medios_hz",
+         "value": 400
+        },
+        {
+         "name": "agudos_db",
+         "value": 1
+        }
+       ]
+      }
+     ],
+     "post": [
+      {
+       "type": "hybrid",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "tamano_pct",
+         "value": 30
+        },
+        {
+         "name": "decay_pct",
+         "value": 35
+        },
+        {
+         "name": "mezcla_pct",
+         "value": 16
+        }
+       ]
+      }
+     ],
+     "gain_in_db": 0,
+     "gain_out_db": 0,
+     "tempo_bpm": 120,
+     "color": "#c8a165",
+     "scenes": []
+    },
+    {
+     "name": "Clásica Sala",
+     "explanation": "Limpio de concierto: el mismo tono en una sala más grande, para arpegios y piezas lentas.",
+     "use_capture": false,
+     "capture": "",
+     "cab_ir": "",
+     "amp_on": true,
+     "amp_tone": {
+      "volume": 0,
+      "bass": 0,
+      "mid": 0,
+      "treble": 0,
+      "presence": 0,
+      "drive": 0
+     },
+     "pre": [
+      {
+       "type": "comp",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "umbral_db",
+         "value": -26
+        },
+        {
+         "name": "ratio_x10",
+         "value": 20
+        },
+        {
+         "name": "ataque_ms",
+         "value": 15
+        },
+        {
+         "name": "release_ms",
+         "value": 200
+        },
+        {
+         "name": "nivel_db",
+         "value": 3
+        }
+       ]
+      },
+      {
+       "type": "eq",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "graves_db",
+         "value": -3
+        },
+        {
+         "name": "medios_db",
+         "value": -2
+        },
+        {
+         "name": "medios_hz",
+         "value": 400
+        },
+        {
+         "name": "agudos_db",
+         "value": 1
+        }
+       ]
+      }
+     ],
+     "post": [
+      {
+       "type": "reverb2",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "tamano_pct",
+         "value": 55
+        },
+        {
+         "name": "decay_pct",
+         "value": 45
+        },
+        {
+         "name": "predelay_ms",
+         "value": 20
+        },
+        {
+         "name": "mezcla_pct",
+         "value": 18
+        }
+       ]
+      }
+     ],
+     "gain_in_db": 0,
+     "gain_out_db": 0,
+     "tempo_bpm": 120,
+     "color": "#d7a86e",
+     "scenes": []
+    },
+    {
+     "name": "Clásica Chorus Suave",
+     "explanation": "El limpio natural con un chorus lento y poco profundo: más ancho, sin cambiar el volumen.",
+     "use_capture": false,
+     "capture": "",
+     "cab_ir": "",
+     "amp_on": true,
+     "amp_tone": {
+      "volume": 0,
+      "bass": 0,
+      "mid": 0,
+      "treble": 0,
+      "presence": 0,
+      "drive": 0
+     },
+     "pre": [
+      {
+       "type": "comp",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "umbral_db",
+         "value": -26
+        },
+        {
+         "name": "ratio_x10",
+         "value": 20
+        },
+        {
+         "name": "ataque_ms",
+         "value": 15
+        },
+        {
+         "name": "release_ms",
+         "value": 200
+        },
+        {
+         "name": "nivel_db",
+         "value": 3
+        }
+       ]
+      },
+      {
+       "type": "eq",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "graves_db",
+         "value": -3
+        },
+        {
+         "name": "medios_db",
+         "value": -2
+        },
+        {
+         "name": "medios_hz",
+         "value": 400
+        },
+        {
+         "name": "agudos_db",
+         "value": 1
+        }
+       ]
+      }
+     ],
+     "post": [
+      {
+       "type": "chorus",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "vel_chz",
+         "value": 50
+        },
+        {
+         "name": "prof_pct",
+         "value": 20
+        },
+        {
+         "name": "mezcla_pct",
+         "value": 25
+        },
+        {
+         "name": "lowcut_hz",
+         "value": 200
+        }
+       ]
+      },
+      {
+       "type": "hybrid",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "tamano_pct",
+         "value": 30
+        },
+        {
+         "name": "decay_pct",
+         "value": 35
+        },
+        {
+         "name": "mezcla_pct",
+         "value": 16
+        }
+       ]
+      }
+     ],
+     "gain_in_db": 0,
+     "gain_out_db": 0,
+     "tempo_bpm": 120,
+     "color": "#bcaaa4",
+     "scenes": []
+    },
+    {
+     "name": "Clásica Rotativo Lento",
+     "explanation": "Altavoz rotativo lento mezclado de fondo, sin saturar: movimiento suave para boleros y baladas.",
+     "use_capture": false,
+     "capture": "",
+     "cab_ir": "",
+     "amp_on": true,
+     "amp_tone": {
+      "volume": 0,
+      "bass": 0,
+      "mid": 0,
+      "treble": 0,
+      "presence": 0,
+      "drive": 0
+     },
+     "pre": [
+      {
+       "type": "comp",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "umbral_db",
+         "value": -26
+        },
+        {
+         "name": "ratio_x10",
+         "value": 20
+        },
+        {
+         "name": "ataque_ms",
+         "value": 15
+        },
+        {
+         "name": "release_ms",
+         "value": 200
+        },
+        {
+         "name": "nivel_db",
+         "value": 3
+        }
+       ]
+      },
+      {
+       "type": "eq",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "graves_db",
+         "value": -3
+        },
+        {
+         "name": "medios_db",
+         "value": -2
+        },
+        {
+         "name": "medios_hz",
+         "value": 400
+        },
+        {
+         "name": "agudos_db",
+         "value": 1
+        }
+       ]
+      }
+     ],
+     "post": [
+      {
+       "type": "rotary",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "velocidad",
+         "value": 0
+        },
+        {
+         "name": "drive_pct",
+         "value": 0
+        },
+        {
+         "name": "mezcla_pct",
+         "value": 30
+        }
+       ]
+      },
+      {
+       "type": "hybrid",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "tamano_pct",
+         "value": 30
+        },
+        {
+         "name": "decay_pct",
+         "value": 35
+        },
+        {
+         "name": "mezcla_pct",
+         "value": 16
+        }
+       ]
+      }
+     ],
+     "gain_in_db": 0,
+     "gain_out_db": 0,
+     "tempo_bpm": 120,
+     "color": "#a1887f",
+     "scenes": []
+    }
+   ]
+  },
+  {
+   "name": "Acústica Directa",
+   "desc": "Guitarra acústica de cuerdas de metal con pastilla o piezo directo a la consola o a un ampli de acústica: dos limpios y dos con modulación suave, mismo volumen en los cuatro.",
+   "presets": [
+    {
+     "name": "Acústica Limpia Natural",
+     "explanation": "Limpio natural: compresor suave, menos «cuac» del piezo y una sala corta.",
+     "use_capture": false,
+     "capture": "",
+     "cab_ir": "",
+     "amp_on": true,
+     "amp_tone": {
+      "volume": 0,
+      "bass": 0,
+      "mid": 0,
+      "treble": 0,
+      "presence": 0,
+      "drive": 0
+     },
+     "pre": [
+      {
+       "type": "comp",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "umbral_db",
+         "value": -28
+        },
+        {
+         "name": "ratio_x10",
+         "value": 25
+        },
+        {
+         "name": "ataque_ms",
+         "value": 10
+        },
+        {
+         "name": "release_ms",
+         "value": 180
+        },
+        {
+         "name": "nivel_db",
+         "value": 4
+        }
+       ]
+      },
+      {
+       "type": "eq",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "graves_db",
+         "value": -2
+        },
+        {
+         "name": "medios_db",
+         "value": -3
+        },
+        {
+         "name": "medios_hz",
+         "value": 1200
+        },
+        {
+         "name": "agudos_db",
+         "value": 0
+        }
+       ]
+      }
+     ],
+     "post": [
+      {
+       "type": "hybrid",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "tamano_pct",
+         "value": 25
+        },
+        {
+         "name": "decay_pct",
+         "value": 30
+        },
+        {
+         "name": "mezcla_pct",
+         "value": 14
+        }
+       ]
+      }
+     ],
+     "gain_in_db": 0,
+     "gain_out_db": 0,
+     "tempo_bpm": 120,
+     "color": "#ffb74d",
+     "scenes": []
+    },
+    {
+     "name": "Acústica Rasgueo Parejo",
+     "explanation": "Para rasguear: el mismo tono con graves más recortados y una placa corta.",
+     "use_capture": false,
+     "capture": "",
+     "cab_ir": "",
+     "amp_on": true,
+     "amp_tone": {
+      "volume": 0,
+      "bass": 0,
+      "mid": 0,
+      "treble": 0,
+      "presence": 0,
+      "drive": 0
+     },
+     "pre": [
+      {
+       "type": "comp",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "umbral_db",
+         "value": -28
+        },
+        {
+         "name": "ratio_x10",
+         "value": 25
+        },
+        {
+         "name": "ataque_ms",
+         "value": 10
+        },
+        {
+         "name": "release_ms",
+         "value": 180
+        },
+        {
+         "name": "nivel_db",
+         "value": 4
+        }
+       ]
+      },
+      {
+       "type": "eq",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "graves_db",
+         "value": -4
+        },
+        {
+         "name": "medios_db",
+         "value": -3
+        },
+        {
+         "name": "medios_hz",
+         "value": 1200
+        },
+        {
+         "name": "agudos_db",
+         "value": 1
+        }
+       ]
+      }
+     ],
+     "post": [
+      {
+       "type": "plate",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "tamano_pct",
+         "value": 40
+        },
+        {
+         "name": "decay_pct",
+         "value": 35
+        },
+        {
+         "name": "mezcla_pct",
+         "value": 14
+        }
+       ]
+      }
+     ],
+     "gain_in_db": 0,
+     "gain_out_db": 0,
+     "tempo_bpm": 120,
+     "color": "#ffa726",
+     "scenes": []
+    },
+    {
+     "name": "Acústica Chorus Suave",
+     "explanation": "El limpio natural con un chorus lento y poco profundo, para arpegios.",
+     "use_capture": false,
+     "capture": "",
+     "cab_ir": "",
+     "amp_on": true,
+     "amp_tone": {
+      "volume": 0,
+      "bass": 0,
+      "mid": 0,
+      "treble": 0,
+      "presence": 0,
+      "drive": 0
+     },
+     "pre": [
+      {
+       "type": "comp",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "umbral_db",
+         "value": -28
+        },
+        {
+         "name": "ratio_x10",
+         "value": 25
+        },
+        {
+         "name": "ataque_ms",
+         "value": 10
+        },
+        {
+         "name": "release_ms",
+         "value": 180
+        },
+        {
+         "name": "nivel_db",
+         "value": 4
+        }
+       ]
+      },
+      {
+       "type": "eq",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "graves_db",
+         "value": -2
+        },
+        {
+         "name": "medios_db",
+         "value": -3
+        },
+        {
+         "name": "medios_hz",
+         "value": 1200
+        },
+        {
+         "name": "agudos_db",
+         "value": 0
+        }
+       ]
+      }
+     ],
+     "post": [
+      {
+       "type": "chorus",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "vel_chz",
+         "value": 60
+        },
+        {
+         "name": "prof_pct",
+         "value": 20
+        },
+        {
+         "name": "mezcla_pct",
+         "value": 25
+        },
+        {
+         "name": "lowcut_hz",
+         "value": 200
+        }
+       ]
+      },
+      {
+       "type": "hybrid",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "tamano_pct",
+         "value": 25
+        },
+        {
+         "name": "decay_pct",
+         "value": 30
+        },
+        {
+         "name": "mezcla_pct",
+         "value": 14
+        }
+       ]
+      }
+     ],
+     "gain_in_db": 0,
+     "gain_out_db": 0,
+     "tempo_bpm": 120,
+     "color": "#ffcc80",
+     "scenes": []
+    },
+    {
+     "name": "Acústica Doble Suave",
+     "explanation": "Doblada: suena como dos guitarras, con poca afinación de diferencia y al mismo volumen.",
+     "use_capture": false,
+     "capture": "",
+     "cab_ir": "",
+     "amp_on": true,
+     "amp_tone": {
+      "volume": 0,
+      "bass": 0,
+      "mid": 0,
+      "treble": 0,
+      "presence": 0,
+      "drive": 0
+     },
+     "pre": [
+      {
+       "type": "comp",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "umbral_db",
+         "value": -28
+        },
+        {
+         "name": "ratio_x10",
+         "value": 25
+        },
+        {
+         "name": "ataque_ms",
+         "value": 10
+        },
+        {
+         "name": "release_ms",
+         "value": 180
+        },
+        {
+         "name": "nivel_db",
+         "value": 4
+        }
+       ]
+      },
+      {
+       "type": "eq",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "graves_db",
+         "value": -2
+        },
+        {
+         "name": "medios_db",
+         "value": -3
+        },
+        {
+         "name": "medios_hz",
+         "value": 1200
+        },
+        {
+         "name": "agudos_db",
+         "value": 0
+        }
+       ]
+      }
+     ],
+     "post": [
+      {
+       "type": "doubler",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "retardo_ms",
+         "value": 20
+        },
+        {
+         "name": "detune_ct",
+         "value": 6
+        },
+        {
+         "name": "mezcla_pct",
+         "value": 30
+        }
+       ]
+      },
+      {
+       "type": "hybrid",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "tamano_pct",
+         "value": 25
+        },
+        {
+         "name": "decay_pct",
+         "value": 30
+        },
+        {
+         "name": "mezcla_pct",
+         "value": 14
+        }
+       ]
+      }
+     ],
+     "gain_in_db": 0,
+     "gain_out_db": 0,
+     "tempo_bpm": 120,
+     "color": "#ffb74d",
+     "scenes": []
+    }
+   ]
   }
  ],
  "tankg": [
@@ -3205,6 +4085,72 @@
      "desc": "solo con delay",
      "summary": "J900_HV · gain 78 · V30_MD421 · tape · room",
      "hex": "0100010114074e484c3e5a040035320c1008ff008c"
+    }
+   ]
+  },
+  {
+   "name": "Clásica Directa",
+   "presets": [
+    {
+     "name": "Clásica Natural",
+     "role": "Limpio",
+     "desc": "clásica limpia y natural, sala corta",
+     "summary": "J120_CL · gain 10 · HIFI_YAMAHA · room",
+     "hex": "0100000100000a3a3a385a040004000e140600c8ff"
+    },
+    {
+     "name": "Clásica Sala",
+     "role": "Limpio",
+     "desc": "el mismo tono en una sala más grande",
+     "summary": "J120_CL · gain 10 · HIFI_YAMAHA · room",
+     "hex": "0100000100000a3a3a385a0400040014160600c8ff"
+    },
+    {
+     "name": "Clásica Chorus",
+     "role": "Variante",
+     "desc": "chorus lento y suave, mismo volumen",
+     "summary": "J120_CL · gain 10 · HIFI_YAMAHA · chorus · room",
+     "hex": "0101000100000a3a3a385a0b0f04000e1406ff6e00"
+    },
+    {
+     "name": "Clásica Phaser",
+     "role": "Variante",
+     "desc": "phaser muy suave, mismo volumen",
+     "summary": "J120_CL · gain 10 · HIFI_YAMAHA · phaser · room",
+     "hex": "0101000100000a3a3a385a330c04000e1406ff6e00"
+    }
+   ]
+  },
+  {
+   "name": "Acústica Directa",
+   "presets": [
+    {
+     "name": "Acústica Natural",
+     "role": "Limpio",
+     "desc": "acústica limpia, sala corta",
+     "summary": "J120_CL · gain 10 · HIFI_YAMAHA · room",
+     "hex": "0100000100000a3e36365a040004000c120600c8ff"
+    },
+    {
+     "name": "Acústica Rasgueo",
+     "role": "Limpio",
+     "desc": "para rasguear, graves más recortados",
+     "summary": "J120_CL · gain 10 · HIFI_YAMAHA · room",
+     "hex": "0100000100000a4036325a040004000c120600c8ff"
+    },
+    {
+     "name": "Acústica Chorus",
+     "role": "Variante",
+     "desc": "chorus lento y suave, mismo volumen",
+     "summary": "J120_CL · gain 10 · HIFI_YAMAHA · chorus · room",
+     "hex": "0101000100000a3e36365a0b0f04000c1206ff6e00"
+    },
+    {
+     "name": "Acústica Phaser",
+     "role": "Variante",
+     "desc": "phaser muy suave, mismo volumen",
+     "summary": "J120_CL · gain 10 · HIFI_YAMAHA · phaser · room",
+     "hex": "0101000100000a3e36365a330c04000c1206ff6e00"
     }
    ]
   },
