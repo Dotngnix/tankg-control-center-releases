@@ -19,7 +19,8 @@ de comandos (`tankg list`, etc.) no se bloquea.
 
 | Versión | Estado |
 |---|---|
-| 1.21.0 | Soportada (última) y versión mínima obligatoria |
+| 1.22.0 | Soportada (última) |
+| 1.21.0 | Soportada y versión mínima obligatoria |
 | 1.11.1 – 1.20.1 | Bloqueadas hasta actualizar (1.21.0 obligatoria: corrige recomendaciones de capturas e IR con enlaces que no existían o llevaban a otra página; 1.19.1: revisión del 2026-12-20) |
 | ≤ 1.10.2 | Sin soporte: actualizar a mano a la 1.11.0 (estas versiones no conocen el bloqueo) |
 
@@ -202,6 +203,14 @@ referenciaban por etiqueta (`@v5`), que su autor puede mover.
   descarta entero y no puede reemplazar a uno de la app (mismo nombre). Escribir en la pedalera sigue
   pasando por el backup y la relectura. Lógica idéntica en `tankg/online.py` y `js/online.js`, probada con
   archivos dañados.
+- Capturas de TONE3000 (1.22.0): la app solo lleva la clave **publicable** de TONE3000 (`t3k_pub_…`, hecha
+  para ir dentro de las apps); la clave secreta nunca está en el código. El permiso se pide con OAuth 2 +
+  PKCE en el navegador del sistema (el usuario ve el tono y aprueba) y vuelve a un receptor de un solo uso en
+  `127.0.0.1` (puerto al azar, solo acepta `GET /callback`, se cierra a los 5 minutos), que comprueba el
+  `state`. El token no se guarda; el archivo se descarga solo de `https://*.tone3000.com`, con tope de 32 MB,
+  y el token no se reenvía si TONE3000 redirige a otro dominio. El archivo no se escribe en disco: se
+  convierte en memoria, se sube a la pedalera y se descarta. En Android el HTTP va por el puente nativo (la
+  CSP del WebView no cambia). Lógica idéntica en `tankg/tone3000.py` y `js/tone3000.js`, probada.
 - Modo demo (1.12.0): todas las operaciones van a una pedalera simulada en memoria (`demo.SimulatedPedal`
   / `fakePedal`); no abre la pedalera real ni toca backups, nube ni los nombres reales.
 
