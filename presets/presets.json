@@ -1,0 +1,711 @@
+{
+ "format": 1,
+ "updated": "2026-12-20",
+ "ultrarig": [
+  {
+   "name": "Telecaster Completa",
+   "desc": "Telecaster: limpio, limpio con crunch leve, rítmica y solo; parejo y sin moduladores",
+   "presets": [
+    {
+     "name": "Tele Completa Limpio",
+     "explanation": "Twang limpio del puente: compresor suave, ampli limpio brillante y spring corto.",
+     "use_capture": false,
+     "capture": "",
+     "cab_ir": "",
+     "amp_on": true,
+     "amp_tone": {
+      "volume": 0,
+      "bass": 0,
+      "mid": 0,
+      "treble": 0,
+      "presence": 0,
+      "drive": 0
+     },
+     "pre": [
+      {
+       "type": "comp",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "umbral_db",
+         "value": -26
+        },
+        {
+         "name": "ratio_x10",
+         "value": 30
+        },
+        {
+         "name": "nivel_db",
+         "value": 8
+        }
+       ]
+      },
+      {
+       "type": "amp_clean",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "ganancia_pct",
+         "value": 30
+        },
+        {
+         "name": "graves_pct",
+         "value": 48
+        },
+        {
+         "name": "medios_pct",
+         "value": 50
+        },
+        {
+         "name": "agudos_pct",
+         "value": 60
+        }
+       ]
+      }
+     ],
+     "post": [
+      {
+       "type": "geq",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "g50_db",
+         "value": -6
+        },
+        {
+         "name": "g125_db",
+         "value": -2
+        },
+        {
+         "name": "g315_db",
+         "value": 0
+        },
+        {
+         "name": "g800_db",
+         "value": 0
+        },
+        {
+         "name": "g2k_db",
+         "value": 1
+        },
+        {
+         "name": "g5k_db",
+         "value": -7
+        }
+       ]
+      },
+      {
+       "type": "spring",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "decay_pct",
+         "value": 30
+        },
+        {
+         "name": "mezcla_pct",
+         "value": 16
+        }
+       ]
+      }
+     ],
+     "gain_in_db": 0,
+     "gain_out_db": 12,
+     "tempo_bpm": 120,
+     "color": "#80deea",
+     "scenes": []
+    },
+    {
+     "name": "Tele Completa Crunch",
+     "explanation": "El limpio rompiendo apenas: Blues Driver suave; al tocar despacio queda limpio.",
+     "use_capture": false,
+     "capture": "",
+     "cab_ir": "",
+     "amp_on": true,
+     "amp_tone": {
+      "volume": 0,
+      "bass": 0,
+      "mid": 0,
+      "treble": 0,
+      "presence": 0,
+      "drive": 0
+     },
+     "pre": [
+      {
+       "type": "gate",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "umbral_db",
+         "value": -72
+        }
+       ]
+      },
+      {
+       "type": "bd2",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "drive_pct",
+         "value": 30
+        },
+        {
+         "name": "tono_pct",
+         "value": 52
+        },
+        {
+         "name": "nivel_db",
+         "value": -2
+        }
+       ]
+      },
+      {
+       "type": "amp_clean",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "ganancia_pct",
+         "value": 48
+        },
+        {
+         "name": "graves_pct",
+         "value": 48
+        },
+        {
+         "name": "medios_pct",
+         "value": 56
+        },
+        {
+         "name": "agudos_pct",
+         "value": 56
+        }
+       ]
+      }
+     ],
+     "post": [
+      {
+       "type": "geq",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "g50_db",
+         "value": -6
+        },
+        {
+         "name": "g125_db",
+         "value": -2
+        },
+        {
+         "name": "g315_db",
+         "value": 0
+        },
+        {
+         "name": "g800_db",
+         "value": 0
+        },
+        {
+         "name": "g2k_db",
+         "value": 1
+        },
+        {
+         "name": "g5k_db",
+         "value": -7
+        }
+       ]
+      },
+      {
+       "type": "spring",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "decay_pct",
+         "value": 30
+        },
+        {
+         "name": "mezcla_pct",
+         "value": 14
+        }
+       ]
+      }
+     ],
+     "gain_in_db": 0,
+     "gain_out_db": 2,
+     "tempo_bpm": 120,
+     "color": "#ffcc80",
+     "scenes": []
+    },
+    {
+     "name": "Tele Completa Rítmica",
+     "explanation": "Rock para acompañar: TS9 empujando el Brit con ganancia media, room corta.",
+     "use_capture": false,
+     "capture": "",
+     "cab_ir": "",
+     "amp_on": true,
+     "amp_tone": {
+      "volume": 0,
+      "bass": 0,
+      "mid": 0,
+      "treble": 0,
+      "presence": 0,
+      "drive": 0
+     },
+     "pre": [
+      {
+       "type": "gate",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "umbral_db",
+         "value": -68
+        }
+       ]
+      },
+      {
+       "type": "ts9",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "drive_pct",
+         "value": 25
+        },
+        {
+         "name": "tono_pct",
+         "value": 52
+        },
+        {
+         "name": "nivel_db",
+         "value": 3
+        }
+       ]
+      },
+      {
+       "type": "amp_brit",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "ganancia_pct",
+         "value": 62
+        },
+        {
+         "name": "graves_pct",
+         "value": 55
+        },
+        {
+         "name": "medios_pct",
+         "value": 60
+        },
+        {
+         "name": "agudos_pct",
+         "value": 50
+        }
+       ]
+      }
+     ],
+     "post": [
+      {
+       "type": "geq",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "g50_db",
+         "value": -3
+        },
+        {
+         "name": "g125_db",
+         "value": 1
+        },
+        {
+         "name": "g315_db",
+         "value": 0
+        },
+        {
+         "name": "g800_db",
+         "value": 1
+        },
+        {
+         "name": "g2k_db",
+         "value": 1
+        },
+        {
+         "name": "g5k_db",
+         "value": -10
+        }
+       ]
+      },
+      {
+       "type": "hybrid",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "tamano_pct",
+         "value": 25
+        },
+        {
+         "name": "mezcla_pct",
+         "value": 10
+        }
+       ]
+      }
+     ],
+     "gain_in_db": 0,
+     "gain_out_db": -2,
+     "tempo_bpm": 120,
+     "color": "#ef5350",
+     "scenes": []
+    },
+    {
+     "name": "Tele Completa Solo",
+     "explanation": "Solo: Klon de boost sobre el Hi-Gain, más medios, delay de 380 ms y hall.",
+     "use_capture": false,
+     "capture": "",
+     "cab_ir": "",
+     "amp_on": true,
+     "amp_tone": {
+      "volume": 0,
+      "bass": 0,
+      "mid": 0,
+      "treble": 0,
+      "presence": 0,
+      "drive": 0
+     },
+     "pre": [
+      {
+       "type": "gate",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "umbral_db",
+         "value": -66
+        }
+       ]
+      },
+      {
+       "type": "klon",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "ganancia_pct",
+         "value": 20
+        },
+        {
+         "name": "agudos_pct",
+         "value": 52
+        },
+        {
+         "name": "nivel_db",
+         "value": 4
+        }
+       ]
+      },
+      {
+       "type": "amp_hi",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "ganancia_pct",
+         "value": 45
+        },
+        {
+         "name": "graves_pct",
+         "value": 50
+        },
+        {
+         "name": "medios_pct",
+         "value": 62
+        },
+        {
+         "name": "agudos_pct",
+         "value": 50
+        }
+       ]
+      }
+     ],
+     "post": [
+      {
+       "type": "geq",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "g50_db",
+         "value": 0
+        },
+        {
+         "name": "g125_db",
+         "value": 1
+        },
+        {
+         "name": "g315_db",
+         "value": 0
+        },
+        {
+         "name": "g800_db",
+         "value": -1
+        },
+        {
+         "name": "g2k_db",
+         "value": 2
+        },
+        {
+         "name": "g5k_db",
+         "value": -10
+        }
+       ]
+      },
+      {
+       "type": "delay",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "tiempo_ms",
+         "value": 380
+        },
+        {
+         "name": "realim_pct",
+         "value": 28
+        },
+        {
+         "name": "mezcla_pct",
+         "value": 22
+        },
+        {
+         "name": "amort_pct",
+         "value": 45
+        }
+       ]
+      },
+      {
+       "type": "reverb2",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "tamano_pct",
+         "value": 55
+        },
+        {
+         "name": "decay_pct",
+         "value": 45
+        },
+        {
+         "name": "mezcla_pct",
+         "value": 16
+        }
+       ]
+      }
+     ],
+     "gain_in_db": 0,
+     "gain_out_db": 2,
+     "tempo_bpm": 120,
+     "color": "#ab47bc",
+     "scenes": []
+    }
+   ]
+  }
+ ],
+ "tankg": [
+  {
+   "name": "Strat Completa",
+   "presets": [
+    {
+     "name": "Strat Limpio",
+     "role": "Limpio",
+     "desc": "limpio firme de bobinas simples",
+     "summary": "J120_CL · gain 16 · AC-SeVin · spring",
+     "hex": "010000010a0010443e405e0400040036100100c8ff"
+    },
+    {
+     "name": "Strat Crunch Leve",
+     "role": "Crunch",
+     "desc": "limpio con un crunch leve",
+     "summary": "VAVE_TS · gain 30 · WANGS112 · spring",
+     "hex": "010000010a021e4442405a04000400360e04ffc800"
+    },
+    {
+     "name": "Strat Rítmica",
+     "role": "Rítmica",
+     "desc": "distorsión para acompañar",
+     "summary": "J900_HV · gain 72 · JVM_1960_57 · room",
+     "hex": "010000011a07484444425604000400090a02ff0000"
+    },
+    {
+     "name": "Strat Solo",
+     "role": "Solo",
+     "desc": "distorsión para solos, con delay",
+     "summary": "VAVE_HTS · gain 84 · JVM_1960_57 · tape · room",
+     "hex": "01000101140454464e405a040036370c1002ff008c"
+    }
+   ]
+  },
+  {
+   "name": "Les Paul Completo",
+   "presets": [
+    {
+     "name": "LP Limpio",
+     "role": "Limpio",
+     "desc": "limpio para humbuckers, graves contenidos",
+     "summary": "J900_CL · gain 12 · WANGS112 · room",
+     "hex": "0100000108010c463c365e040004000c100400c8ff"
+    },
+    {
+     "name": "LP Crunch Leve",
+     "role": "Crunch",
+     "desc": "limpio con un crunch leve",
+     "summary": "MS_GV2 · gain 32 · JVM_1960_57 · room",
+     "hex": "010000010a062042423a5a040004000b0c02ffc800"
+    },
+    {
+     "name": "LP Rítmica",
+     "role": "Rítmica",
+     "desc": "hard rock para acompañar",
+     "summary": "J900_HV · gain 68 · JVM_1960_57 · room",
+     "hex": "010000011c074440423c5604000400090a02ff0000"
+    },
+    {
+     "name": "LP Solo",
+     "role": "Solo",
+     "desc": "solo cantado con delay",
+     "summary": "VAVE_HTS · gain 80 · V30_MD421 · tape · room",
+     "hex": "01000101140450424e3a5a040036370c1008ff008c"
+    }
+   ]
+  },
+  {
+   "name": "Bajo Completo",
+   "presets": [
+    {
+     "name": "Bajo Limpio Firme",
+     "role": "Limpio",
+     "desc": "limpio de rango completo",
+     "summary": "J120_CL · gain 10 · HIFI_YAMAHA",
+     "hex": "0100000008000a3742505c0400040004000600c8ff"
+    },
+    {
+     "name": "Bajo Crunch Leve",
+     "role": "Crunch",
+     "desc": "limpio con un poco de válvula",
+     "summary": "VAVE_TS · gain 28 · HIFI_YAMAHA",
+     "hex": "0100000008021c3a444e5a04000400040006ffc800"
+    },
+    {
+     "name": "Bajo Rítmica",
+     "role": "Rítmica",
+     "desc": "rock con gruñido",
+     "summary": "MS_GV2 · gain 50 · HIFI_YAMAHA",
+     "hex": "010000000e06323e464c5804000400040006ff0000"
+    },
+    {
+     "name": "Bajo Solo",
+     "role": "Solo",
+     "desc": "medios al frente y delay corto",
+     "summary": "VAVE_TS · gain 45 · HIFI_YAMAHA · analog",
+     "hex": "010001000a022d424c485a04000928040006ff008c"
+    }
+   ]
+  },
+  {
+   "name": "Telecaster Completa",
+   "presets": [
+    {
+     "name": "Tele Limpio",
+     "role": "Limpio",
+     "desc": "twang limpio del puente",
+     "summary": "J120_CL · gain 18 · AC-SeVin · spring",
+     "hex": "010000010a0012503a3c5e0400040036100100c8ff"
+    },
+    {
+     "name": "Tele Crunch Leve",
+     "role": "Crunch",
+     "desc": "limpio con un crunch leve",
+     "summary": "VAVE_TS · gain 28 · VOX_AC30 · spring",
+     "hex": "010000010a021c4c403e5a04000400360e05ffc800"
+    },
+    {
+     "name": "Tele Rítmica",
+     "role": "Rítmica",
+     "desc": "rock para acompañar",
+     "summary": "MS_GV2 · gain 60 · JVM_1960_57 · room",
+     "hex": "0100000114063c4844405604000400090a02ff0000"
+    },
+    {
+     "name": "Tele Solo",
+     "role": "Solo",
+     "desc": "solo con delay",
+     "summary": "J900_HV · gain 78 · V30_MD421 · tape · room",
+     "hex": "0100010114074e484c3e5a040035320c1008ff008c"
+    }
+   ]
+  },
+  {
+   "name": "Bases para armar",
+   "presets": [
+    {
+     "name": "Strat Base",
+     "role": "Limpio",
+     "desc": "base neutra y seca para Strat",
+     "summary": "J120_CL · gain 16 · AC-SeVin",
+     "hex": "010000000800104040405c0400040004000100c8ff"
+    },
+    {
+     "name": "LP Base",
+     "role": "Limpio",
+     "desc": "base neutra y seca para Les Paul",
+     "summary": "J900_CL · gain 12 · WANGS112",
+     "hex": "0100000008010c40403a5c0400040004000400c8ff"
+    },
+    {
+     "name": "Bajo Base",
+     "role": "Limpio",
+     "desc": "base neutra y seca para bajo",
+     "summary": "J120_CL · gain 10 · HIFI_YAMAHA",
+     "hex": "0100000006000a4040405c0400040004000600c8ff"
+    },
+    {
+     "name": "Guitarra Base Drive",
+     "role": "Crunch",
+     "desc": "base con drive, seca, para cualquier guitarra",
+     "summary": "MS_GV2 · gain 45 · JVM_1960_57",
+     "hex": "010000000e062d4040405a04000400040002ffc800"
+    }
+   ]
+  }
+ ]
+}
