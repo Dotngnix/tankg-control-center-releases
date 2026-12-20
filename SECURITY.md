@@ -19,7 +19,8 @@ de comandos (`tankg list`, etc.) no se bloquea.
 
 | Versión | Estado |
 |---|---|
-| 1.22.0 | Soportada (última) |
+| 1.22.1 | Soportada (última) |
+| 1.22.0 | Soportada |
 | 1.21.0 | Soportada y versión mínima obligatoria |
 | 1.11.1 – 1.20.1 | Bloqueadas hasta actualizar (1.21.0 obligatoria: corrige recomendaciones de capturas e IR con enlaces que no existían o llevaban a otra página; 1.19.1: revisión del 2026-12-20) |
 | ≤ 1.10.2 | Sin soporte: actualizar a mano a la 1.11.0 (estas versiones no conocen el bloqueo) |
