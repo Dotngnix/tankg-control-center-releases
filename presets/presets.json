@@ -539,6 +539,2540 @@
      "scenes": []
     }
    ]
+  },
+  {
+   "name": "Orange Completa",
+   "desc": "Orange Rockerverb: limpio, crunch, rítmica y solo; usa la captura NAM «Orange Rockerverb 100 MkIII - Dirty - A2» (bájala primero desde «Capturas e IR»).",
+   "presets": [
+    {
+     "name": "Orange Completa Limpio",
+     "explanation": "Limpio brillante del Orange, con compresor y spring corto.",
+     "use_capture": true,
+     "capture": "Orange Rockerverb 100 MkIII - Dirty - A2",
+     "cab_ir": "",
+     "amp_on": true,
+     "amp_tone": {
+      "volume": 0,
+      "bass": 0,
+      "mid": 0,
+      "treble": 0,
+      "presence": 0,
+      "drive": 0
+     },
+     "pre": [
+      {
+       "type": "comp",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "umbral_db",
+         "value": -26
+        },
+        {
+         "name": "ratio_x10",
+         "value": 30
+        },
+        {
+         "name": "nivel_db",
+         "value": 3
+        }
+       ]
+      },
+      {
+       "type": "amp_clean",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "ganancia_pct",
+         "value": 30
+        },
+        {
+         "name": "graves_pct",
+         "value": 48
+        },
+        {
+         "name": "medios_pct",
+         "value": 50
+        },
+        {
+         "name": "agudos_pct",
+         "value": 60
+        }
+       ]
+      }
+     ],
+     "post": [
+      {
+       "type": "geq",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "g50_db",
+         "value": -6
+        },
+        {
+         "name": "g125_db",
+         "value": -2
+        },
+        {
+         "name": "g315_db",
+         "value": 0
+        },
+        {
+         "name": "g800_db",
+         "value": 0
+        },
+        {
+         "name": "g2k_db",
+         "value": 1
+        },
+        {
+         "name": "g5k_db",
+         "value": -7
+        }
+       ]
+      },
+      {
+       "type": "spring",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "decay_pct",
+         "value": 30
+        },
+        {
+         "name": "mezcla_pct",
+         "value": 16
+        }
+       ]
+      }
+     ],
+     "gain_in_db": 0,
+     "gain_out_db": 0,
+     "tempo_bpm": 120,
+     "color": "#ff6600",
+     "scenes": []
+    },
+    {
+     "name": "Orange Completa Crunch",
+     "explanation": "Crunch británico con BD2 empujando el ampli.",
+     "use_capture": true,
+     "capture": "Orange Rockerverb 100 MkIII - Dirty - A2",
+     "cab_ir": "",
+     "amp_on": true,
+     "amp_tone": {
+      "volume": 0,
+      "bass": 0,
+      "mid": 0,
+      "treble": 0,
+      "presence": 0,
+      "drive": 0
+     },
+     "pre": [
+      {
+       "type": "bd2",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "drive_pct",
+         "value": 30
+        },
+        {
+         "name": "tono_pct",
+         "value": 52
+        },
+        {
+         "name": "nivel_db",
+         "value": -2
+        }
+       ]
+      },
+      {
+       "type": "amp_brit",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "ganancia_pct",
+         "value": 48
+        },
+        {
+         "name": "graves_pct",
+         "value": 48
+        },
+        {
+         "name": "medios_pct",
+         "value": 56
+        },
+        {
+         "name": "agudos_pct",
+         "value": 56
+        }
+       ]
+      }
+     ],
+     "post": [
+      {
+       "type": "geq",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "g50_db",
+         "value": -3
+        },
+        {
+         "name": "g125_db",
+         "value": 1
+        },
+        {
+         "name": "g315_db",
+         "value": 0
+        },
+        {
+         "name": "g800_db",
+         "value": 1
+        },
+        {
+         "name": "g2k_db",
+         "value": 1
+        },
+        {
+         "name": "g5k_db",
+         "value": -10
+        }
+       ]
+      },
+      {
+       "type": "spring",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "decay_pct",
+         "value": 30
+        },
+        {
+         "name": "mezcla_pct",
+         "value": 14
+        }
+       ]
+      }
+     ],
+     "gain_in_db": 0,
+     "gain_out_db": 0,
+     "tempo_bpm": 120,
+     "color": "#ff8800",
+     "scenes": []
+    },
+    {
+     "name": "Orange Completa Rítmica",
+     "explanation": "Rítmica de rock con TS9 y room corta.",
+     "use_capture": true,
+     "capture": "Orange Rockerverb 100 MkIII - Dirty - A2",
+     "cab_ir": "",
+     "amp_on": true,
+     "amp_tone": {
+      "volume": 0,
+      "bass": 0,
+      "mid": 0,
+      "treble": 0,
+      "presence": 0,
+      "drive": 0
+     },
+     "pre": [
+      {
+       "type": "ts9",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "drive_pct",
+         "value": 25
+        },
+        {
+         "name": "tono_pct",
+         "value": 52
+        },
+        {
+         "name": "nivel_db",
+         "value": 3
+        }
+       ]
+      },
+      {
+       "type": "amp_hi",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "ganancia_pct",
+         "value": 62
+        },
+        {
+         "name": "graves_pct",
+         "value": 55
+        },
+        {
+         "name": "medios_pct",
+         "value": 60
+        },
+        {
+         "name": "agudos_pct",
+         "value": 50
+        }
+       ]
+      }
+     ],
+     "post": [
+      {
+       "type": "geq",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "g50_db",
+         "value": -3
+        },
+        {
+         "name": "g125_db",
+         "value": 1
+        },
+        {
+         "name": "g315_db",
+         "value": 0
+        },
+        {
+         "name": "g800_db",
+         "value": 1
+        },
+        {
+         "name": "g2k_db",
+         "value": 1
+        },
+        {
+         "name": "g5k_db",
+         "value": -10
+        }
+       ]
+      },
+      {
+       "type": "hybrid",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "tamano_pct",
+         "value": 25
+        },
+        {
+         "name": "mezcla_pct",
+         "value": 10
+        }
+       ]
+      }
+     ],
+     "gain_in_db": 0,
+     "gain_out_db": 0,
+     "tempo_bpm": 120,
+     "color": "#cc4400",
+     "scenes": []
+    },
+    {
+     "name": "Orange Completa Solo",
+     "explanation": "Solo con Klon, más medios y delay.",
+     "use_capture": true,
+     "capture": "Orange Rockerverb 100 MkIII - Dirty - A2",
+     "cab_ir": "",
+     "amp_on": true,
+     "amp_tone": {
+      "volume": 0,
+      "bass": 0,
+      "mid": 0,
+      "treble": 0,
+      "presence": 0,
+      "drive": 0
+     },
+     "pre": [
+      {
+       "type": "klon",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "ganancia_pct",
+         "value": 20
+        },
+        {
+         "name": "agudos_pct",
+         "value": 52
+        },
+        {
+         "name": "nivel_db",
+         "value": 4
+        }
+       ]
+      },
+      {
+       "type": "amp_hi",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "ganancia_pct",
+         "value": 45
+        },
+        {
+         "name": "graves_pct",
+         "value": 50
+        },
+        {
+         "name": "medios_pct",
+         "value": 62
+        },
+        {
+         "name": "agudos_pct",
+         "value": 50
+        }
+       ]
+      }
+     ],
+     "post": [
+      {
+       "type": "geq",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "g50_db",
+         "value": 0
+        },
+        {
+         "name": "g125_db",
+         "value": 1
+        },
+        {
+         "name": "g315_db",
+         "value": 0
+        },
+        {
+         "name": "g800_db",
+         "value": -1
+        },
+        {
+         "name": "g2k_db",
+         "value": 2
+        },
+        {
+         "name": "g5k_db",
+         "value": -10
+        }
+       ]
+      },
+      {
+       "type": "delay",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "tiempo_ms",
+         "value": 380
+        },
+        {
+         "name": "realim_pct",
+         "value": 28
+        },
+        {
+         "name": "mezcla_pct",
+         "value": 22
+        },
+        {
+         "name": "amort_pct",
+         "value": 45
+        }
+       ]
+      },
+      {
+       "type": "reverb2",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "tamano_pct",
+         "value": 55
+        },
+        {
+         "name": "decay_pct",
+         "value": 45
+        },
+        {
+         "name": "mezcla_pct",
+         "value": 16
+        }
+       ]
+      }
+     ],
+     "gain_in_db": 0,
+     "gain_out_db": 0,
+     "tempo_bpm": 120,
+     "color": "#aa3300",
+     "scenes": []
+    }
+   ]
+  },
+  {
+   "name": "Mesa Completa",
+   "desc": "Mesa Dual Rectifier: limpio, crunch, rítmica y solo; usa la captura NAM «Mesa Boogie Dual Rectifier - Orange Channel - Drive» (bájala primero desde «Capturas e IR»).",
+   "presets": [
+    {
+     "name": "Mesa Completa Limpio",
+     "explanation": "Limpio definido con compresor suave.",
+     "use_capture": true,
+     "capture": "Mesa Boogie Dual Rectifier - Orange Channel - Drive",
+     "cab_ir": "",
+     "amp_on": true,
+     "amp_tone": {
+      "volume": 0,
+      "bass": 0,
+      "mid": 0,
+      "treble": 0,
+      "presence": 0,
+      "drive": 0
+     },
+     "pre": [
+      {
+       "type": "comp",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "umbral_db",
+         "value": -26
+        },
+        {
+         "name": "ratio_x10",
+         "value": 30
+        },
+        {
+         "name": "nivel_db",
+         "value": 3
+        }
+       ]
+      },
+      {
+       "type": "amp_clean",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "ganancia_pct",
+         "value": 30
+        },
+        {
+         "name": "graves_pct",
+         "value": 48
+        },
+        {
+         "name": "medios_pct",
+         "value": 50
+        },
+        {
+         "name": "agudos_pct",
+         "value": 60
+        }
+       ]
+      }
+     ],
+     "post": [
+      {
+       "type": "geq",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "g50_db",
+         "value": -6
+        },
+        {
+         "name": "g125_db",
+         "value": -2
+        },
+        {
+         "name": "g315_db",
+         "value": 0
+        },
+        {
+         "name": "g800_db",
+         "value": 0
+        },
+        {
+         "name": "g2k_db",
+         "value": 1
+        },
+        {
+         "name": "g5k_db",
+         "value": -7
+        }
+       ]
+      },
+      {
+       "type": "spring",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "decay_pct",
+         "value": 30
+        },
+        {
+         "name": "mezcla_pct",
+         "value": 16
+        }
+       ]
+      }
+     ],
+     "gain_in_db": 0,
+     "gain_out_db": 0,
+     "tempo_bpm": 120,
+     "color": "#80deea",
+     "scenes": []
+    },
+    {
+     "name": "Mesa Completa Crunch",
+     "explanation": "Crunch versátil con BD2.",
+     "use_capture": true,
+     "capture": "Mesa Boogie Dual Rectifier - Orange Channel - Drive",
+     "cab_ir": "",
+     "amp_on": true,
+     "amp_tone": {
+      "volume": 0,
+      "bass": 0,
+      "mid": 0,
+      "treble": 0,
+      "presence": 0,
+      "drive": 0
+     },
+     "pre": [
+      {
+       "type": "bd2",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "drive_pct",
+         "value": 30
+        },
+        {
+         "name": "tono_pct",
+         "value": 52
+        },
+        {
+         "name": "nivel_db",
+         "value": -2
+        }
+       ]
+      },
+      {
+       "type": "amp_brit",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "ganancia_pct",
+         "value": 48
+        },
+        {
+         "name": "graves_pct",
+         "value": 48
+        },
+        {
+         "name": "medios_pct",
+         "value": 56
+        },
+        {
+         "name": "agudos_pct",
+         "value": 56
+        }
+       ]
+      }
+     ],
+     "post": [
+      {
+       "type": "geq",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "g50_db",
+         "value": -3
+        },
+        {
+         "name": "g125_db",
+         "value": 1
+        },
+        {
+         "name": "g315_db",
+         "value": 0
+        },
+        {
+         "name": "g800_db",
+         "value": 1
+        },
+        {
+         "name": "g2k_db",
+         "value": 1
+        },
+        {
+         "name": "g5k_db",
+         "value": -10
+        }
+       ]
+      },
+      {
+       "type": "spring",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "decay_pct",
+         "value": 30
+        },
+        {
+         "name": "mezcla_pct",
+         "value": 14
+        }
+       ]
+      }
+     ],
+     "gain_in_db": 0,
+     "gain_out_db": 0,
+     "tempo_bpm": 120,
+     "color": "#ffcc80",
+     "scenes": []
+    },
+    {
+     "name": "Mesa Completa Rítmica",
+     "explanation": "Rítmica de metal moderno con TS9.",
+     "use_capture": true,
+     "capture": "Mesa Boogie Dual Rectifier - Orange Channel - Drive",
+     "cab_ir": "",
+     "amp_on": true,
+     "amp_tone": {
+      "volume": 0,
+      "bass": 0,
+      "mid": 0,
+      "treble": 0,
+      "presence": 0,
+      "drive": 0
+     },
+     "pre": [
+      {
+       "type": "ts9",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "drive_pct",
+         "value": 25
+        },
+        {
+         "name": "tono_pct",
+         "value": 52
+        },
+        {
+         "name": "nivel_db",
+         "value": 3
+        }
+       ]
+      },
+      {
+       "type": "amp_hi",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "ganancia_pct",
+         "value": 62
+        },
+        {
+         "name": "graves_pct",
+         "value": 55
+        },
+        {
+         "name": "medios_pct",
+         "value": 60
+        },
+        {
+         "name": "agudos_pct",
+         "value": 50
+        }
+       ]
+      }
+     ],
+     "post": [
+      {
+       "type": "geq",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "g50_db",
+         "value": -3
+        },
+        {
+         "name": "g125_db",
+         "value": 1
+        },
+        {
+         "name": "g315_db",
+         "value": 0
+        },
+        {
+         "name": "g800_db",
+         "value": 1
+        },
+        {
+         "name": "g2k_db",
+         "value": 1
+        },
+        {
+         "name": "g5k_db",
+         "value": -10
+        }
+       ]
+      },
+      {
+       "type": "hybrid",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "tamano_pct",
+         "value": 25
+        },
+        {
+         "name": "mezcla_pct",
+         "value": 10
+        }
+       ]
+      }
+     ],
+     "gain_in_db": 0,
+     "gain_out_db": 0,
+     "tempo_bpm": 120,
+     "color": "#ef5350",
+     "scenes": []
+    },
+    {
+     "name": "Mesa Completa Solo",
+     "explanation": "Solo con Klon, delay y reverb.",
+     "use_capture": true,
+     "capture": "Mesa Boogie Dual Rectifier - Orange Channel - Drive",
+     "cab_ir": "",
+     "amp_on": true,
+     "amp_tone": {
+      "volume": 0,
+      "bass": 0,
+      "mid": 0,
+      "treble": 0,
+      "presence": 0,
+      "drive": 0
+     },
+     "pre": [
+      {
+       "type": "klon",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "ganancia_pct",
+         "value": 20
+        },
+        {
+         "name": "agudos_pct",
+         "value": 52
+        },
+        {
+         "name": "nivel_db",
+         "value": 4
+        }
+       ]
+      },
+      {
+       "type": "amp_hi",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "ganancia_pct",
+         "value": 45
+        },
+        {
+         "name": "graves_pct",
+         "value": 50
+        },
+        {
+         "name": "medios_pct",
+         "value": 62
+        },
+        {
+         "name": "agudos_pct",
+         "value": 50
+        }
+       ]
+      }
+     ],
+     "post": [
+      {
+       "type": "geq",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "g50_db",
+         "value": 0
+        },
+        {
+         "name": "g125_db",
+         "value": 1
+        },
+        {
+         "name": "g315_db",
+         "value": 0
+        },
+        {
+         "name": "g800_db",
+         "value": -1
+        },
+        {
+         "name": "g2k_db",
+         "value": 2
+        },
+        {
+         "name": "g5k_db",
+         "value": -10
+        }
+       ]
+      },
+      {
+       "type": "delay",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "tiempo_ms",
+         "value": 380
+        },
+        {
+         "name": "realim_pct",
+         "value": 28
+        },
+        {
+         "name": "mezcla_pct",
+         "value": 22
+        },
+        {
+         "name": "amort_pct",
+         "value": 45
+        }
+       ]
+      },
+      {
+       "type": "reverb2",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "tamano_pct",
+         "value": 55
+        },
+        {
+         "name": "decay_pct",
+         "value": 45
+        },
+        {
+         "name": "mezcla_pct",
+         "value": 16
+        }
+       ]
+      }
+     ],
+     "gain_in_db": 0,
+     "gain_out_db": 0,
+     "tempo_bpm": 120,
+     "color": "#ab47bc",
+     "scenes": []
+    }
+   ]
+  },
+  {
+   "name": "Bajo Ampeg Completo",
+   "desc": "Bajo con Ampeg SVT: limpio, crunch leve, rítmica y solo; usa la captura NAM «Ampeg SVT-CL - Clean - A2» o «Ampeg SVT-VR - Classic Rock - Drive» (bájala primero desde «Capturas e IR»).",
+   "presets": [
+    {
+     "name": "Bajo Ampeg Limpio",
+     "explanation": "Bajo limpio y definido con compresor.",
+     "use_capture": true,
+     "capture": "Ampeg SVT-CL - Clean - A2",
+     "cab_ir": "",
+     "amp_on": true,
+     "amp_tone": {
+      "volume": 0,
+      "bass": 0,
+      "mid": 0,
+      "treble": 0,
+      "presence": 0,
+      "drive": 0
+     },
+     "pre": [
+      {
+       "type": "comp",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "umbral_db",
+         "value": -26
+        },
+        {
+         "name": "ratio_x10",
+         "value": 25
+        },
+        {
+         "name": "nivel_db",
+         "value": 2
+        }
+       ]
+      },
+      {
+       "type": "amp_clean",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "ganancia_pct",
+         "value": 25
+        },
+        {
+         "name": "graves_pct",
+         "value": 55
+        },
+        {
+         "name": "medios_pct",
+         "value": 50
+        },
+        {
+         "name": "agudos_pct",
+         "value": 45
+        }
+       ]
+      }
+     ],
+     "post": [
+      {
+       "type": "geq",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "g50_db",
+         "value": -3
+        },
+        {
+         "name": "g125_db",
+         "value": 1
+        },
+        {
+         "name": "g315_db",
+         "value": 0
+        },
+        {
+         "name": "g800_db",
+         "value": 1
+        },
+        {
+         "name": "g2k_db",
+         "value": 1
+        },
+        {
+         "name": "g5k_db",
+         "value": -10
+        }
+       ]
+      },
+      {
+       "type": "spring",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "decay_pct",
+         "value": 20
+        },
+        {
+         "name": "mezcla_pct",
+         "value": 10
+        }
+       ]
+      }
+     ],
+     "gain_in_db": 0,
+     "gain_out_db": 0,
+     "tempo_bpm": 120,
+     "color": "#4caf50",
+     "scenes": []
+    },
+    {
+     "name": "Bajo Ampeg Crunch",
+     "explanation": "Bajo con un poco de overdrive de válvula.",
+     "use_capture": true,
+     "capture": "Ampeg SVT-VR - Classic Rock - Drive",
+     "cab_ir": "",
+     "amp_on": true,
+     "amp_tone": {
+      "volume": 0,
+      "bass": 0,
+      "mid": 0,
+      "treble": 0,
+      "presence": 0,
+      "drive": 0
+     },
+     "pre": [
+      {
+       "type": "ts9",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "drive_pct",
+         "value": 20
+        },
+        {
+         "name": "tono_pct",
+         "value": 55
+        },
+        {
+         "name": "nivel_db",
+         "value": 0
+        }
+       ]
+      },
+      {
+       "type": "amp_clean",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "ganancia_pct",
+         "value": 35
+        },
+        {
+         "name": "graves_pct",
+         "value": 58
+        },
+        {
+         "name": "medios_pct",
+         "value": 52
+        },
+        {
+         "name": "agudos_pct",
+         "value": 48
+        }
+       ]
+      }
+     ],
+     "post": [
+      {
+       "type": "geq",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "g50_db",
+         "value": -3
+        },
+        {
+         "name": "g125_db",
+         "value": 1
+        },
+        {
+         "name": "g315_db",
+         "value": 0
+        },
+        {
+         "name": "g800_db",
+         "value": 1
+        },
+        {
+         "name": "g2k_db",
+         "value": 1
+        },
+        {
+         "name": "g5k_db",
+         "value": -10
+        }
+       ]
+      },
+      {
+       "type": "spring",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "decay_pct",
+         "value": 25
+        },
+        {
+         "name": "mezcla_pct",
+         "value": 12
+        }
+       ]
+      }
+     ],
+     "gain_in_db": 0,
+     "gain_out_db": 0,
+     "tempo_bpm": 120,
+     "color": "#66bb6a",
+     "scenes": []
+    },
+    {
+     "name": "Bajo Ampeg Rítmica",
+     "explanation": "Rítmica de bajo con más drive.",
+     "use_capture": true,
+     "capture": "Ampeg SVT-VR - Classic Rock - Drive",
+     "cab_ir": "",
+     "amp_on": true,
+     "amp_tone": {
+      "volume": 0,
+      "bass": 0,
+      "mid": 0,
+      "treble": 0,
+      "presence": 0,
+      "drive": 0
+     },
+     "pre": [
+      {
+       "type": "ts9",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "drive_pct",
+         "value": 35
+        },
+        {
+         "name": "tono_pct",
+         "value": 50
+        },
+        {
+         "name": "nivel_db",
+         "value": 2
+        }
+       ]
+      },
+      {
+       "type": "amp_hi",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "ganancia_pct",
+         "value": 50
+        },
+        {
+         "name": "graves_pct",
+         "value": 60
+        },
+        {
+         "name": "medios_pct",
+         "value": 55
+        },
+        {
+         "name": "agudos_pct",
+         "value": 45
+        }
+       ]
+      }
+     ],
+     "post": [
+      {
+       "type": "geq",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "g50_db",
+         "value": -3
+        },
+        {
+         "name": "g125_db",
+         "value": 1
+        },
+        {
+         "name": "g315_db",
+         "value": 0
+        },
+        {
+         "name": "g800_db",
+         "value": 1
+        },
+        {
+         "name": "g2k_db",
+         "value": 1
+        },
+        {
+         "name": "g5k_db",
+         "value": -10
+        }
+       ]
+      },
+      {
+       "type": "hybrid",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "tamano_pct",
+         "value": 20
+        },
+        {
+         "name": "mezcla_pct",
+         "value": 10
+        }
+       ]
+      }
+     ],
+     "gain_in_db": 0,
+     "gain_out_db": 0,
+     "tempo_bpm": 120,
+     "color": "#43a047",
+     "scenes": []
+    },
+    {
+     "name": "Bajo Ampeg Solo",
+     "explanation": "Solo de bajo con delay corto.",
+     "use_capture": true,
+     "capture": "Ampeg SVT-VR - Classic Rock - Drive",
+     "cab_ir": "",
+     "amp_on": true,
+     "amp_tone": {
+      "volume": 0,
+      "bass": 0,
+      "mid": 0,
+      "treble": 0,
+      "presence": 0,
+      "drive": 0
+     },
+     "pre": [
+      {
+       "type": "ts9",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "drive_pct",
+         "value": 25
+        },
+        {
+         "name": "tono_pct",
+         "value": 52
+        },
+        {
+         "name": "nivel_db",
+         "value": 3
+        }
+       ]
+      },
+      {
+       "type": "amp_hi",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "ganancia_pct",
+         "value": 45
+        },
+        {
+         "name": "graves_pct",
+         "value": 58
+        },
+        {
+         "name": "medios_pct",
+         "value": 55
+        },
+        {
+         "name": "agudos_pct",
+         "value": 48
+        }
+       ]
+      }
+     ],
+     "post": [
+      {
+       "type": "geq",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "g50_db",
+         "value": 0
+        },
+        {
+         "name": "g125_db",
+         "value": 1
+        },
+        {
+         "name": "g315_db",
+         "value": 0
+        },
+        {
+         "name": "g800_db",
+         "value": -1
+        },
+        {
+         "name": "g2k_db",
+         "value": 2
+        },
+        {
+         "name": "g5k_db",
+         "value": -10
+        }
+       ]
+      },
+      {
+       "type": "delay",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "tiempo_ms",
+         "value": 250
+        },
+        {
+         "name": "realim_pct",
+         "value": 25
+        },
+        {
+         "name": "mezcla_pct",
+         "value": 20
+        },
+        {
+         "name": "amort_pct",
+         "value": 40
+        }
+       ]
+      },
+      {
+       "type": "reverb2",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "tamano_pct",
+         "value": 50
+        },
+        {
+         "name": "decay_pct",
+         "value": 40
+        },
+        {
+         "name": "mezcla_pct",
+         "value": 15
+        }
+       ]
+      }
+     ],
+     "gain_in_db": 0,
+     "gain_out_db": 0,
+     "tempo_bpm": 120,
+     "color": "#388e3c",
+     "scenes": []
+    }
+   ]
+  },
+  {
+   "name": "Guitarra Clásica Nylon",
+   "desc": "Guitarra clásica de cuerdas de nylon: dos limpios cálidos y dos con moduladores suaves, volumen parejo entre sonidos.",
+   "presets": [
+    {
+     "name": "Nylon Limpio Puente",
+     "explanation": "Limpio brillante y definido del puente, con compresor ligero y spring corto.",
+     "use_capture": false,
+     "capture": "",
+     "cab_ir": "",
+     "amp_on": true,
+     "amp_tone": {
+      "volume": 0,
+      "bass": 0,
+      "mid": 0,
+      "treble": 0,
+      "presence": 0,
+      "drive": 0
+     },
+     "pre": [
+      {
+       "type": "comp",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "umbral_db",
+         "value": -28
+        },
+        {
+         "name": "ratio_x10",
+         "value": 20
+        },
+        {
+         "name": "nivel_db",
+         "value": 2
+        }
+       ]
+      },
+      {
+       "type": "amp_clean",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "ganancia_pct",
+         "value": 20
+        },
+        {
+         "name": "graves_pct",
+         "value": 45
+        },
+        {
+         "name": "medios_pct",
+         "value": 55
+        },
+        {
+         "name": "agudos_pct",
+         "value": 65
+        }
+       ]
+      }
+     ],
+     "post": [
+      {
+       "type": "geq",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "g50_db",
+         "value": -6
+        },
+        {
+         "name": "g125_db",
+         "value": -2
+        },
+        {
+         "name": "g315_db",
+         "value": 0
+        },
+        {
+         "name": "g800_db",
+         "value": 0
+        },
+        {
+         "name": "g2k_db",
+         "value": 1
+        },
+        {
+         "name": "g5k_db",
+         "value": -7
+        }
+       ]
+      },
+      {
+       "type": "spring",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "decay_pct",
+         "value": 20
+        },
+        {
+         "name": "mezcla_pct",
+         "value": 12
+        }
+       ]
+      }
+     ],
+     "gain_in_db": 0,
+     "gain_out_db": 0,
+     "tempo_bpm": 120,
+     "color": "#66bb6a",
+     "scenes": []
+    },
+    {
+     "name": "Nylon Limpio Cejilla",
+     "explanation": "Limpio más oscuro y cálido, ideal para cejilla y dedos.",
+     "use_capture": false,
+     "capture": "",
+     "cab_ir": "",
+     "amp_on": true,
+     "amp_tone": {
+      "volume": 0,
+      "bass": 0,
+      "mid": 0,
+      "treble": 0,
+      "presence": 0,
+      "drive": 0
+     },
+     "pre": [
+      {
+       "type": "comp",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "umbral_db",
+         "value": -28
+        },
+        {
+         "name": "ratio_x10",
+         "value": 20
+        },
+        {
+         "name": "nivel_db",
+         "value": 2
+        }
+       ]
+      },
+      {
+       "type": "amp_clean",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "ganancia_pct",
+         "value": 25
+        },
+        {
+         "name": "graves_pct",
+         "value": 55
+        },
+        {
+         "name": "medios_pct",
+         "value": 50
+        },
+        {
+         "name": "agudos_pct",
+         "value": 50
+        }
+       ]
+      }
+     ],
+     "post": [
+      {
+       "type": "geq",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "g50_db",
+         "value": -6
+        },
+        {
+         "name": "g125_db",
+         "value": -2
+        },
+        {
+         "name": "g315_db",
+         "value": 0
+        },
+        {
+         "name": "g800_db",
+         "value": 0
+        },
+        {
+         "name": "g2k_db",
+         "value": 1
+        },
+        {
+         "name": "g5k_db",
+         "value": -7
+        }
+       ]
+      },
+      {
+       "type": "spring",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "decay_pct",
+         "value": 25
+        },
+        {
+         "name": "mezcla_pct",
+         "value": 14
+        }
+       ]
+      }
+     ],
+     "gain_in_db": 0,
+     "gain_out_db": 0,
+     "tempo_bpm": 120,
+     "color": "#4caf50",
+     "scenes": []
+    },
+    {
+     "name": "Nylon Coro Suave",
+     "explanation": "Limpio con chorus muy sutil para cuerpo y movimiento, sin perder definición.",
+     "use_capture": false,
+     "capture": "",
+     "cab_ir": "",
+     "amp_on": true,
+     "amp_tone": {
+      "volume": 0,
+      "bass": 0,
+      "mid": 0,
+      "treble": 0,
+      "presence": 0,
+      "drive": 0
+     },
+     "pre": [
+      {
+       "type": "comp",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "umbral_db",
+         "value": -28
+        },
+        {
+         "name": "ratio_x10",
+         "value": 20
+        },
+        {
+         "name": "nivel_db",
+         "value": 2
+        }
+       ]
+      },
+      {
+       "type": "amp_clean",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "ganancia_pct",
+         "value": 22
+        },
+        {
+         "name": "graves_pct",
+         "value": 50
+        },
+        {
+         "name": "medios_pct",
+         "value": 52
+        },
+        {
+         "name": "agudos_pct",
+         "value": 58
+        }
+       ]
+      }
+     ],
+     "post": [
+      {
+       "type": "geq",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "g50_db",
+         "value": -6
+        },
+        {
+         "name": "g125_db",
+         "value": -2
+        },
+        {
+         "name": "g315_db",
+         "value": 0
+        },
+        {
+         "name": "g800_db",
+         "value": 0
+        },
+        {
+         "name": "g2k_db",
+         "value": 1
+        },
+        {
+         "name": "g5k_db",
+         "value": -7
+        }
+       ]
+      },
+      {
+       "type": "chorus",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "vel_chz",
+         "value": 80
+        },
+        {
+         "name": "prof_pct",
+         "value": 15
+        },
+        {
+         "name": "mezcla_pct",
+         "value": 20
+        }
+       ]
+      },
+      {
+       "type": "spring",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "decay_pct",
+         "value": 20
+        },
+        {
+         "name": "mezcla_pct",
+         "value": 10
+        }
+       ]
+      }
+     ],
+     "gain_in_db": 0,
+     "gain_out_db": 0,
+     "tempo_bpm": 120,
+     "color": "#81c784",
+     "scenes": []
+    },
+    {
+     "name": "Nylon Phaser Aire",
+     "explanation": "Limpio con phaser muy ligero para dar aire y espacio, volumen igual al resto.",
+     "use_capture": false,
+     "capture": "",
+     "cab_ir": "",
+     "amp_on": true,
+     "amp_tone": {
+      "volume": 0,
+      "bass": 0,
+      "mid": 0,
+      "treble": 0,
+      "presence": 0,
+      "drive": 0
+     },
+     "pre": [
+      {
+       "type": "comp",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "umbral_db",
+         "value": -28
+        },
+        {
+         "name": "ratio_x10",
+         "value": 20
+        },
+        {
+         "name": "nivel_db",
+         "value": 2
+        }
+       ]
+      },
+      {
+       "type": "amp_clean",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "ganancia_pct",
+         "value": 22
+        },
+        {
+         "name": "graves_pct",
+         "value": 50
+        },
+        {
+         "name": "medios_pct",
+         "value": 52
+        },
+        {
+         "name": "agudos_pct",
+         "value": 58
+        }
+       ]
+      }
+     ],
+     "post": [
+      {
+       "type": "geq",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "g50_db",
+         "value": -6
+        },
+        {
+         "name": "g125_db",
+         "value": -2
+        },
+        {
+         "name": "g315_db",
+         "value": 0
+        },
+        {
+         "name": "g800_db",
+         "value": 0
+        },
+        {
+         "name": "g2k_db",
+         "value": 1
+        },
+        {
+         "name": "g5k_db",
+         "value": -7
+        }
+       ]
+      },
+      {
+       "type": "phaser",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "vel_chz",
+         "value": 100
+        },
+        {
+         "name": "prof_pct",
+         "value": 15
+        },
+        {
+         "name": "mezcla_pct",
+         "value": 20
+        }
+       ]
+      },
+      {
+       "type": "spring",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "decay_pct",
+         "value": 20
+        },
+        {
+         "name": "mezcla_pct",
+         "value": 10
+        }
+       ]
+      }
+     ],
+     "gain_in_db": 0,
+     "gain_out_db": 0,
+     "tempo_bpm": 120,
+     "color": "#66bb6a",
+     "scenes": []
+    }
+   ]
+  },
+  {
+   "name": "Guitarra Acústica Metal",
+   "desc": "Guitarra acústica de cuerdas de metal: dos limpios brillantes y dos con moduladores suaves, volumen parejo entre sonidos.",
+   "presets": [
+    {
+     "name": "Acústica Limpio Puente",
+     "explanation": "Limpio brillante y articulado del puente, con compresor ligero y room corta.",
+     "use_capture": false,
+     "capture": "",
+     "cab_ir": "",
+     "amp_on": true,
+     "amp_tone": {
+      "volume": 0,
+      "bass": 0,
+      "mid": 0,
+      "treble": 0,
+      "presence": 0,
+      "drive": 0
+     },
+     "pre": [
+      {
+       "type": "comp",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "umbral_db",
+         "value": -26
+        },
+        {
+         "name": "ratio_x10",
+         "value": 25
+        },
+        {
+         "name": "nivel_db",
+         "value": 3
+        }
+       ]
+      },
+      {
+       "type": "amp_clean",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "ganancia_pct",
+         "value": 25
+        },
+        {
+         "name": "graves_pct",
+         "value": 50
+        },
+        {
+         "name": "medios_pct",
+         "value": 55
+        },
+        {
+         "name": "agudos_pct",
+         "value": 70
+        }
+       ]
+      }
+     ],
+     "post": [
+      {
+       "type": "geq",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "g50_db",
+         "value": -6
+        },
+        {
+         "name": "g125_db",
+         "value": -2
+        },
+        {
+         "name": "g315_db",
+         "value": 0
+        },
+        {
+         "name": "g800_db",
+         "value": 0
+        },
+        {
+         "name": "g2k_db",
+         "value": 1
+        },
+        {
+         "name": "g5k_db",
+         "value": -7
+        }
+       ]
+      },
+      {
+       "type": "room",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "tamano_pct",
+         "value": 15
+        },
+        {
+         "name": "mezcla_pct",
+         "value": 8
+        }
+       ]
+      }
+     ],
+     "gain_in_db": 0,
+     "gain_out_db": 0,
+     "tempo_bpm": 120,
+     "color": "#ffb74d",
+     "scenes": []
+    },
+    {
+     "name": "Acústica Limpio Cejilla",
+     "explanation": "Limpio más cálido y pleno, ideal para arpegios y cejilla.",
+     "use_capture": false,
+     "capture": "",
+     "cab_ir": "",
+     "amp_on": true,
+     "amp_tone": {
+      "volume": 0,
+      "bass": 0,
+      "mid": 0,
+      "treble": 0,
+      "presence": 0,
+      "drive": 0
+     },
+     "pre": [
+      {
+       "type": "comp",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "umbral_db",
+         "value": -26
+        },
+        {
+         "name": "ratio_x10",
+         "value": 25
+        },
+        {
+         "name": "nivel_db",
+         "value": 3
+        }
+       ]
+      },
+      {
+       "type": "amp_clean",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "ganancia_pct",
+         "value": 28
+        },
+        {
+         "name": "graves_pct",
+         "value": 58
+        },
+        {
+         "name": "medios_pct",
+         "value": 52
+        },
+        {
+         "name": "agudos_pct",
+         "value": 60
+        }
+       ]
+      }
+     ],
+     "post": [
+      {
+       "type": "geq",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "g50_db",
+         "value": -6
+        },
+        {
+         "name": "g125_db",
+         "value": -2
+        },
+        {
+         "name": "g315_db",
+         "value": 0
+        },
+        {
+         "name": "g800_db",
+         "value": 0
+        },
+        {
+         "name": "g2k_db",
+         "value": 1
+        },
+        {
+         "name": "g5k_db",
+         "value": -7
+        }
+       ]
+      },
+      {
+       "type": "room",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "tamano_pct",
+         "value": 20
+        },
+        {
+         "name": "mezcla_pct",
+         "value": 10
+        }
+       ]
+      }
+     ],
+     "gain_in_db": 0,
+     "gain_out_db": 0,
+     "tempo_bpm": 120,
+     "color": "#ffa726",
+     "scenes": []
+    },
+    {
+     "name": "Acústica Chorus Luz",
+     "explanation": "Limpio con chorus muy sutil para brillo y ancho, sin cambiar el volumen.",
+     "use_capture": false,
+     "capture": "",
+     "cab_ir": "",
+     "amp_on": true,
+     "amp_tone": {
+      "volume": 0,
+      "bass": 0,
+      "mid": 0,
+      "treble": 0,
+      "presence": 0,
+      "drive": 0
+     },
+     "pre": [
+      {
+       "type": "comp",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "umbral_db",
+         "value": -26
+        },
+        {
+         "name": "ratio_x10",
+         "value": 25
+        },
+        {
+         "name": "nivel_db",
+         "value": 3
+        }
+       ]
+      },
+      {
+       "type": "amp_clean",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "ganancia_pct",
+         "value": 26
+        },
+        {
+         "name": "graves_pct",
+         "value": 54
+        },
+        {
+         "name": "medios_pct",
+         "value": 54
+        },
+        {
+         "name": "agudos_pct",
+         "value": 65
+        }
+       ]
+      }
+     ],
+     "post": [
+      {
+       "type": "geq",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "g50_db",
+         "value": -6
+        },
+        {
+         "name": "g125_db",
+         "value": -2
+        },
+        {
+         "name": "g315_db",
+         "value": 0
+        },
+        {
+         "name": "g800_db",
+         "value": 0
+        },
+        {
+         "name": "g2k_db",
+         "value": 1
+        },
+        {
+         "name": "g5k_db",
+         "value": -7
+        }
+       ]
+      },
+      {
+       "type": "chorus",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "vel_chz",
+         "value": 90
+        },
+        {
+         "name": "prof_pct",
+         "value": 15
+        },
+        {
+         "name": "mezcla_pct",
+         "value": 20
+        }
+       ]
+      },
+      {
+       "type": "room",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "tamano_pct",
+         "value": 15
+        },
+        {
+         "name": "mezcla_pct",
+         "value": 8
+        }
+       ]
+      }
+     ],
+     "gain_in_db": 0,
+     "gain_out_db": 0,
+     "tempo_bpm": 120,
+     "color": "#ffcc80",
+     "scenes": []
+    },
+    {
+     "name": "Acústica Phaser Brisa",
+     "explanation": "Limpio con phaser ligero para movimiento suave, volumen igual al resto.",
+     "use_capture": false,
+     "capture": "",
+     "cab_ir": "",
+     "amp_on": true,
+     "amp_tone": {
+      "volume": 0,
+      "bass": 0,
+      "mid": 0,
+      "treble": 0,
+      "presence": 0,
+      "drive": 0
+     },
+     "pre": [
+      {
+       "type": "comp",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "umbral_db",
+         "value": -26
+        },
+        {
+         "name": "ratio_x10",
+         "value": 25
+        },
+        {
+         "name": "nivel_db",
+         "value": 3
+        }
+       ]
+      },
+      {
+       "type": "amp_clean",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "ganancia_pct",
+         "value": 26
+        },
+        {
+         "name": "graves_pct",
+         "value": 54
+        },
+        {
+         "name": "medios_pct",
+         "value": 54
+        },
+        {
+         "name": "agudos_pct",
+         "value": 65
+        }
+       ]
+      }
+     ],
+     "post": [
+      {
+       "type": "geq",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "g50_db",
+         "value": -6
+        },
+        {
+         "name": "g125_db",
+         "value": -2
+        },
+        {
+         "name": "g315_db",
+         "value": 0
+        },
+        {
+         "name": "g800_db",
+         "value": 0
+        },
+        {
+         "name": "g2k_db",
+         "value": 1
+        },
+        {
+         "name": "g5k_db",
+         "value": -7
+        }
+       ]
+      },
+      {
+       "type": "phaser",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "vel_chz",
+         "value": 110
+        },
+        {
+         "name": "prof_pct",
+         "value": 15
+        },
+        {
+         "name": "mezcla_pct",
+         "value": 20
+        }
+       ]
+      },
+      {
+       "type": "room",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "tamano_pct",
+         "value": 15
+        },
+        {
+         "name": "mezcla_pct",
+         "value": 8
+        }
+       ]
+      }
+     ],
+     "gain_in_db": 0,
+     "gain_out_db": 0,
+     "tempo_bpm": 120,
+     "color": "#ffb74d",
+     "scenes": []
+    }
+   ]
   }
  ],
  "tankg": [
