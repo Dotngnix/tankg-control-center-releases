@@ -542,22 +542,22 @@
   },
   {
    "name": "Orange Completa",
-   "desc": "Orange Rockerverb: limpio, crunch, rítmica y solo; usa la captura NAM «Orange Rockerverb 100» (la app ofrece subirla desde «Capturas e IR»).",
+   "desc": "Orange Rockerverb: limpio, crunch, rítmica y solo con la captura NAM «Orange Rockerverb 100» (la app la descarga de TONE3000 si falta).",
    "presets": [
     {
      "name": "Orange Completa Limpio",
-     "explanation": "Limpio brillante del Orange, con compresor y spring corto.",
+     "explanation": "Lo más limpio del Orange: menos entrada a la captura y compresor suave; se ensucia si atacas fuerte.",
      "use_capture": true,
      "capture": "Orange Rockerverb 100",
      "cab_ir": "",
      "amp_on": true,
      "amp_tone": {
-      "volume": 0,
+      "volume": 40,
       "bass": 0,
       "mid": 0,
-      "treble": 0,
+      "treble": 10,
       "presence": 0,
-      "drive": 0
+      "drive": -110
      },
      "pre": [
       {
@@ -579,65 +579,9 @@
          "value": 3
         }
        ]
-      },
-      {
-       "type": "amp_clean",
-       "on": true,
-       "branch": "",
-       "branch_db": 0,
-       "params": [
-        {
-         "name": "ganancia_pct",
-         "value": 30
-        },
-        {
-         "name": "graves_pct",
-         "value": 48
-        },
-        {
-         "name": "medios_pct",
-         "value": 50
-        },
-        {
-         "name": "agudos_pct",
-         "value": 60
-        }
-       ]
       }
      ],
      "post": [
-      {
-       "type": "geq",
-       "on": true,
-       "branch": "",
-       "branch_db": 0,
-       "params": [
-        {
-         "name": "g50_db",
-         "value": -6
-        },
-        {
-         "name": "g125_db",
-         "value": -2
-        },
-        {
-         "name": "g315_db",
-         "value": 0
-        },
-        {
-         "name": "g800_db",
-         "value": 0
-        },
-        {
-         "name": "g2k_db",
-         "value": 1
-        },
-        {
-         "name": "g5k_db",
-         "value": -7
-        }
-       ]
-      },
       {
        "type": "spring",
        "on": true,
@@ -663,20 +607,32 @@
     },
     {
      "name": "Orange Completa Crunch",
-     "explanation": "Crunch británico con BD2 empujando el ampli.",
+     "explanation": "Crunch británico: Blues Driver suave empujando el Orange.",
      "use_capture": true,
      "capture": "Orange Rockerverb 100",
      "cab_ir": "",
      "amp_on": true,
      "amp_tone": {
-      "volume": 0,
+      "volume": 10,
       "bass": 0,
       "mid": 0,
       "treble": 0,
       "presence": 0,
-      "drive": 0
+      "drive": -40
      },
      "pre": [
+      {
+       "type": "gate",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "umbral_db",
+         "value": -70
+        }
+       ]
+      },
       {
        "type": "bd2",
        "on": true,
@@ -696,65 +652,9 @@
          "value": -2
         }
        ]
-      },
-      {
-       "type": "amp_brit",
-       "on": true,
-       "branch": "",
-       "branch_db": 0,
-       "params": [
-        {
-         "name": "ganancia_pct",
-         "value": 48
-        },
-        {
-         "name": "graves_pct",
-         "value": 48
-        },
-        {
-         "name": "medios_pct",
-         "value": 56
-        },
-        {
-         "name": "agudos_pct",
-         "value": 56
-        }
-       ]
       }
      ],
      "post": [
-      {
-       "type": "geq",
-       "on": true,
-       "branch": "",
-       "branch_db": 0,
-       "params": [
-        {
-         "name": "g50_db",
-         "value": -3
-        },
-        {
-         "name": "g125_db",
-         "value": 1
-        },
-        {
-         "name": "g315_db",
-         "value": 0
-        },
-        {
-         "name": "g800_db",
-         "value": 1
-        },
-        {
-         "name": "g2k_db",
-         "value": 1
-        },
-        {
-         "name": "g5k_db",
-         "value": -10
-        }
-       ]
-      },
       {
        "type": "spring",
        "on": true,
@@ -780,7 +680,7 @@
     },
     {
      "name": "Orange Completa Rítmica",
-     "explanation": "Rítmica de rock con TS9 y room corta.",
+     "explanation": "Rítmica de rock: TS9 de boost (poco drive, mucho nivel) que aprieta los graves.",
      "use_capture": true,
      "capture": "Orange Rockerverb 100",
      "cab_ir": "",
@@ -795,6 +695,18 @@
      },
      "pre": [
       {
+       "type": "gate",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "umbral_db",
+         "value": -66
+        }
+       ]
+      },
+      {
        "type": "ts9",
        "on": true,
        "branch": "",
@@ -802,76 +714,20 @@
        "params": [
         {
          "name": "drive_pct",
-         "value": 25
+         "value": 10
         },
         {
          "name": "tono_pct",
-         "value": 52
-        },
-        {
-         "name": "nivel_db",
-         "value": 3
-        }
-       ]
-      },
-      {
-       "type": "amp_hi",
-       "on": true,
-       "branch": "",
-       "branch_db": 0,
-       "params": [
-        {
-         "name": "ganancia_pct",
-         "value": 62
-        },
-        {
-         "name": "graves_pct",
          "value": 55
         },
         {
-         "name": "medios_pct",
-         "value": 60
-        },
-        {
-         "name": "agudos_pct",
-         "value": 50
+         "name": "nivel_db",
+         "value": 5
         }
        ]
       }
      ],
      "post": [
-      {
-       "type": "geq",
-       "on": true,
-       "branch": "",
-       "branch_db": 0,
-       "params": [
-        {
-         "name": "g50_db",
-         "value": -3
-        },
-        {
-         "name": "g125_db",
-         "value": 1
-        },
-        {
-         "name": "g315_db",
-         "value": 0
-        },
-        {
-         "name": "g800_db",
-         "value": 1
-        },
-        {
-         "name": "g2k_db",
-         "value": 1
-        },
-        {
-         "name": "g5k_db",
-         "value": -10
-        }
-       ]
-      },
       {
        "type": "hybrid",
        "on": true,
@@ -897,20 +753,32 @@
     },
     {
      "name": "Orange Completa Solo",
-     "explanation": "Solo con Klon, más medios y delay.",
+     "explanation": "Solo: Klon por delante, más medios, delay de 400 ms y hall.",
      "use_capture": true,
      "capture": "Orange Rockerverb 100",
      "cab_ir": "",
      "amp_on": true,
      "amp_tone": {
-      "volume": 0,
+      "volume": 10,
       "bass": 0,
-      "mid": 0,
+      "mid": 20,
       "treble": 0,
       "presence": 0,
       "drive": 0
      },
      "pre": [
+      {
+       "type": "gate",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "umbral_db",
+         "value": -66
+        }
+       ]
+      },
       {
        "type": "klon",
        "on": true,
@@ -919,7 +787,7 @@
        "params": [
         {
          "name": "ganancia_pct",
-         "value": 20
+         "value": 30
         },
         {
          "name": "agudos_pct",
@@ -927,68 +795,12 @@
         },
         {
          "name": "nivel_db",
-         "value": 4
-        }
-       ]
-      },
-      {
-       "type": "amp_hi",
-       "on": true,
-       "branch": "",
-       "branch_db": 0,
-       "params": [
-        {
-         "name": "ganancia_pct",
-         "value": 45
-        },
-        {
-         "name": "graves_pct",
-         "value": 50
-        },
-        {
-         "name": "medios_pct",
-         "value": 62
-        },
-        {
-         "name": "agudos_pct",
-         "value": 50
+         "value": 3
         }
        ]
       }
      ],
      "post": [
-      {
-       "type": "geq",
-       "on": true,
-       "branch": "",
-       "branch_db": 0,
-       "params": [
-        {
-         "name": "g50_db",
-         "value": 0
-        },
-        {
-         "name": "g125_db",
-         "value": 1
-        },
-        {
-         "name": "g315_db",
-         "value": 0
-        },
-        {
-         "name": "g800_db",
-         "value": -1
-        },
-        {
-         "name": "g2k_db",
-         "value": 2
-        },
-        {
-         "name": "g5k_db",
-         "value": -10
-        }
-       ]
-      },
       {
        "type": "delay",
        "on": true,
@@ -997,7 +809,7 @@
        "params": [
         {
          "name": "tiempo_ms",
-         "value": 380
+         "value": 400
         },
         {
          "name": "realim_pct",
@@ -1037,20 +849,644 @@
      "gain_in_db": 0,
      "gain_out_db": 0,
      "tempo_bpm": 120,
-     "color": "#aa3300",
+     "color": "#ff9933",
      "scenes": []
     }
    ]
   },
   {
    "name": "Mesa Completa",
-   "desc": "Mesa Dual Rectifier: limpio, crunch, rítmica y solo; usa la captura NAM «Mesa Recto Red Boost» (la app ofrece subirla desde «Capturas e IR»).",
+   "desc": "Mesa Dual Rectifier (canal rojo con boost): suave, crunch, rítmica y solo con la captura NAM «Mesa Recto Red Boost» (la app la descarga de TONE3000 si falta).",
    "presets": [
     {
      "name": "Mesa Completa Limpio",
-     "explanation": "Limpio definido con compresor suave.",
+     "explanation": "Lo más suave que da esta captura de alta ganancia: mucha menos entrada y compresor; para arpegios con algo de grano.",
      "use_capture": true,
      "capture": "Mesa Recto Red Boost",
+     "cab_ir": "",
+     "amp_on": true,
+     "amp_tone": {
+      "volume": 50,
+      "bass": 0,
+      "mid": 0,
+      "treble": 0,
+      "presence": 0,
+      "drive": -120
+     },
+     "pre": [
+      {
+       "type": "comp",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "umbral_db",
+         "value": -26
+        },
+        {
+         "name": "ratio_x10",
+         "value": 30
+        },
+        {
+         "name": "nivel_db",
+         "value": 2
+        }
+       ]
+      }
+     ],
+     "post": [
+      {
+       "type": "spring",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "decay_pct",
+         "value": 30
+        },
+        {
+         "name": "mezcla_pct",
+         "value": 14
+        }
+       ]
+      }
+     ],
+     "gain_in_db": 0,
+     "gain_out_db": 0,
+     "tempo_bpm": 120,
+     "color": "#e53935",
+     "scenes": []
+    },
+    {
+     "name": "Mesa Completa Crunch",
+     "explanation": "Crunch grueso: entrada reducida a la mitad y compuerta suave.",
+     "use_capture": true,
+     "capture": "Mesa Recto Red Boost",
+     "cab_ir": "",
+     "amp_on": true,
+     "amp_tone": {
+      "volume": 20,
+      "bass": 0,
+      "mid": 0,
+      "treble": 0,
+      "presence": 0,
+      "drive": -60
+     },
+     "pre": [
+      {
+       "type": "sgate",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "umbral_db",
+         "value": -56
+        },
+        {
+         "name": "hush_pct",
+         "value": 30
+        }
+       ]
+      }
+     ],
+     "post": [
+      {
+       "type": "hybrid",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "tamano_pct",
+         "value": 25
+        },
+        {
+         "name": "mezcla_pct",
+         "value": 10
+        }
+       ]
+      }
+     ],
+     "gain_in_db": 0,
+     "gain_out_db": 0,
+     "tempo_bpm": 120,
+     "color": "#c62828",
+     "scenes": []
+    },
+    {
+     "name": "Mesa Completa Rítmica",
+     "explanation": "Metal moderno: Smart Gate y TS9 de boost para un ataque apretado.",
+     "use_capture": true,
+     "capture": "Mesa Recto Red Boost",
+     "cab_ir": "",
+     "amp_on": true,
+     "amp_tone": {
+      "volume": 0,
+      "bass": -10,
+      "mid": 0,
+      "treble": 0,
+      "presence": 0,
+      "drive": 0
+     },
+     "pre": [
+      {
+       "type": "sgate",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "umbral_db",
+         "value": -50
+        },
+        {
+         "name": "hush_pct",
+         "value": 50
+        }
+       ]
+      },
+      {
+       "type": "ts9",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "drive_pct",
+         "value": 0
+        },
+        {
+         "name": "tono_pct",
+         "value": 60
+        },
+        {
+         "name": "nivel_db",
+         "value": 6
+        }
+       ]
+      }
+     ],
+     "post": [
+      {
+       "type": "hybrid",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "tamano_pct",
+         "value": 20
+        },
+        {
+         "name": "mezcla_pct",
+         "value": 8
+        }
+       ]
+      }
+     ],
+     "gain_in_db": 0,
+     "gain_out_db": 0,
+     "tempo_bpm": 120,
+     "color": "#b71c1c",
+     "scenes": []
+    },
+    {
+     "name": "Mesa Completa Solo",
+     "explanation": "Solo: el mismo boost, más medios, delay sincronizado y room.",
+     "use_capture": true,
+     "capture": "Mesa Recto Red Boost",
+     "cab_ir": "",
+     "amp_on": true,
+     "amp_tone": {
+      "volume": 10,
+      "bass": 0,
+      "mid": 25,
+      "treble": 0,
+      "presence": 0,
+      "drive": 0
+     },
+     "pre": [
+      {
+       "type": "sgate",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "umbral_db",
+         "value": -52
+        },
+        {
+         "name": "hush_pct",
+         "value": 40
+        }
+       ]
+      },
+      {
+       "type": "ts9",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "drive_pct",
+         "value": 10
+        },
+        {
+         "name": "tono_pct",
+         "value": 58
+        },
+        {
+         "name": "nivel_db",
+         "value": 6
+        }
+       ]
+      }
+     ],
+     "post": [
+      {
+       "type": "delay",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "sync",
+         "value": 3
+        },
+        {
+         "name": "realim_pct",
+         "value": 30
+        },
+        {
+         "name": "mezcla_pct",
+         "value": 20
+        }
+       ]
+      },
+      {
+       "type": "hybrid",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "tamano_pct",
+         "value": 35
+        },
+        {
+         "name": "mezcla_pct",
+         "value": 14
+        }
+       ]
+      }
+     ],
+     "gain_in_db": 0,
+     "gain_out_db": 0,
+     "tempo_bpm": 120,
+     "color": "#ef5350",
+     "scenes": []
+    }
+   ]
+  },
+  {
+   "name": "Bajo Ampeg Completo",
+   "desc": "Ampeg SVT-CL con la IR de gabinete Ampeg 8x10: limpio, crunch, rítmica y solo (la app descarga de TONE3000 la captura y la IR si faltan).",
+   "presets": [
+    {
+     "name": "Bajo Ampeg Limpio",
+     "explanation": "Bajo limpio y firme: compresor y gabinete 8x10.",
+     "use_capture": true,
+     "capture": "Ampeg SVT-CL",
+     "cab_ir": "Ampeg 8x10",
+     "amp_on": true,
+     "amp_tone": {
+      "volume": 0,
+      "bass": 0,
+      "mid": 0,
+      "treble": 0,
+      "presence": 0,
+      "drive": -40
+     },
+     "pre": [
+      {
+       "type": "comp",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "umbral_db",
+         "value": -24
+        },
+        {
+         "name": "ratio_x10",
+         "value": 40
+        },
+        {
+         "name": "nivel_db",
+         "value": 4
+        }
+       ]
+      }
+     ],
+     "post": [
+      {
+       "type": "ir",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": []
+      },
+      {
+       "type": "basseq",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "graves_db",
+         "value": 1
+        }
+       ]
+      }
+     ],
+     "gain_in_db": 0,
+     "gain_out_db": 0,
+     "tempo_bpm": 120,
+     "color": "#66bb6a",
+     "scenes": []
+    },
+    {
+     "name": "Bajo Ampeg Crunch",
+     "explanation": "Válvula empujada: más entrada a la captura.",
+     "use_capture": true,
+     "capture": "Ampeg SVT-CL",
+     "cab_ir": "Ampeg 8x10",
+     "amp_on": true,
+     "amp_tone": {
+      "volume": -20,
+      "bass": 0,
+      "mid": 0,
+      "treble": 0,
+      "presence": 0,
+      "drive": 50
+     },
+     "pre": [
+      {
+       "type": "comp",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "umbral_db",
+         "value": -24
+        },
+        {
+         "name": "ratio_x10",
+         "value": 40
+        },
+        {
+         "name": "nivel_db",
+         "value": 4
+        }
+       ]
+      }
+     ],
+     "post": [
+      {
+       "type": "ir",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": []
+      },
+      {
+       "type": "basseq",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "graves_db",
+         "value": 1
+        },
+        {
+         "name": "altos_db",
+         "value": 1
+        }
+       ]
+      }
+     ],
+     "gain_in_db": 0,
+     "gain_out_db": 0,
+     "tempo_bpm": 120,
+     "color": "#4caf50",
+     "scenes": []
+    },
+    {
+     "name": "Bajo Ampeg Rítmica",
+     "explanation": "Rock: B7K mezclado con el limpio para gruñido sin perder graves.",
+     "use_capture": true,
+     "capture": "Ampeg SVT-CL",
+     "cab_ir": "Ampeg 8x10",
+     "amp_on": true,
+     "amp_tone": {
+      "volume": 0,
+      "bass": 0,
+      "mid": 0,
+      "treble": 0,
+      "presence": 0,
+      "drive": 0
+     },
+     "pre": [
+      {
+       "type": "comp",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "umbral_db",
+         "value": -26
+        },
+        {
+         "name": "ratio_x10",
+         "value": 50
+        },
+        {
+         "name": "nivel_db",
+         "value": 5
+        }
+       ]
+      },
+      {
+       "type": "b7k",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "drive_pct",
+         "value": 45
+        },
+        {
+         "name": "blend_pct",
+         "value": 45
+        },
+        {
+         "name": "graves_db",
+         "value": -3
+        }
+       ]
+      }
+     ],
+     "post": [
+      {
+       "type": "ir",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": []
+      },
+      {
+       "type": "basseq",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "graves_db",
+         "value": 2
+        },
+        {
+         "name": "altos_db",
+         "value": 2
+        }
+       ]
+      }
+     ],
+     "gain_in_db": 0,
+     "gain_out_db": 0,
+     "tempo_bpm": 120,
+     "color": "#43a047",
+     "scenes": []
+    },
+    {
+     "name": "Bajo Ampeg Solo",
+     "explanation": "Solo de bajo: medios al frente y delay corto.",
+     "use_capture": true,
+     "capture": "Ampeg SVT-CL",
+     "cab_ir": "Ampeg 8x10",
+     "amp_on": true,
+     "amp_tone": {
+      "volume": 10,
+      "bass": 0,
+      "mid": 0,
+      "treble": 0,
+      "presence": 0,
+      "drive": 0
+     },
+     "pre": [
+      {
+       "type": "comp",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "umbral_db",
+         "value": -26
+        },
+        {
+         "name": "ratio_x10",
+         "value": 40
+        },
+        {
+         "name": "nivel_db",
+         "value": 4
+        }
+       ]
+      },
+      {
+       "type": "b7k",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "drive_pct",
+         "value": 30
+        },
+        {
+         "name": "blend_pct",
+         "value": 35
+        }
+       ]
+      }
+     ],
+     "post": [
+      {
+       "type": "ir",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": []
+      },
+      {
+       "type": "basseq",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "medios_db",
+         "value": 3
+        }
+       ]
+      },
+      {
+       "type": "delay",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "tiempo_ms",
+         "value": 250
+        },
+        {
+         "name": "realim_pct",
+         "value": 20
+        },
+        {
+         "name": "mezcla_pct",
+         "value": 18
+        }
+       ]
+      }
+     ],
+     "gain_in_db": 0,
+     "gain_out_db": 0,
+     "tempo_bpm": 120,
+     "color": "#388e3c",
+     "scenes": []
+    }
+   ]
+  },
+  {
+   "name": "Capturas · Clásicos avanzados",
+   "desc": "Fender Super Reverb, Tweed Bassman, Marshall JTM-100 y Jubilee: escenas, dos pedales en serie o en paralelo (la app descarga de TONE3000 las capturas que falten).",
+   "presets": [
+    {
+     "name": "Super Reverb Escenas",
+     "explanation": "Un preset, cuatro escenas: 1 limpio, 2 chorus, 3 Klon, 4 solo con Klon + Blues Driver y delay.",
+     "use_capture": true,
+     "capture": "Fender Super Reverb",
      "cab_ir": "",
      "amp_on": true,
      "amp_tone": {
@@ -1083,60 +1519,80 @@
        ]
       },
       {
-       "type": "amp_clean",
-       "on": true,
+       "type": "klon",
+       "on": false,
        "branch": "",
        "branch_db": 0,
        "params": [
         {
          "name": "ganancia_pct",
-         "value": 30
+         "value": 35
         },
         {
-         "name": "graves_pct",
-         "value": 48
+         "name": "nivel_db",
+         "value": 1
+        }
+       ]
+      },
+      {
+       "type": "bd2",
+       "on": false,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "drive_pct",
+         "value": 35
         },
         {
-         "name": "medios_pct",
-         "value": 50
+         "name": "tono_pct",
+         "value": 55
         },
         {
-         "name": "agudos_pct",
-         "value": 60
+         "name": "nivel_db",
+         "value": -3
         }
        ]
       }
      ],
      "post": [
       {
-       "type": "geq",
-       "on": true,
+       "type": "chorus",
+       "on": false,
        "branch": "",
        "branch_db": 0,
        "params": [
         {
-         "name": "g50_db",
-         "value": -6
+         "name": "vel_chz",
+         "value": 60
         },
         {
-         "name": "g125_db",
-         "value": -2
+         "name": "prof_pct",
+         "value": 35
         },
         {
-         "name": "g315_db",
-         "value": 0
+         "name": "mezcla_pct",
+         "value": 35
+        }
+       ]
+      },
+      {
+       "type": "vintage",
+       "on": false,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "tiempo_ms",
+         "value": 380
         },
         {
-         "name": "g800_db",
-         "value": 0
+         "name": "realim_pct",
+         "value": 30
         },
         {
-         "name": "g2k_db",
-         "value": 1
-        },
-        {
-         "name": "g5k_db",
-         "value": -7
+         "name": "mezcla_pct",
+         "value": 22
         }
        ]
       },
@@ -1148,7 +1604,142 @@
        "params": [
         {
          "name": "decay_pct",
+         "value": 35
+        },
+        {
+         "name": "mezcla_pct",
+         "value": 18
+        }
+       ]
+      }
+     ],
+     "gain_in_db": 0,
+     "gain_out_db": 0,
+     "tempo_bpm": 120,
+     "color": "#4fc3f7",
+     "scenes": [
+      {
+       "name": "Limpio",
+       "on": [
+        1,
+        6
+       ],
+       "amp_on": true
+      },
+      {
+       "name": "Chorus",
+       "on": [
+        1,
+        4,
+        6
+       ],
+       "amp_on": true
+      },
+      {
+       "name": "Klon",
+       "on": [
+        1,
+        2,
+        6
+       ],
+       "amp_on": true
+      },
+      {
+       "name": "Solo",
+       "on": [
+        1,
+        2,
+        3,
+        5,
+        6
+       ],
+       "amp_on": true
+      }
+     ]
+    },
+    {
+     "name": "Bassman Klon + BD",
+     "explanation": "Dos pedales en serie: el Klon empuja al Blues Driver y los dos al Tweed Bassman; blues con cuerpo y medios.",
+     "use_capture": true,
+     "capture": "Fender Tweed Bassman",
+     "cab_ir": "",
+     "amp_on": true,
+     "amp_tone": {
+      "volume": 0,
+      "bass": 0,
+      "mid": 0,
+      "treble": 0,
+      "presence": 0,
+      "drive": -20
+     },
+     "pre": [
+      {
+       "type": "gate",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "umbral_db",
+         "value": -70
+        }
+       ]
+      },
+      {
+       "type": "klon",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "ganancia_pct",
          "value": 30
+        },
+        {
+         "name": "agudos_pct",
+         "value": 50
+        },
+        {
+         "name": "nivel_db",
+         "value": 0
+        },
+        {
+         "name": "mezcla_pct",
+         "value": 60
+        }
+       ]
+      },
+      {
+       "type": "bd2",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "drive_pct",
+         "value": 35
+        },
+        {
+         "name": "tono_pct",
+         "value": 50
+        },
+        {
+         "name": "nivel_db",
+         "value": -4
+        }
+       ]
+      }
+     ],
+     "post": [
+      {
+       "type": "plate",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "decay_pct",
+         "value": 35
         },
         {
          "name": "mezcla_pct",
@@ -1160,14 +1751,14 @@
      "gain_in_db": 0,
      "gain_out_db": 0,
      "tempo_bpm": 120,
-     "color": "#80deea",
+     "color": "#ffb74d",
      "scenes": []
     },
     {
-     "name": "Mesa Completa Crunch",
-     "explanation": "Crunch versátil con BD2.",
+     "name": "Plexi TS ‖ Fuzz",
+     "explanation": "Dos pedales en paralelo delante del JTM-100: TS9 en la rama A (ataque y medios) y Fuzz Face en la B (cuerpo y sustain), sumados.",
      "use_capture": true,
-     "capture": "Mesa Recto Red Boost",
+     "capture": "Marshall JTM-100 Crunch",
      "cab_ir": "",
      "amp_on": true,
      "amp_tone": {
@@ -1180,18 +1771,30 @@
      },
      "pre": [
       {
-       "type": "bd2",
+       "type": "gate",
        "on": true,
        "branch": "",
        "branch_db": 0,
        "params": [
         {
+         "name": "umbral_db",
+         "value": -64
+        }
+       ]
+      },
+      {
+       "type": "ts9",
+       "on": true,
+       "branch": "A",
+       "branch_db": 0,
+       "params": [
+        {
          "name": "drive_pct",
-         "value": 30
+         "value": 40
         },
         {
          "name": "tono_pct",
-         "value": 52
+         "value": 58
         },
         {
          "name": "nivel_db",
@@ -1200,180 +1803,27 @@
        ]
       },
       {
-       "type": "amp_brit",
+       "type": "fuzzface",
        "on": true,
-       "branch": "",
-       "branch_db": 0,
+       "branch": "B",
+       "branch_db": -4,
        "params": [
         {
-         "name": "ganancia_pct",
-         "value": 48
-        },
-        {
-         "name": "graves_pct",
-         "value": 48
-        },
-        {
-         "name": "medios_pct",
-         "value": 56
-        },
-        {
-         "name": "agudos_pct",
-         "value": 56
-        }
-       ]
-      }
-     ],
-     "post": [
-      {
-       "type": "geq",
-       "on": true,
-       "branch": "",
-       "branch_db": 0,
-       "params": [
-        {
-         "name": "g50_db",
-         "value": -3
-        },
-        {
-         "name": "g125_db",
-         "value": 1
-        },
-        {
-         "name": "g315_db",
-         "value": 0
-        },
-        {
-         "name": "g800_db",
-         "value": 1
-        },
-        {
-         "name": "g2k_db",
-         "value": 1
-        },
-        {
-         "name": "g5k_db",
-         "value": -10
-        }
-       ]
-      },
-      {
-       "type": "spring",
-       "on": true,
-       "branch": "",
-       "branch_db": 0,
-       "params": [
-        {
-         "name": "decay_pct",
-         "value": 30
-        },
-        {
-         "name": "mezcla_pct",
-         "value": 14
-        }
-       ]
-      }
-     ],
-     "gain_in_db": 0,
-     "gain_out_db": 0,
-     "tempo_bpm": 120,
-     "color": "#ffcc80",
-     "scenes": []
-    },
-    {
-     "name": "Mesa Completa Rítmica",
-     "explanation": "Rítmica de metal moderno con TS9.",
-     "use_capture": true,
-     "capture": "Mesa Recto Red Boost",
-     "cab_ir": "",
-     "amp_on": true,
-     "amp_tone": {
-      "volume": 0,
-      "bass": 0,
-      "mid": 0,
-      "treble": 0,
-      "presence": 0,
-      "drive": 0
-     },
-     "pre": [
-      {
-       "type": "ts9",
-       "on": true,
-       "branch": "",
-       "branch_db": 0,
-       "params": [
-        {
-         "name": "drive_pct",
-         "value": 25
+         "name": "fuzz_pct",
+         "value": 65
         },
         {
          "name": "tono_pct",
-         "value": 52
-        },
-        {
-         "name": "nivel_db",
-         "value": 3
-        }
-       ]
-      },
-      {
-       "type": "amp_hi",
-       "on": true,
-       "branch": "",
-       "branch_db": 0,
-       "params": [
-        {
-         "name": "ganancia_pct",
-         "value": 62
-        },
-        {
-         "name": "graves_pct",
          "value": 55
         },
         {
-         "name": "medios_pct",
-         "value": 60
-        },
-        {
-         "name": "agudos_pct",
-         "value": 50
+         "name": "nivel_db",
+         "value": -8
         }
        ]
       }
      ],
      "post": [
-      {
-       "type": "geq",
-       "on": true,
-       "branch": "",
-       "branch_db": 0,
-       "params": [
-        {
-         "name": "g50_db",
-         "value": -3
-        },
-        {
-         "name": "g125_db",
-         "value": 1
-        },
-        {
-         "name": "g315_db",
-         "value": 0
-        },
-        {
-         "name": "g800_db",
-         "value": 1
-        },
-        {
-         "name": "g2k_db",
-         "value": 1
-        },
-        {
-         "name": "g5k_db",
-         "value": -10
-        }
-       ]
-      },
       {
        "type": "hybrid",
        "on": true,
@@ -1382,11 +1832,11 @@
        "params": [
         {
          "name": "tamano_pct",
-         "value": 25
+         "value": 30
         },
         {
          "name": "mezcla_pct",
-         "value": 10
+         "value": 12
         }
        ]
       }
@@ -1394,14 +1844,14 @@
      "gain_in_db": 0,
      "gain_out_db": 0,
      "tempo_bpm": 120,
-     "color": "#ef5350",
+     "color": "#ff7043",
      "scenes": []
     },
     {
-     "name": "Mesa Completa Solo",
-     "explanation": "Solo con Klon, delay y reverb.",
+     "name": "Jubilee Solo Pro",
+     "explanation": "Escenas para un tema: 1 rítmica, 2 empuje con TS9, 3 solo con boost + TS9, medios y delay doble, 4 ambiente.",
      "use_capture": true,
-     "capture": "Mesa Recto Red Boost",
+     "capture": "Marshall Jubilee Drive",
      "cab_ir": "",
      "amp_on": true,
      "amp_tone": {
@@ -1414,104 +1864,84 @@
      },
      "pre": [
       {
-       "type": "klon",
+       "type": "gate",
        "on": true,
        "branch": "",
        "branch_db": 0,
        "params": [
         {
-         "name": "ganancia_pct",
-         "value": 20
-        },
+         "name": "umbral_db",
+         "value": -64
+        }
+       ]
+      },
+      {
+       "type": "boost",
+       "on": false,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
         {
-         "name": "agudos_pct",
-         "value": 52
-        },
-        {
-         "name": "nivel_db",
+         "name": "ganancia_db",
          "value": 4
         }
        ]
       },
       {
-       "type": "amp_hi",
-       "on": true,
+       "type": "ts9",
+       "on": false,
        "branch": "",
        "branch_db": 0,
        "params": [
         {
-         "name": "ganancia_pct",
-         "value": 45
+         "name": "drive_pct",
+         "value": 15
         },
         {
-         "name": "graves_pct",
-         "value": 50
+         "name": "tono_pct",
+         "value": 55
         },
         {
-         "name": "medios_pct",
-         "value": 62
-        },
-        {
-         "name": "agudos_pct",
-         "value": 50
+         "name": "nivel_db",
+         "value": 3
         }
        ]
       }
      ],
      "post": [
       {
-       "type": "geq",
-       "on": true,
+       "type": "eq",
+       "on": false,
        "branch": "",
        "branch_db": 0,
        "params": [
         {
-         "name": "g50_db",
-         "value": 0
+         "name": "medios_db",
+         "value": 3
         },
         {
-         "name": "g125_db",
-         "value": 1
-        },
-        {
-         "name": "g315_db",
-         "value": 0
-        },
-        {
-         "name": "g800_db",
-         "value": -1
-        },
-        {
-         "name": "g2k_db",
-         "value": 2
-        },
-        {
-         "name": "g5k_db",
-         "value": -10
+         "name": "medios_hz",
+         "value": 800
         }
        ]
       },
       {
-       "type": "delay",
-       "on": true,
+       "type": "dualdelay",
+       "on": false,
        "branch": "",
        "branch_db": 0,
        "params": [
         {
-         "name": "tiempo_ms",
-         "value": 380
+         "name": "sync",
+         "value": 2
         },
         {
          "name": "realim_pct",
-         "value": 28
+         "value": 35
         },
         {
          "name": "mezcla_pct",
-         "value": 22
-        },
-        {
-         "name": "amort_pct",
-         "value": 45
+         "value": 24
         }
        ]
       },
@@ -1540,20 +1970,518 @@
      "gain_out_db": 0,
      "tempo_bpm": 120,
      "color": "#ab47bc",
+     "scenes": [
+      {
+       "name": "Ritmica",
+       "on": [
+        1,
+        6
+       ],
+       "amp_on": true
+      },
+      {
+       "name": "Empuje",
+       "on": [
+        1,
+        3,
+        6
+       ],
+       "amp_on": true
+      },
+      {
+       "name": "Solo",
+       "on": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+       ],
+       "amp_on": true
+      },
+      {
+       "name": "Ambiente",
+       "on": [
+        1,
+        5,
+        6
+       ],
+       "amp_on": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Capturas · Alta ganancia avanzada",
+   "desc": "Friedman BE-100, Orange Rockerverb y Mesa Rectifier con dos pedales en serie o en paralelo, octavas y escenas (la app descarga de TONE3000 las capturas que falten).",
+   "presets": [
+    {
+     "name": "Friedman Klon + TS9",
+     "explanation": "Dos pedales en serie: Klon suave y TS9 de boost apretando al Friedman; hard rock moderno con definición.",
+     "use_capture": true,
+     "capture": "Friedman BE-100 Drive",
+     "cab_ir": "",
+     "amp_on": true,
+     "amp_tone": {
+      "volume": 0,
+      "bass": 0,
+      "mid": 0,
+      "treble": 0,
+      "presence": 0,
+      "drive": 0
+     },
+     "pre": [
+      {
+       "type": "sgate",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "umbral_db",
+         "value": -54
+        },
+        {
+         "name": "hush_pct",
+         "value": 40
+        }
+       ]
+      },
+      {
+       "type": "klon",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "ganancia_pct",
+         "value": 20
+        },
+        {
+         "name": "nivel_db",
+         "value": 2
+        },
+        {
+         "name": "mezcla_pct",
+         "value": 50
+        }
+       ]
+      },
+      {
+       "type": "ts9",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "drive_pct",
+         "value": 5
+        },
+        {
+         "name": "tono_pct",
+         "value": 58
+        },
+        {
+         "name": "nivel_db",
+         "value": 5
+        }
+       ]
+      }
+     ],
+     "post": [
+      {
+       "type": "eq",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "medios_db",
+         "value": 2
+        },
+        {
+         "name": "medios_hz",
+         "value": 700
+        }
+       ]
+      },
+      {
+       "type": "hybrid",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "tamano_pct",
+         "value": 25
+        },
+        {
+         "name": "mezcla_pct",
+         "value": 10
+        }
+       ]
+      }
+     ],
+     "gain_in_db": 0,
+     "gain_out_db": 0,
+     "tempo_bpm": 120,
+     "color": "#ff5252",
+     "scenes": []
+    },
+    {
+     "name": "Orange Muff ‖ Limpio",
+     "explanation": "Stoner: la rama A deja pasar la guitarra tal cual y la B lleva Muff; el Orange recibe las dos, el ataque se oye debajo del fuzz.",
+     "use_capture": true,
+     "capture": "Orange Rockerverb 100",
+     "cab_ir": "",
+     "amp_on": true,
+     "amp_tone": {
+      "volume": 0,
+      "bass": 0,
+      "mid": 0,
+      "treble": 0,
+      "presence": 0,
+      "drive": -30
+     },
+     "pre": [
+      {
+       "type": "gate",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "umbral_db",
+         "value": -62
+        }
+       ]
+      },
+      {
+       "type": "eq",
+       "on": true,
+       "branch": "A",
+       "branch_db": -2,
+       "params": []
+      },
+      {
+       "type": "muff",
+       "on": true,
+       "branch": "B",
+       "branch_db": -3,
+       "params": [
+        {
+         "name": "sustain_pct",
+         "value": 70
+        },
+        {
+         "name": "tono_pct",
+         "value": 45
+        },
+        {
+         "name": "nivel_db",
+         "value": -8
+        }
+       ]
+      }
+     ],
+     "post": [
+      {
+       "type": "hybrid",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "tamano_pct",
+         "value": 30
+        },
+        {
+         "name": "mezcla_pct",
+         "value": 14
+        }
+       ]
+      }
+     ],
+     "gain_in_db": 0,
+     "gain_out_db": 0,
+     "tempo_bpm": 120,
+     "color": "#ff6d00",
+     "scenes": []
+    },
+    {
+     "name": "Recto Escenas",
+     "explanation": "Metal en vivo: 1 rítmica, 2 boost, 3 solo con delay, 4 ambiente con chorus.",
+     "use_capture": true,
+     "capture": "Mesa Recto Red Boost",
+     "cab_ir": "",
+     "amp_on": true,
+     "amp_tone": {
+      "volume": 0,
+      "bass": 0,
+      "mid": 0,
+      "treble": 0,
+      "presence": 0,
+      "drive": 0
+     },
+     "pre": [
+      {
+       "type": "sgate",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "umbral_db",
+         "value": -50
+        },
+        {
+         "name": "hush_pct",
+         "value": 50
+        }
+       ]
+      },
+      {
+       "type": "ts9",
+       "on": false,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "drive_pct",
+         "value": 0
+        },
+        {
+         "name": "tono_pct",
+         "value": 60
+        },
+        {
+         "name": "nivel_db",
+         "value": 6
+        }
+       ]
+      }
+     ],
+     "post": [
+      {
+       "type": "chorus",
+       "on": false,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "vel_chz",
+         "value": 50
+        },
+        {
+         "name": "prof_pct",
+         "value": 30
+        },
+        {
+         "name": "mezcla_pct",
+         "value": 30
+        }
+       ]
+      },
+      {
+       "type": "delay",
+       "on": false,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "sync",
+         "value": 3
+        },
+        {
+         "name": "realim_pct",
+         "value": 30
+        },
+        {
+         "name": "mezcla_pct",
+         "value": 20
+        }
+       ]
+      },
+      {
+       "type": "hybrid",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "tamano_pct",
+         "value": 30
+        },
+        {
+         "name": "mezcla_pct",
+         "value": 12
+        }
+       ]
+      }
+     ],
+     "gain_in_db": 0,
+     "gain_out_db": 0,
+     "tempo_bpm": 140,
+     "color": "#d32f2f",
+     "scenes": [
+      {
+       "name": "Ritmica",
+       "on": [
+        1,
+        5
+       ],
+       "amp_on": true
+      },
+      {
+       "name": "Boost",
+       "on": [
+        1,
+        2,
+        5
+       ],
+       "amp_on": true
+      },
+      {
+       "name": "Solo",
+       "on": [
+        1,
+        2,
+        4,
+        5
+       ],
+       "amp_on": true
+      },
+      {
+       "name": "Ambiente",
+       "on": [
+        1,
+        3,
+        4,
+        5
+       ],
+       "amp_on": true
+      }
+     ]
+    },
+    {
+     "name": "Recto Octava ‖",
+     "explanation": "Rama A: la guitarra tal cual; rama B: una octava abajo pura; las dos con TS9 de boost al Rectifier: riff enorme sin el «glitch» del octavador en serie.",
+     "use_capture": true,
+     "capture": "Mesa Recto Red Boost",
+     "cab_ir": "",
+     "amp_on": true,
+     "amp_tone": {
+      "volume": 0,
+      "bass": -15,
+      "mid": 0,
+      "treble": 0,
+      "presence": 0,
+      "drive": 0
+     },
+     "pre": [
+      {
+       "type": "sgate",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "umbral_db",
+         "value": -50
+        },
+        {
+         "name": "hush_pct",
+         "value": 50
+        }
+       ]
+      },
+      {
+       "type": "boost",
+       "on": true,
+       "branch": "A",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "ganancia_db",
+         "value": 0
+        }
+       ]
+      },
+      {
+       "type": "pitchpro",
+       "on": true,
+       "branch": "B",
+       "branch_db": -4,
+       "params": [
+        {
+         "name": "semitonos_st",
+         "value": -12
+        },
+        {
+         "name": "mezcla_pct",
+         "value": 100
+        }
+       ]
+      },
+      {
+       "type": "ts9",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "drive_pct",
+         "value": 0
+        },
+        {
+         "name": "tono_pct",
+         "value": 60
+        },
+        {
+         "name": "nivel_db",
+         "value": 5
+        }
+       ]
+      }
+     ],
+     "post": [
+      {
+       "type": "hybrid",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "tamano_pct",
+         "value": 20
+        },
+        {
+         "name": "mezcla_pct",
+         "value": 8
+        }
+       ]
+      }
+     ],
+     "gain_in_db": 0,
+     "gain_out_db": 0,
+     "tempo_bpm": 120,
+     "color": "#8e24aa",
      "scenes": []
     }
    ]
   },
   {
-   "name": "Bajo Ampeg Completo",
-   "desc": "Bajo con Ampeg SVT: limpio, crunch leve, rítmica y solo; usa la captura NAM «Ampeg SVT-CL» (la app ofrece subirla desde «Capturas e IR»).",
+   "name": "Capturas · Bajo SVT avanzado",
+   "desc": "Ampeg SVT-CL con la IR Ampeg 8x10: dos pedales en paralelo, synth y escenas (la app descarga de TONE3000 la captura y la IR si faltan).",
    "presets": [
     {
-     "name": "Bajo Ampeg Limpio",
-     "explanation": "Bajo limpio y definido con compresor.",
+     "name": "SVT Limpio ‖ B7K",
+     "explanation": "Dos pedales en paralelo: rama A limpia (graves intactos) y rama B con B7K saturado; como un rack de estudio.",
      "use_capture": true,
      "capture": "Ampeg SVT-CL",
-     "cab_ir": "",
+     "cab_ir": "Ampeg 8x10",
      "amp_on": true,
      "amp_tone": {
       "volume": 0,
@@ -1576,464 +2504,67 @@
         },
         {
          "name": "ratio_x10",
-         "value": 25
+         "value": 40
         },
         {
          "name": "nivel_db",
-         "value": 2
+         "value": 4
         }
        ]
       },
       {
-       "type": "amp_clean",
+       "type": "eq",
        "on": true,
-       "branch": "",
+       "branch": "A",
        "branch_db": 0,
-       "params": [
-        {
-         "name": "ganancia_pct",
-         "value": 25
-        },
-        {
-         "name": "graves_pct",
-         "value": 55
-        },
-        {
-         "name": "medios_pct",
-         "value": 50
-        },
-        {
-         "name": "agudos_pct",
-         "value": 45
-        }
-       ]
-      }
-     ],
-     "post": [
-      {
-       "type": "geq",
-       "on": true,
-       "branch": "",
-       "branch_db": 0,
-       "params": [
-        {
-         "name": "g50_db",
-         "value": -3
-        },
-        {
-         "name": "g125_db",
-         "value": 1
-        },
-        {
-         "name": "g315_db",
-         "value": 0
-        },
-        {
-         "name": "g800_db",
-         "value": 1
-        },
-        {
-         "name": "g2k_db",
-         "value": 1
-        },
-        {
-         "name": "g5k_db",
-         "value": -10
-        }
-       ]
+       "params": []
       },
       {
-       "type": "spring",
+       "type": "b7k",
        "on": true,
-       "branch": "",
-       "branch_db": 0,
-       "params": [
-        {
-         "name": "decay_pct",
-         "value": 20
-        },
-        {
-         "name": "mezcla_pct",
-         "value": 10
-        }
-       ]
-      }
-     ],
-     "gain_in_db": 0,
-     "gain_out_db": 0,
-     "tempo_bpm": 120,
-     "color": "#4caf50",
-     "scenes": []
-    },
-    {
-     "name": "Bajo Ampeg Crunch",
-     "explanation": "Bajo con un poco de overdrive de válvula.",
-     "use_capture": true,
-     "capture": "Ampeg SVT-CL",
-     "cab_ir": "",
-     "amp_on": true,
-     "amp_tone": {
-      "volume": 0,
-      "bass": 0,
-      "mid": 0,
-      "treble": 0,
-      "presence": 0,
-      "drive": 0
-     },
-     "pre": [
-      {
-       "type": "ts9",
-       "on": true,
-       "branch": "",
-       "branch_db": 0,
+       "branch": "B",
+       "branch_db": -4,
        "params": [
         {
          "name": "drive_pct",
-         "value": 20
+         "value": 65
         },
         {
-         "name": "tono_pct",
-         "value": 55
+         "name": "blend_pct",
+         "value": 40
         },
         {
-         "name": "nivel_db",
-         "value": 0
-        }
-       ]
-      },
-      {
-       "type": "amp_clean",
-       "on": true,
-       "branch": "",
-       "branch_db": 0,
-       "params": [
-        {
-         "name": "ganancia_pct",
-         "value": 35
+         "name": "graves_db",
+         "value": -6
         },
         {
-         "name": "graves_pct",
-         "value": 58
-        },
-        {
-         "name": "medios_pct",
-         "value": 52
-        },
-        {
-         "name": "agudos_pct",
-         "value": 48
-        }
-       ]
-      }
-     ],
-     "post": [
-      {
-       "type": "geq",
-       "on": true,
-       "branch": "",
-       "branch_db": 0,
-       "params": [
-        {
-         "name": "g50_db",
-         "value": -3
-        },
-        {
-         "name": "g125_db",
-         "value": 1
-        },
-        {
-         "name": "g315_db",
-         "value": 0
-        },
-        {
-         "name": "g800_db",
-         "value": 1
-        },
-        {
-         "name": "g2k_db",
-         "value": 1
-        },
-        {
-         "name": "g5k_db",
-         "value": -10
-        }
-       ]
-      },
-      {
-       "type": "spring",
-       "on": true,
-       "branch": "",
-       "branch_db": 0,
-       "params": [
-        {
-         "name": "decay_pct",
-         "value": 25
-        },
-        {
-         "name": "mezcla_pct",
-         "value": 12
-        }
-       ]
-      }
-     ],
-     "gain_in_db": 0,
-     "gain_out_db": 0,
-     "tempo_bpm": 120,
-     "color": "#66bb6a",
-     "scenes": []
-    },
-    {
-     "name": "Bajo Ampeg Rítmica",
-     "explanation": "Rítmica de bajo con más drive.",
-     "use_capture": true,
-     "capture": "Ampeg SVT-CL",
-     "cab_ir": "",
-     "amp_on": true,
-     "amp_tone": {
-      "volume": 0,
-      "bass": 0,
-      "mid": 0,
-      "treble": 0,
-      "presence": 0,
-      "drive": 0
-     },
-     "pre": [
-      {
-       "type": "ts9",
-       "on": true,
-       "branch": "",
-       "branch_db": 0,
-       "params": [
-        {
-         "name": "drive_pct",
-         "value": 35
-        },
-        {
-         "name": "tono_pct",
-         "value": 50
-        },
-        {
-         "name": "nivel_db",
-         "value": 2
-        }
-       ]
-      },
-      {
-       "type": "amp_hi",
-       "on": true,
-       "branch": "",
-       "branch_db": 0,
-       "params": [
-        {
-         "name": "ganancia_pct",
-         "value": 50
-        },
-        {
-         "name": "graves_pct",
-         "value": 60
-        },
-        {
-         "name": "medios_pct",
-         "value": 55
-        },
-        {
-         "name": "agudos_pct",
-         "value": 45
-        }
-       ]
-      }
-     ],
-     "post": [
-      {
-       "type": "geq",
-       "on": true,
-       "branch": "",
-       "branch_db": 0,
-       "params": [
-        {
-         "name": "g50_db",
-         "value": -3
-        },
-        {
-         "name": "g125_db",
-         "value": 1
-        },
-        {
-         "name": "g315_db",
-         "value": 0
-        },
-        {
-         "name": "g800_db",
-         "value": 1
-        },
-        {
-         "name": "g2k_db",
-         "value": 1
-        },
-        {
-         "name": "g5k_db",
-         "value": -10
-        }
-       ]
-      },
-      {
-       "type": "hybrid",
-       "on": true,
-       "branch": "",
-       "branch_db": 0,
-       "params": [
-        {
-         "name": "tamano_pct",
-         "value": 20
-        },
-        {
-         "name": "mezcla_pct",
-         "value": 10
-        }
-       ]
-      }
-     ],
-     "gain_in_db": 0,
-     "gain_out_db": 0,
-     "tempo_bpm": 120,
-     "color": "#43a047",
-     "scenes": []
-    },
-    {
-     "name": "Bajo Ampeg Solo",
-     "explanation": "Solo de bajo con delay corto.",
-     "use_capture": true,
-     "capture": "Ampeg SVT-CL",
-     "cab_ir": "",
-     "amp_on": true,
-     "amp_tone": {
-      "volume": 0,
-      "bass": 0,
-      "mid": 0,
-      "treble": 0,
-      "presence": 0,
-      "drive": 0
-     },
-     "pre": [
-      {
-       "type": "ts9",
-       "on": true,
-       "branch": "",
-       "branch_db": 0,
-       "params": [
-        {
-         "name": "drive_pct",
-         "value": 25
-        },
-        {
-         "name": "tono_pct",
-         "value": 52
-        },
-        {
-         "name": "nivel_db",
+         "name": "agudos_db",
          "value": 3
         }
        ]
-      },
-      {
-       "type": "amp_hi",
-       "on": true,
-       "branch": "",
-       "branch_db": 0,
-       "params": [
-        {
-         "name": "ganancia_pct",
-         "value": 45
-        },
-        {
-         "name": "graves_pct",
-         "value": 58
-        },
-        {
-         "name": "medios_pct",
-         "value": 55
-        },
-        {
-         "name": "agudos_pct",
-         "value": 48
-        }
-       ]
       }
      ],
      "post": [
       {
-       "type": "geq",
+       "type": "ir",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": []
+      },
+      {
+       "type": "basseq",
        "on": true,
        "branch": "",
        "branch_db": 0,
        "params": [
         {
-         "name": "g50_db",
-         "value": 0
-        },
-        {
-         "name": "g125_db",
-         "value": 1
-        },
-        {
-         "name": "g315_db",
-         "value": 0
-        },
-        {
-         "name": "g800_db",
-         "value": -1
-        },
-        {
-         "name": "g2k_db",
+         "name": "graves_db",
          "value": 2
         },
         {
-         "name": "g5k_db",
-         "value": -10
-        }
-       ]
-      },
-      {
-       "type": "delay",
-       "on": true,
-       "branch": "",
-       "branch_db": 0,
-       "params": [
-        {
-         "name": "tiempo_ms",
-         "value": 250
-        },
-        {
-         "name": "realim_pct",
-         "value": 25
-        },
-        {
-         "name": "mezcla_pct",
-         "value": 20
-        },
-        {
-         "name": "amort_pct",
-         "value": 40
-        }
-       ]
-      },
-      {
-       "type": "reverb2",
-       "on": true,
-       "branch": "",
-       "branch_db": 0,
-       "params": [
-        {
-         "name": "tamano_pct",
-         "value": 50
-        },
-        {
-         "name": "decay_pct",
-         "value": 40
-        },
-        {
-         "name": "mezcla_pct",
-         "value": 15
+         "name": "medios_db",
+         "value": -1
         }
        ]
       }
@@ -2041,7 +2572,371 @@
      "gain_in_db": 0,
      "gain_out_db": 0,
      "tempo_bpm": 120,
-     "color": "#388e3c",
+     "color": "#8d6e63",
+     "scenes": []
+    },
+    {
+     "name": "SVT Synth",
+     "explanation": "Dos pedales en serie: octava abajo mezclada y envelope filter resonante.",
+     "use_capture": true,
+     "capture": "Ampeg SVT-CL",
+     "cab_ir": "Ampeg 8x10",
+     "amp_on": true,
+     "amp_tone": {
+      "volume": 0,
+      "bass": 0,
+      "mid": 0,
+      "treble": 0,
+      "presence": 0,
+      "drive": 0
+     },
+     "pre": [
+      {
+       "type": "comp",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "umbral_db",
+         "value": -28
+        },
+        {
+         "name": "ratio_x10",
+         "value": 60
+        },
+        {
+         "name": "nivel_db",
+         "value": 5
+        }
+       ]
+      },
+      {
+       "type": "pitchpro",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "semitonos_st",
+         "value": -12
+        },
+        {
+         "name": "mezcla_pct",
+         "value": 45
+        }
+       ]
+      },
+      {
+       "type": "envfilter",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "sens_pct",
+         "value": 60
+        },
+        {
+         "name": "frec_lo_hz",
+         "value": 200
+        },
+        {
+         "name": "frec_hi_hz",
+         "value": 1800
+        },
+        {
+         "name": "reso_pct",
+         "value": 65
+        },
+        {
+         "name": "filtro_modo",
+         "value": 0
+        }
+       ]
+      }
+     ],
+     "post": [
+      {
+       "type": "ir",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": []
+      },
+      {
+       "type": "basseq",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "graves_db",
+         "value": 2
+        },
+        {
+         "name": "medios_db",
+         "value": -2
+        }
+       ]
+      }
+     ],
+     "gain_in_db": 0,
+     "gain_out_db": 0,
+     "tempo_bpm": 120,
+     "color": "#5e35b1",
+     "scenes": []
+    },
+    {
+     "name": "SVT Escenas",
+     "explanation": "Cuatro escenas: 1 limpio, 2 gruñido con B7K, 3 octava, 4 filtro.",
+     "use_capture": true,
+     "capture": "Ampeg SVT-CL",
+     "cab_ir": "Ampeg 8x10",
+     "amp_on": true,
+     "amp_tone": {
+      "volume": 0,
+      "bass": 0,
+      "mid": 0,
+      "treble": 0,
+      "presence": 0,
+      "drive": 0
+     },
+     "pre": [
+      {
+       "type": "comp",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "umbral_db",
+         "value": -26
+        },
+        {
+         "name": "ratio_x10",
+         "value": 40
+        },
+        {
+         "name": "nivel_db",
+         "value": 4
+        }
+       ]
+      },
+      {
+       "type": "b7k",
+       "on": false,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "drive_pct",
+         "value": 50
+        },
+        {
+         "name": "blend_pct",
+         "value": 45
+        }
+       ]
+      },
+      {
+       "type": "pitchpro",
+       "on": false,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "semitonos_st",
+         "value": -12
+        },
+        {
+         "name": "mezcla_pct",
+         "value": 45
+        }
+       ]
+      },
+      {
+       "type": "envfilter",
+       "on": false,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "sens_pct",
+         "value": 55
+        },
+        {
+         "name": "frec_lo_hz",
+         "value": 250
+        },
+        {
+         "name": "frec_hi_hz",
+         "value": 2000
+        },
+        {
+         "name": "reso_pct",
+         "value": 55
+        },
+        {
+         "name": "filtro_modo",
+         "value": 0
+        }
+       ]
+      }
+     ],
+     "post": [
+      {
+       "type": "ir",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": []
+      },
+      {
+       "type": "basseq",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "graves_db",
+         "value": 1
+        }
+       ]
+      }
+     ],
+     "gain_in_db": 0,
+     "gain_out_db": 0,
+     "tempo_bpm": 120,
+     "color": "#6d4c41",
+     "scenes": [
+      {
+       "name": "Limpio",
+       "on": [
+        1,
+        5,
+        6
+       ],
+       "amp_on": true
+      },
+      {
+       "name": "Grunido",
+       "on": [
+        1,
+        2,
+        5,
+        6
+       ],
+       "amp_on": true
+      },
+      {
+       "name": "Octava",
+       "on": [
+        1,
+        3,
+        5,
+        6
+       ],
+       "amp_on": true
+      },
+      {
+       "name": "Filtro",
+       "on": [
+        1,
+        4,
+        5,
+        6
+       ],
+       "amp_on": true
+      }
+     ]
+    },
+    {
+     "name": "SVT Comp + Chorus",
+     "explanation": "Dos pedales en serie: compresor fuerte y chorus de bajo con graves intactos (lowcut del chorus): para pasajes melódicos.",
+     "use_capture": true,
+     "capture": "Ampeg SVT-CL",
+     "cab_ir": "Ampeg 8x10",
+     "amp_on": true,
+     "amp_tone": {
+      "volume": 0,
+      "bass": 0,
+      "mid": 0,
+      "treble": 0,
+      "presence": 0,
+      "drive": 0
+     },
+     "pre": [
+      {
+       "type": "comp",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "umbral_db",
+         "value": -30
+        },
+        {
+         "name": "ratio_x10",
+         "value": 60
+        },
+        {
+         "name": "nivel_db",
+         "value": 6
+        }
+       ]
+      }
+     ],
+     "post": [
+      {
+       "type": "ir",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": []
+      },
+      {
+       "type": "chorus",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "vel_chz",
+         "value": 40
+        },
+        {
+         "name": "prof_pct",
+         "value": 40
+        },
+        {
+         "name": "mezcla_pct",
+         "value": 35
+        },
+        {
+         "name": "lowcut_hz",
+         "value": 250
+        }
+       ]
+      },
+      {
+       "type": "basseq",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "graves_db",
+         "value": 1
+        }
+       ]
+      }
+     ],
+     "gain_in_db": 0,
+     "gain_out_db": 0,
+     "tempo_bpm": 120,
+     "color": "#a1887f",
      "scenes": []
     }
    ]
