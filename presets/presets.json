@@ -2942,6 +2942,1580 @@
    ]
   },
   {
+   "name": "AMP EXTRA · Strat",
+   "desc": "Stratocaster con cuatro amplis distintos: Super Reverb limpio, Tweed Bassman crunch, Plexi rítmica y Jubilee solo (la app descarga los que falten).",
+   "presets": [
+    {
+     "name": "Strat Super Limpio",
+     "explanation": "Limpio de Fender con brillo de bobina simple: compresor suave y spring.",
+     "use_capture": true,
+     "capture": "Fender Super Reverb",
+     "cab_ir": "",
+     "amp_on": true,
+     "amp_tone": {
+      "volume": 0,
+      "bass": 0,
+      "mid": 0,
+      "treble": 0,
+      "presence": 0,
+      "drive": -30
+     },
+     "pre": [
+      {
+       "type": "comp",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "umbral_db",
+         "value": -26
+        },
+        {
+         "name": "ratio_x10",
+         "value": 30
+        },
+        {
+         "name": "nivel_db",
+         "value": 3
+        }
+       ]
+      }
+     ],
+     "post": [
+      {
+       "type": "spring",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "decay_pct",
+         "value": 35
+        },
+        {
+         "name": "mezcla_pct",
+         "value": 18
+        }
+       ]
+      }
+     ],
+     "gain_in_db": 0,
+     "gain_out_db": 0,
+     "tempo_bpm": 120,
+     "color": "#4fc3f7",
+     "scenes": []
+    },
+    {
+     "name": "Strat Bassman Crunch",
+     "explanation": "Blues: el Tweed Bassman al borde, con un Blues Driver suave.",
+     "use_capture": true,
+     "capture": "Fender Tweed Bassman",
+     "cab_ir": "",
+     "amp_on": true,
+     "amp_tone": {
+      "volume": 0,
+      "bass": 0,
+      "mid": 0,
+      "treble": 0,
+      "presence": 0,
+      "drive": 0
+     },
+     "pre": [
+      {
+       "type": "gate",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "umbral_db",
+         "value": -72
+        }
+       ]
+      },
+      {
+       "type": "bd2",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "drive_pct",
+         "value": 25
+        },
+        {
+         "name": "tono_pct",
+         "value": 55
+        },
+        {
+         "name": "nivel_db",
+         "value": -2
+        }
+       ]
+      }
+     ],
+     "post": [
+      {
+       "type": "plate",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "decay_pct",
+         "value": 30
+        },
+        {
+         "name": "mezcla_pct",
+         "value": 14
+        }
+       ]
+      }
+     ],
+     "gain_in_db": 0,
+     "gain_out_db": 0,
+     "tempo_bpm": 120,
+     "color": "#ffb74d",
+     "scenes": []
+    },
+    {
+     "name": "Strat Plexi Ritmica",
+     "explanation": "Rock clásico: el JTM-100 con TS9 de boost para que las simples empujen.",
+     "use_capture": true,
+     "capture": "Marshall JTM-100 Crunch",
+     "cab_ir": "",
+     "amp_on": true,
+     "amp_tone": {
+      "volume": 0,
+      "bass": 0,
+      "mid": 0,
+      "treble": 0,
+      "presence": 0,
+      "drive": 0
+     },
+     "pre": [
+      {
+       "type": "gate",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "umbral_db",
+         "value": -66
+        }
+       ]
+      },
+      {
+       "type": "ts9",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "drive_pct",
+         "value": 15
+        },
+        {
+         "name": "tono_pct",
+         "value": 52
+        },
+        {
+         "name": "nivel_db",
+         "value": 4
+        }
+       ]
+      }
+     ],
+     "post": [
+      {
+       "type": "hybrid",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "tamano_pct",
+         "value": 25
+        },
+        {
+         "name": "mezcla_pct",
+         "value": 10
+        }
+       ]
+      }
+     ],
+     "gain_in_db": 0,
+     "gain_out_db": 0,
+     "tempo_bpm": 120,
+     "color": "#ef5350",
+     "scenes": []
+    },
+    {
+     "name": "Strat Jubilee Solo",
+     "explanation": "Solo cantado: Jubilee con Klon, medios arriba, delay y hall.",
+     "use_capture": true,
+     "capture": "Marshall Jubilee Drive",
+     "cab_ir": "",
+     "amp_on": true,
+     "amp_tone": {
+      "volume": 0,
+      "bass": 0,
+      "mid": 0,
+      "treble": 0,
+      "presence": 0,
+      "drive": 0
+     },
+     "pre": [
+      {
+       "type": "gate",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "umbral_db",
+         "value": -64
+        }
+       ]
+      },
+      {
+       "type": "klon",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "ganancia_pct",
+         "value": 30
+        },
+        {
+         "name": "nivel_db",
+         "value": 3
+        }
+       ]
+      }
+     ],
+     "post": [
+      {
+       "type": "eq",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "medios_db",
+         "value": 2
+        },
+        {
+         "name": "medios_hz",
+         "value": 900
+        }
+       ]
+      },
+      {
+       "type": "delay",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "tiempo_ms",
+         "value": 380
+        },
+        {
+         "name": "realim_pct",
+         "value": 28
+        },
+        {
+         "name": "mezcla_pct",
+         "value": 22
+        },
+        {
+         "name": "amort_pct",
+         "value": 45
+        }
+       ]
+      },
+      {
+       "type": "reverb2",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "tamano_pct",
+         "value": 55
+        },
+        {
+         "name": "decay_pct",
+         "value": 45
+        },
+        {
+         "name": "mezcla_pct",
+         "value": 16
+        }
+       ]
+      }
+     ],
+     "gain_in_db": 0,
+     "gain_out_db": 0,
+     "tempo_bpm": 120,
+     "color": "#ab47bc",
+     "scenes": []
+    }
+   ]
+  },
+  {
+   "name": "AMP EXTRA · Les Paul",
+   "desc": "Les Paul (humbuckers) con cuatro amplis: Bassman limpio, Plexi crunch, Friedman rítmica y Jubilee solo (la app descarga los que falten).",
+   "presets": [
+    {
+     "name": "LP Bassman Limpio",
+     "explanation": "Limpio redondo para humbuckers: menos entrada al Bassman y graves contenidos.",
+     "use_capture": true,
+     "capture": "Fender Tweed Bassman",
+     "cab_ir": "",
+     "amp_on": true,
+     "amp_tone": {
+      "volume": 30,
+      "bass": -20,
+      "mid": 0,
+      "treble": 0,
+      "presence": 0,
+      "drive": -80
+     },
+     "pre": [
+      {
+       "type": "comp",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "umbral_db",
+         "value": -26
+        },
+        {
+         "name": "ratio_x10",
+         "value": 30
+        },
+        {
+         "name": "nivel_db",
+         "value": 3
+        }
+       ]
+      }
+     ],
+     "post": [
+      {
+       "type": "hybrid",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "tamano_pct",
+         "value": 30
+        },
+        {
+         "name": "mezcla_pct",
+         "value": 16
+        }
+       ]
+      }
+     ],
+     "gain_in_db": 0,
+     "gain_out_db": 0,
+     "tempo_bpm": 120,
+     "color": "#4fc3f7",
+     "scenes": []
+    },
+    {
+     "name": "LP Plexi Crunch",
+     "explanation": "Crunch de los 70: el JTM-100 tal cual, sin pedales.",
+     "use_capture": true,
+     "capture": "Marshall JTM-100 Crunch",
+     "cab_ir": "",
+     "amp_on": true,
+     "amp_tone": {
+      "volume": 0,
+      "bass": -10,
+      "mid": 0,
+      "treble": 0,
+      "presence": 0,
+      "drive": 0
+     },
+     "pre": [
+      {
+       "type": "gate",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "umbral_db",
+         "value": -68
+        }
+       ]
+      }
+     ],
+     "post": [
+      {
+       "type": "hybrid",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "tamano_pct",
+         "value": 25
+        },
+        {
+         "name": "mezcla_pct",
+         "value": 12
+        }
+       ]
+      }
+     ],
+     "gain_in_db": 0,
+     "gain_out_db": 0,
+     "tempo_bpm": 120,
+     "color": "#ffb74d",
+     "scenes": []
+    },
+    {
+     "name": "LP Friedman Ritmica",
+     "explanation": "Hard rock: Friedman BE con TS9 de boost apretando los graves.",
+     "use_capture": true,
+     "capture": "Friedman BE-100 Drive",
+     "cab_ir": "",
+     "amp_on": true,
+     "amp_tone": {
+      "volume": 0,
+      "bass": -10,
+      "mid": 0,
+      "treble": 0,
+      "presence": 0,
+      "drive": 0
+     },
+     "pre": [
+      {
+       "type": "sgate",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "umbral_db",
+         "value": -54
+        },
+        {
+         "name": "hush_pct",
+         "value": 40
+        }
+       ]
+      },
+      {
+       "type": "ts9",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "drive_pct",
+         "value": 5
+        },
+        {
+         "name": "tono_pct",
+         "value": 55
+        },
+        {
+         "name": "nivel_db",
+         "value": 5
+        }
+       ]
+      }
+     ],
+     "post": [
+      {
+       "type": "hybrid",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "tamano_pct",
+         "value": 20
+        },
+        {
+         "name": "mezcla_pct",
+         "value": 8
+        }
+       ]
+      }
+     ],
+     "gain_in_db": 0,
+     "gain_out_db": 0,
+     "tempo_bpm": 120,
+     "color": "#ef5350",
+     "scenes": []
+    },
+    {
+     "name": "LP Jubilee Solo",
+     "explanation": "Solo: Jubilee con boost, medios al frente y delay doble.",
+     "use_capture": true,
+     "capture": "Marshall Jubilee Drive",
+     "cab_ir": "",
+     "amp_on": true,
+     "amp_tone": {
+      "volume": 0,
+      "bass": 0,
+      "mid": 0,
+      "treble": 0,
+      "presence": 0,
+      "drive": 0
+     },
+     "pre": [
+      {
+       "type": "gate",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "umbral_db",
+         "value": -64
+        }
+       ]
+      },
+      {
+       "type": "boost",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "ganancia_db",
+         "value": 4
+        }
+       ]
+      }
+     ],
+     "post": [
+      {
+       "type": "eq",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "medios_db",
+         "value": 3
+        },
+        {
+         "name": "medios_hz",
+         "value": 800
+        }
+       ]
+      },
+      {
+       "type": "dualdelay",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "tiempo_ms",
+         "value": 420
+        },
+        {
+         "name": "realim_pct",
+         "value": 30
+        },
+        {
+         "name": "mezcla_pct",
+         "value": 20
+        }
+       ]
+      },
+      {
+       "type": "reverb2",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "tamano_pct",
+         "value": 50
+        },
+        {
+         "name": "decay_pct",
+         "value": 40
+        },
+        {
+         "name": "mezcla_pct",
+         "value": 14
+        }
+       ]
+      }
+     ],
+     "gain_in_db": 0,
+     "gain_out_db": 0,
+     "tempo_bpm": 120,
+     "color": "#ab47bc",
+     "scenes": []
+    }
+   ]
+  },
+  {
+   "name": "AMP EXTRA · Telecaster",
+   "desc": "Telecaster con cuatro amplis: Super Reverb limpio, Bassman crunch, Orange rítmica y Plexi solo (la app descarga los que falten).",
+   "presets": [
+    {
+     "name": "Tele Super Limpio",
+     "explanation": "Twang limpio: compresor de country, agudos un poco más bajos y spring.",
+     "use_capture": true,
+     "capture": "Fender Super Reverb",
+     "cab_ir": "",
+     "amp_on": true,
+     "amp_tone": {
+      "volume": 0,
+      "bass": 0,
+      "mid": 0,
+      "treble": -15,
+      "presence": 0,
+      "drive": -40
+     },
+     "pre": [
+      {
+       "type": "comp",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "umbral_db",
+         "value": -28
+        },
+        {
+         "name": "ratio_x10",
+         "value": 40
+        },
+        {
+         "name": "nivel_db",
+         "value": 4
+        }
+       ]
+      }
+     ],
+     "post": [
+      {
+       "type": "spring",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "decay_pct",
+         "value": 35
+        },
+        {
+         "name": "mezcla_pct",
+         "value": 18
+        }
+       ]
+      }
+     ],
+     "gain_in_db": 0,
+     "gain_out_db": 0,
+     "tempo_bpm": 120,
+     "color": "#80deea",
+     "scenes": []
+    },
+    {
+     "name": "Tele Bassman Crunch",
+     "explanation": "Crunch de pub: el Bassman empujado por un Klon suave.",
+     "use_capture": true,
+     "capture": "Fender Tweed Bassman",
+     "cab_ir": "",
+     "amp_on": true,
+     "amp_tone": {
+      "volume": 0,
+      "bass": 0,
+      "mid": 0,
+      "treble": 0,
+      "presence": 0,
+      "drive": 0
+     },
+     "pre": [
+      {
+       "type": "gate",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "umbral_db",
+         "value": -70
+        }
+       ]
+      },
+      {
+       "type": "klon",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "ganancia_pct",
+         "value": 25
+        },
+        {
+         "name": "nivel_db",
+         "value": 0
+        },
+        {
+         "name": "mezcla_pct",
+         "value": 60
+        }
+       ]
+      }
+     ],
+     "post": [
+      {
+       "type": "spring",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "decay_pct",
+         "value": 30
+        },
+        {
+         "name": "mezcla_pct",
+         "value": 14
+        }
+       ]
+      }
+     ],
+     "gain_in_db": 0,
+     "gain_out_db": 0,
+     "tempo_bpm": 120,
+     "color": "#ffcc80",
+     "scenes": []
+    },
+    {
+     "name": "Tele Orange Ritmica",
+     "explanation": "Rock británico: Orange con TS9 de boost.",
+     "use_capture": true,
+     "capture": "Orange Rockerverb 100",
+     "cab_ir": "",
+     "amp_on": true,
+     "amp_tone": {
+      "volume": 0,
+      "bass": 0,
+      "mid": 0,
+      "treble": -10,
+      "presence": 0,
+      "drive": 0
+     },
+     "pre": [
+      {
+       "type": "gate",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "umbral_db",
+         "value": -66
+        }
+       ]
+      },
+      {
+       "type": "ts9",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "drive_pct",
+         "value": 10
+        },
+        {
+         "name": "tono_pct",
+         "value": 50
+        },
+        {
+         "name": "nivel_db",
+         "value": 5
+        }
+       ]
+      }
+     ],
+     "post": [
+      {
+       "type": "hybrid",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "tamano_pct",
+         "value": 25
+        },
+        {
+         "name": "mezcla_pct",
+         "value": 10
+        }
+       ]
+      }
+     ],
+     "gain_in_db": 0,
+     "gain_out_db": 0,
+     "tempo_bpm": 120,
+     "color": "#ff7043",
+     "scenes": []
+    },
+    {
+     "name": "Tele Plexi Solo",
+     "explanation": "Solo: JTM-100 con Blues Driver, delay y hall.",
+     "use_capture": true,
+     "capture": "Marshall JTM-100 Crunch",
+     "cab_ir": "",
+     "amp_on": true,
+     "amp_tone": {
+      "volume": 0,
+      "bass": 0,
+      "mid": 0,
+      "treble": 0,
+      "presence": 0,
+      "drive": 0
+     },
+     "pre": [
+      {
+       "type": "gate",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "umbral_db",
+         "value": -64
+        }
+       ]
+      },
+      {
+       "type": "bd2",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "drive_pct",
+         "value": 40
+        },
+        {
+         "name": "tono_pct",
+         "value": 48
+        },
+        {
+         "name": "nivel_db",
+         "value": -2
+        }
+       ]
+      }
+     ],
+     "post": [
+      {
+       "type": "delay",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "tiempo_ms",
+         "value": 360
+        },
+        {
+         "name": "realim_pct",
+         "value": 28
+        },
+        {
+         "name": "mezcla_pct",
+         "value": 22
+        },
+        {
+         "name": "amort_pct",
+         "value": 45
+        }
+       ]
+      },
+      {
+       "type": "reverb2",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "tamano_pct",
+         "value": 55
+        },
+        {
+         "name": "decay_pct",
+         "value": 45
+        },
+        {
+         "name": "mezcla_pct",
+         "value": 16
+        }
+       ]
+      }
+     ],
+     "gain_in_db": 0,
+     "gain_out_db": 0,
+     "tempo_bpm": 120,
+     "color": "#ab47bc",
+     "scenes": []
+    }
+   ]
+  },
+  {
+   "name": "AMP EXTRA · Metal 7 cuerdas",
+   "desc": "Guitarra de 7 (u 8) cuerdas o afinación grave: Super Reverb limpio, Friedman crunch, Rectifier rítmica y solo (la app descarga los que falten).",
+   "presets": [
+    {
+     "name": "Metal Super Limpio",
+     "explanation": "Limpio para arpegios graves: graves recortados, chorus leve y hall.",
+     "use_capture": true,
+     "capture": "Fender Super Reverb",
+     "cab_ir": "",
+     "amp_on": true,
+     "amp_tone": {
+      "volume": 0,
+      "bass": -30,
+      "mid": 0,
+      "treble": 0,
+      "presence": 0,
+      "drive": -60
+     },
+     "pre": [
+      {
+       "type": "comp",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "umbral_db",
+         "value": -26
+        },
+        {
+         "name": "ratio_x10",
+         "value": 30
+        },
+        {
+         "name": "nivel_db",
+         "value": 3
+        }
+       ]
+      }
+     ],
+     "post": [
+      {
+       "type": "chorus",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "vel_chz",
+         "value": 50
+        },
+        {
+         "name": "prof_pct",
+         "value": 25
+        },
+        {
+         "name": "mezcla_pct",
+         "value": 25
+        }
+       ]
+      },
+      {
+       "type": "reverb2",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "tamano_pct",
+         "value": 55
+        },
+        {
+         "name": "decay_pct",
+         "value": 45
+        },
+        {
+         "name": "mezcla_pct",
+         "value": 18
+        }
+       ]
+      }
+     ],
+     "gain_in_db": 0,
+     "gain_out_db": 0,
+     "tempo_bpm": 120,
+     "color": "#4fc3f7",
+     "scenes": []
+    },
+    {
+     "name": "Metal Friedman Crunch",
+     "explanation": "Crunch grueso para acordes abiertos: Friedman con la entrada reducida.",
+     "use_capture": true,
+     "capture": "Friedman BE-100 Drive",
+     "cab_ir": "",
+     "amp_on": true,
+     "amp_tone": {
+      "volume": 0,
+      "bass": -20,
+      "mid": 0,
+      "treble": 0,
+      "presence": 0,
+      "drive": -30
+     },
+     "pre": [
+      {
+       "type": "sgate",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "umbral_db",
+         "value": -56
+        },
+        {
+         "name": "hush_pct",
+         "value": 40
+        }
+       ]
+      }
+     ],
+     "post": [
+      {
+       "type": "hybrid",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "tamano_pct",
+         "value": 20
+        },
+        {
+         "name": "mezcla_pct",
+         "value": 10
+        }
+       ]
+      }
+     ],
+     "gain_in_db": 0,
+     "gain_out_db": 0,
+     "tempo_bpm": 120,
+     "color": "#ffb74d",
+     "scenes": []
+    },
+    {
+     "name": "Metal Recto Ritmica",
+     "explanation": "Riffs graves: Rectifier con Smart Gate fuerte y TS9 de boost; graves apretados.",
+     "use_capture": true,
+     "capture": "Mesa Recto Red Boost",
+     "cab_ir": "",
+     "amp_on": true,
+     "amp_tone": {
+      "volume": 0,
+      "bass": -25,
+      "mid": 0,
+      "treble": 0,
+      "presence": 0,
+      "drive": 0
+     },
+     "pre": [
+      {
+       "type": "sgate",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "umbral_db",
+         "value": -46
+        },
+        {
+         "name": "hush_pct",
+         "value": 60
+        }
+       ]
+      },
+      {
+       "type": "ts9",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "drive_pct",
+         "value": 0
+        },
+        {
+         "name": "tono_pct",
+         "value": 62
+        },
+        {
+         "name": "nivel_db",
+         "value": 6
+        }
+       ]
+      }
+     ],
+     "post": [
+      {
+       "type": "hybrid",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "tamano_pct",
+         "value": 15
+        },
+        {
+         "name": "mezcla_pct",
+         "value": 6
+        }
+       ]
+      }
+     ],
+     "gain_in_db": 0,
+     "gain_out_db": 0,
+     "tempo_bpm": 120,
+     "color": "#b71c1c",
+     "scenes": []
+    },
+    {
+     "name": "Metal Recto Solo",
+     "explanation": "Solo: el mismo Rectifier con más medios y delay sincronizado.",
+     "use_capture": true,
+     "capture": "Mesa Recto Red Boost",
+     "cab_ir": "",
+     "amp_on": true,
+     "amp_tone": {
+      "volume": 0,
+      "bass": -15,
+      "mid": 25,
+      "treble": 0,
+      "presence": 0,
+      "drive": 0
+     },
+     "pre": [
+      {
+       "type": "sgate",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "umbral_db",
+         "value": -50
+        },
+        {
+         "name": "hush_pct",
+         "value": 50
+        }
+       ]
+      },
+      {
+       "type": "ts9",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "drive_pct",
+         "value": 10
+        },
+        {
+         "name": "tono_pct",
+         "value": 58
+        },
+        {
+         "name": "nivel_db",
+         "value": 6
+        }
+       ]
+      }
+     ],
+     "post": [
+      {
+       "type": "delay",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "sync",
+         "value": 3
+        },
+        {
+         "name": "realim_pct",
+         "value": 30
+        },
+        {
+         "name": "mezcla_pct",
+         "value": 20
+        }
+       ]
+      },
+      {
+       "type": "hybrid",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "tamano_pct",
+         "value": 35
+        },
+        {
+         "name": "mezcla_pct",
+         "value": 14
+        }
+       ]
+      }
+     ],
+     "gain_in_db": 0,
+     "gain_out_db": 0,
+     "tempo_bpm": 120,
+     "color": "#ab47bc",
+     "scenes": []
+    }
+   ]
+  },
+  {
+   "name": "AMP EXTRA · Bajo",
+   "desc": "Bajo con el Ampeg SVT-CL y la IR Ampeg 8x10: limpio de dedos, púa, gruñido y slap (la app descarga los que falten).",
+   "presets": [
+    {
+     "name": "Bajo SVT Dedos",
+     "explanation": "Limpio de dedos: compresión suave, graves redondos.",
+     "use_capture": true,
+     "capture": "Ampeg SVT-CL",
+     "cab_ir": "Ampeg 8x10",
+     "amp_on": true,
+     "amp_tone": {
+      "volume": 0,
+      "bass": 0,
+      "mid": 0,
+      "treble": 0,
+      "presence": 0,
+      "drive": -40
+     },
+     "pre": [
+      {
+       "type": "comp",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "umbral_db",
+         "value": -24
+        },
+        {
+         "name": "ratio_x10",
+         "value": 40
+        },
+        {
+         "name": "nivel_db",
+         "value": 4
+        }
+       ]
+      }
+     ],
+     "post": [
+      {
+       "type": "ir",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": []
+      },
+      {
+       "type": "basseq",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "graves_db",
+         "value": 2
+        },
+        {
+         "name": "altos_db",
+         "value": -1
+        }
+       ]
+      }
+     ],
+     "gain_in_db": 0,
+     "gain_out_db": 0,
+     "tempo_bpm": 120,
+     "color": "#66bb6a",
+     "scenes": []
+    },
+    {
+     "name": "Bajo SVT Pua",
+     "explanation": "Con púa: más ataque y medios altos para el rock.",
+     "use_capture": true,
+     "capture": "Ampeg SVT-CL",
+     "cab_ir": "Ampeg 8x10",
+     "amp_on": true,
+     "amp_tone": {
+      "volume": 0,
+      "bass": 0,
+      "mid": 0,
+      "treble": 0,
+      "presence": 0,
+      "drive": 0
+     },
+     "pre": [
+      {
+       "type": "comp",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "umbral_db",
+         "value": -26
+        },
+        {
+         "name": "ratio_x10",
+         "value": 50
+        },
+        {
+         "name": "nivel_db",
+         "value": 5
+        }
+       ]
+      }
+     ],
+     "post": [
+      {
+       "type": "ir",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": []
+      },
+      {
+       "type": "basseq",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "medios_db",
+         "value": 2
+        },
+        {
+         "name": "altos_db",
+         "value": 3
+        }
+       ]
+      }
+     ],
+     "gain_in_db": 0,
+     "gain_out_db": 0,
+     "tempo_bpm": 120,
+     "color": "#4caf50",
+     "scenes": []
+    },
+    {
+     "name": "Bajo SVT Grunido",
+     "explanation": "Gruñido: B7K mezclado con el limpio y la válvula empujada.",
+     "use_capture": true,
+     "capture": "Ampeg SVT-CL",
+     "cab_ir": "Ampeg 8x10",
+     "amp_on": true,
+     "amp_tone": {
+      "volume": 0,
+      "bass": 0,
+      "mid": 0,
+      "treble": 0,
+      "presence": 0,
+      "drive": 30
+     },
+     "pre": [
+      {
+       "type": "comp",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "umbral_db",
+         "value": -26
+        },
+        {
+         "name": "ratio_x10",
+         "value": 50
+        },
+        {
+         "name": "nivel_db",
+         "value": 5
+        }
+       ]
+      },
+      {
+       "type": "b7k",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "drive_pct",
+         "value": 55
+        },
+        {
+         "name": "blend_pct",
+         "value": 45
+        },
+        {
+         "name": "graves_db",
+         "value": -4
+        }
+       ]
+      }
+     ],
+     "post": [
+      {
+       "type": "ir",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": []
+      },
+      {
+       "type": "basseq",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "graves_db",
+         "value": 2
+        },
+        {
+         "name": "altos_db",
+         "value": 2
+        }
+       ]
+      }
+     ],
+     "gain_in_db": 0,
+     "gain_out_db": 0,
+     "tempo_bpm": 120,
+     "color": "#43a047",
+     "scenes": []
+    },
+    {
+     "name": "Bajo SVT Slap",
+     "explanation": "Slap: compresión rápida y fuerte, medios recortados (sonrisa).",
+     "use_capture": true,
+     "capture": "Ampeg SVT-CL",
+     "cab_ir": "Ampeg 8x10",
+     "amp_on": true,
+     "amp_tone": {
+      "volume": 0,
+      "bass": 0,
+      "mid": 0,
+      "treble": 0,
+      "presence": 0,
+      "drive": -30
+     },
+     "pre": [
+      {
+       "type": "comp",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "umbral_db",
+         "value": -30
+        },
+        {
+         "name": "ratio_x10",
+         "value": 80
+        },
+        {
+         "name": "ataque_ms",
+         "value": 2
+        },
+        {
+         "name": "release_ms",
+         "value": 120
+        },
+        {
+         "name": "nivel_db",
+         "value": 7
+        }
+       ]
+      }
+     ],
+     "post": [
+      {
+       "type": "ir",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": []
+      },
+      {
+       "type": "basseq",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "graves_db",
+         "value": 3
+        },
+        {
+         "name": "medios_db",
+         "value": -4
+        },
+        {
+         "name": "agudos_db",
+         "value": 4
+        }
+       ]
+      }
+     ],
+     "gain_in_db": 0,
+     "gain_out_db": 0,
+     "tempo_bpm": 120,
+     "color": "#388e3c",
+     "scenes": []
+    }
+   ]
+  },
+  {
    "name": "Guitarra Clásica Nylon",
    "desc": "Guitarra clásica de cuerdas de nylon: dos limpios cálidos y dos con moduladores suaves, volumen parejo entre sonidos.",
    "presets": [
