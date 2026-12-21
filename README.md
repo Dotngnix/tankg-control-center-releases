@@ -7,9 +7,10 @@ instaladores: las apps se actualizan solas desde aquí.
 **[Descargar la última versión](https://github.com/Dotngnix/tankg-control-center-releases/releases/latest)**
 
 <p align="center">
-  <img src="img/desktop-main.png" width="520" alt="Ventana principal en el escritorio">
+  <img src="img/desktop-ultrarig.png" width="640" alt="Editor de UltraRig en el escritorio con un preset AMP EXTRA">
   <br>
-  <img src="img/android-pedal.png" width="300" alt="La app en Android: pedalera virtual">
+  <img src="img/android-ultrarig.png" width="260" alt="Editor de UltraRig en Android">
+  <img src="img/android-amp-extra-bank.png" width="260" alt="Banco AMP EXTRA · Fender en Android">
 </p>
 
 | Sistema | Archivo |
@@ -21,17 +22,51 @@ instaladores: las apps se actualizan solas desde aquí.
 
 No necesita Python ni drivers: la Tank-G es USB-MIDI class-compliant.
 
-## Novedades (v1.20.1)
+## Novedades (v1.22.1)
 
-- **«Actualizar desde el repositorio» en Biblioteca de sonidos.** Botón en escritorio y Android que
-  descarga de nuevo los presets publicados y avisa cuando hay bancos nuevos en «Nuevos (en línea)».
-- **IRs de gabinete recomendadas.** Nueva sección en «Capturas e IR» con IR de Celestion V30 4×12,
-  Celestion G12H30 4×12 y Ampeg SVT 8×10 para bajar desde TONE3000.
-- **Bancos nuevos en línea:** Orange Completa, Mesa Completa y Bajo Ampeg Completo (UltraRig, usan
-  captura NAM), Guitarra Clásica Nylon y Guitarra Acústica Metal (4 sonidos cada uno, volumen
-  parejo, sin captura NAM necesaria).
-- **Más capturas NAM recomendadas:** Orange Rockerverb, Mesa Dual Rectifier y dos de bajo
-  (Ampeg SVT-CL, SVT-VR), clasificadas por tipo (guitarra / bajo).
+### AMP EXTRA: amplis descargables para UltraRig
+
+Con el firmware UltraRig, la pedalera puede usar **capturas NAM** (amplis reales capturados) e **IR de
+gabinete**. Ahora la app las consigue por ti:
+
+- **Descarga automática desde TONE3000.** En «Capturas e IR», «Descargar y subir» en cada captura
+  recomendada o «Descargar todas las que faltan». Se abre TONE3000 para aprobar con tu cuenta gratis;
+  la app descarga, convierte al formato del pedal y sube. No guarda copia del archivo ni tu sesión.
+- **Etiqueta «AMP EXTRA»** en la biblioteca: los presets que usan un ampli descargable lo dicen, muestran
+  qué ampli usan y si ya está en tu pedalera. El botón **«Descargar AMP EXTRA»** baja los que le faltan
+  al banco elegido; y si guardas un preset sin su ampli, la app te ofrece descargarlo.
+- **Cada preset elige su ampli y su gabinete** al cargarse (antes sonaba con el que estuviera cargado).
+- **Subir tus propias capturas `.nam` e IR `.wav`**, varias a la vez, con un conversor propio; también
+  borrarlas.
+
+| Escritorio: biblioteca AMP EXTRA | Escritorio: capturas e IR |
+|---|---|
+| ![](img/desktop-amp-extra.png) | ![](img/desktop-captures.png) |
+
+| Android: bancos AMP EXTRA | Android: descargar capturas |
+|---|---|
+| ![](img/android-amp-extra.png) | ![](img/android-captures.png) |
+
+### 15 bancos AMP EXTRA (60 presets, en línea)
+
+Aparecen en «Nuevos (en línea)» con **«Buscar presets nuevos»**, sin actualizar la app:
+
+- **Por marca de ampli:** Fender (Super Reverb, Tweed Bassman), Marshall (JTM-100 Plexi, Silver
+  Jubilee), Mesa (Dual Rectifier), Orange (Rockerverb), Friedman (BE-100) y Ampeg (SVT-CL para bajo).
+- **Por guitarra:** Strat, Les Paul, Telecaster, SG, Semihueca (ES-335), Offset (Jazzmaster/Jaguar),
+  PRS, Metal 7 cuerdas y Bajo.
+- Cada banco trae limpio, crunch, rítmica y solo (o ambiente, doom, fuzz en paralelo…), con efectos de
+  la pedalera alrededor del ampli.
+
+### También nuevo
+
+- **Bancos avanzados con captura:** «Capturas · Clásicos avanzados», «Alta ganancia avanzada» y «Bajo
+  SVT avanzado», con escenas y dos pedales en serie o en paralelo.
+- **Guitarra clásica y acústica:** «Guitarra Clásica Nylon», «Guitarra Acústica Metal», «Clásica
+  Directa» y «Acústica Directa», limpios y con modulación suave, a volumen parejo (también para el
+  firmware original).
+- **«Buscar presets nuevos»** en las dos bibliotecas dice qué bancos son nuevos, cuáles cambiaron y
+  cuáles se retiraron.
 
 ## Qué hace
 
@@ -42,6 +77,9 @@ No necesita Python ni drivers: la Tank-G es USB-MIDI class-compliant.
   con clave de API); abre la app de Claude/ChatGPT/Gemini si la tienes.
 - Backups automáticos, importar/exportar presets y bancos, escucha en vivo, nombres, color del LED.
 - **Nube (Google Drive):** sincroniza presets y nombres entre dispositivos.
+- **Firmware UltraRig:** editor propio con la cadena de efectos en vivo, escenas, ramas en paralelo,
+  botones del pedal, afinador del pedal, setlists y biblioteca de sonidos, por USB o Bluetooth.
+- Afinador, metrónomo con tap tempo y setlists con modo escenario.
 - Se actualiza sola en las tres plataformas.
 
 | Escritorio: ventana principal | Escritorio: biblioteca |
@@ -54,7 +92,7 @@ No necesita Python ni drivers: la Tank-G es USB-MIDI class-compliant.
 
 ## Ver
 
-▶ **[TankG-UltraRig-tutorial.mp4](https://github.com/Dotngnix/tankg-control-center-releases/releases/download/v1.20.1/TankG-UltraRig-tutorial.mp4)** — tutorial en video de las funciones de UltraRig.
+▶ **[TankG-UltraRig-tutorial.mp4](https://github.com/Dotngnix/tankg-control-center-releases/releases/latest/download/TankG-UltraRig-tutorial.mp4)** — tutorial en video de las funciones de UltraRig.
 
 ## Comprueba cada descarga
 
