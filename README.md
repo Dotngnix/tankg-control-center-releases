@@ -82,14 +82,6 @@ Aparecen en «Nuevos (en línea)» con **«Buscar presets nuevos»**, sin actual
 - Afinador, metrónomo con tap tempo y setlists con modo escenario.
 - Se actualiza sola en las tres plataformas.
 
-| Escritorio: ventana principal | Escritorio: biblioteca |
-|---|---|
-| ![](img/desktop-main.png) | ![](img/desktop-library.png) |
-
-| Android: pedalera | Android: biblioteca |
-|---|---|
-| ![](img/android-pedal.png) | ![](img/android-library.png) |
-
 ## Ver
 
 ▶ **[TankG-UltraRig-tutorial.mp4](https://github.com/Dotngnix/tankg-control-center-releases/releases/latest/download/TankG-UltraRig-tutorial.mp4)** — tutorial en video de las funciones de UltraRig.
