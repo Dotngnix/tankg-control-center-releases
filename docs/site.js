@@ -1,6 +1,6 @@
 // Download button for the visitor's system, latest version from GitHub, image zoom and fade-in on scroll.
 (function () {
-  var REL = "https://github.com/Dotngnix/tankg-control-center-releases/releases/latest/download/";
+  var REL = "https://github.com/Dotngnix/tankrig/releases/latest/download/";
   var ua = navigator.userAgent, os = null, label = null;
   if (/Android/i.test(ua)) { os = "android"; label = "para Android"; }
   else if (/Windows/i.test(ua)) { os = "windows"; label = "para Windows"; }
@@ -15,7 +15,7 @@
       main.textContent = "⬇ Descargar gratis " + label;
     }
   }
-  fetch("https://api.github.com/repos/Dotngnix/tankg-control-center-releases/releases/latest")
+  fetch("https://api.github.com/repos/Dotngnix/tankrig/releases/latest")
     .then(function (r) { return r.ok ? r.json() : null; })
     .then(function (j) { if (j && j.tag_name) document.getElementById("ver").textContent = j.tag_name.replace(/^v/, ""); })
     .catch(function () {});

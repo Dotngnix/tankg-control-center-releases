@@ -60,7 +60,7 @@ que lo aceptas.
 
 ## 8. Contacto
 
-<https://github.com/Dotngnix/tankg-control-center-releases/issues>
+<https://github.com/Dotngnix/tankrig/issues>
 
 ---
 
@@ -73,4 +73,4 @@ protocol and is provided **"as is", without warranty of any kind**. You use it a
 Optional features rely on third-party services (Google Drive, AI providers, GitHub), each governed
 by its own terms. Your data stays yours; see the [Privacy policy](PRIVACY.md).
 
-Contact: <https://github.com/Dotngnix/tankg-control-center-releases/issues>.
+Contact: <https://github.com/Dotngnix/tankrig/issues>.

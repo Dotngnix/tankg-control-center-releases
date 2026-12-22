@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://dotngnix.github.io/tankg-control-center-releases/sitemap.xml
+Sitemap: https://dotngnix.github.io/tankrig/sitemap.xml

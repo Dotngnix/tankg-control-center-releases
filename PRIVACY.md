@@ -66,7 +66,7 @@ persona los lee.
 ## 4. Actualizaciones
 
 La app consulta las versiones publicadas en GitHub
-(<https://github.com/Dotngnix/tankg-control-center-releases>) para avisarte de
+(<https://github.com/Dotngnix/tankrig>) para avisarte de
 actualizaciones y descargarlas, y al abrir la biblioteca de sonidos descarga de ahí mismo los presets
 nuevos publicados en línea (solo datos de presets; no se envía nada tuyo). GitHub puede registrar tu
 dirección IP según su propia política de privacidad.
@@ -89,7 +89,7 @@ ni de ningún tercero.
 
 Si esta política cambia, la nueva versión se publicará en este mismo archivo, con su fecha
 actualizada. Para dudas o solicitudes, abre un issue en
-<https://github.com/Dotngnix/tankg-control-center-releases/issues>.
+<https://github.com/Dotngnix/tankrig/issues>.
 
 ---
 
@@ -118,4 +118,4 @@ note. The sound is analysed on the fly and never recorded, stored or sent.
 **Diagnostics** (a short session log kept in memory) leave your device only when you copy, save or
 report them; they hold no preset names, files, Google session or keys.
 
-Contact: <https://github.com/Dotngnix/tankg-control-center-releases/issues>.
+Contact: <https://github.com/Dotngnix/tankrig/issues>.

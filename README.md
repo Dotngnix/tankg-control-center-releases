@@ -6,8 +6,8 @@
 
 **Tu M-VAVE Tank-G, a otro nivel: edita, organiza y descubre sonidos desde el computador o el teléfono.**
 
-[![Última versión](https://img.shields.io/github/v/release/Dotngnix/tankg-control-center-releases?label=versi%C3%B3n&style=flat-square&color=ff7a1a)](https://github.com/Dotngnix/tankg-control-center-releases/releases/latest)
-[![Descargas](https://img.shields.io/github/downloads/Dotngnix/tankg-control-center-releases/total?label=descargas&style=flat-square&color=2ea043)](https://github.com/Dotngnix/tankg-control-center-releases/releases)
+[![Última versión](https://img.shields.io/github/v/release/Dotngnix/tankrig?label=versi%C3%B3n&style=flat-square&color=ff7a1a)](https://github.com/Dotngnix/tankrig/releases/latest)
+[![Descargas](https://img.shields.io/github/downloads/Dotngnix/tankrig/total?label=descargas&style=flat-square&color=2ea043)](https://github.com/Dotngnix/tankrig/releases)
 ![Windows](https://img.shields.io/badge/Windows-10%2F11-0078D6?style=flat-square&logo=windows&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-.deb%20%C2%B7%20binario-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Android](https://img.shields.io/badge/Android-6%2B-3DDC84?style=flat-square&logo=android&logoColor=white)
@@ -15,11 +15,11 @@
 
 <br>
 
-[![Descargar](https://img.shields.io/badge/⬇_Descargar_gratis-última_versión-ff7a1a?style=for-the-badge)](https://github.com/Dotngnix/tankg-control-center-releases/releases/latest)
+[![Descargar](https://img.shields.io/badge/⬇_Descargar_gratis-última_versión-ff7a1a?style=for-the-badge)](https://github.com/Dotngnix/tankrig/releases/latest)
 &nbsp;
-[![Sitio web](https://img.shields.io/badge/🌐_Sitio_web-dotngnix.github.io-1f6feb?style=for-the-badge)](https://dotngnix.github.io/tankg-control-center-releases/)
+[![Sitio web](https://img.shields.io/badge/🌐_Sitio_web-dotngnix.github.io-1f6feb?style=for-the-badge)](https://dotngnix.github.io/tankrig/)
 &nbsp;
-[![Tutorial en video](https://img.shields.io/badge/▶_Ver_tutorial-video-e63946?style=for-the-badge)](https://github.com/Dotngnix/tankg-control-center-releases/releases/latest/download/TankG-UltraRig-tutorial.mp4)
+[![Tutorial en video](https://img.shields.io/badge/▶_Ver_tutorial-video-e63946?style=for-the-badge)](https://github.com/Dotngnix/tankrig/releases/latest/download/TankG-UltraRig-tutorial.mp4)
 &nbsp;
 [![Invítame un café](https://img.shields.io/badge/☕_Invítame_un_café-PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/dotngnix)
 
@@ -210,7 +210,7 @@ Toca cada sección para ver el detalle.
 | 🐧 | **Otro Linux x86_64** | `TankG-linux-x86_64` | `chmod +x TankG-linux-x86_64 && ./TankG-linux-x86_64` |
 | 🤖 | **Android 6+** | `TankG-android.apk` | Ábrelo y permite «instalar apps de esta fuente» |
 
-[![Descargar](https://img.shields.io/badge/⬇_Ir_a_la_última_versión-ff7a1a?style=for-the-badge)](https://github.com/Dotngnix/tankg-control-center-releases/releases/latest)
+[![Descargar](https://img.shields.io/badge/⬇_Ir_a_la_última_versión-ff7a1a?style=for-the-badge)](https://github.com/Dotngnix/tankrig/releases/latest)
 
 </div>
 
