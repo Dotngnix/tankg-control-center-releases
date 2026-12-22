@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
+  <url>
+    <loc>https://dotngnix.github.io/tankg-control-center-releases/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image><image:loc>https://dotngnix.github.io/tankg-control-center-releases/img/desktop-ultrarig.png</image:loc></image:image>
+    <image:image><image:loc>https://dotngnix.github.io/tankg-control-center-releases/img/desktop-amp-extra.png</image:loc></image:image>
+    <image:image><image:loc>https://dotngnix.github.io/tankg-control-center-releases/img/android-ultrarig.png</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://dotngnix.github.io/tankg-control-center-releases/video/TankG-demo-short.png</video:thumbnail_loc>
+      <video:title>Tank-G Control Center: demo del editor para la M-VAVE Tank-G</video:title>
+      <video:description>La app conectada a una pedalera simulada: presets, edición en vivo, escenas, biblioteca y amplis AMP EXTRA.</video:description>
+      <video:content_loc>https://dotngnix.github.io/tankg-control-center-releases/video/TankG-demo-short.mp4</video:content_loc>
+      <video:duration>40</video:duration>
+    </video:video>
+  </url>
+</urlset>

@@ -17,9 +17,11 @@
 
 [![Descargar](https://img.shields.io/badge/⬇_Descargar_gratis-última_versión-ff7a1a?style=for-the-badge)](https://github.com/Dotngnix/tankg-control-center-releases/releases/latest)
 &nbsp;
+[![Sitio web](https://img.shields.io/badge/🌐_Sitio_web-dotngnix.github.io-1f6feb?style=for-the-badge)](https://dotngnix.github.io/tankg-control-center-releases/)
+&nbsp;
 [![Tutorial en video](https://img.shields.io/badge/▶_Ver_tutorial-video-e63946?style=for-the-badge)](https://github.com/Dotngnix/tankg-control-center-releases/releases/latest/download/TankG-UltraRig-tutorial.mp4)
 &nbsp;
-[![Invítame un café](https://img.shields.io/badge/☕_Invítame_un_café-PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://www.paypal.com/paypalme/dotngnix)
+[![Invítame un café](https://img.shields.io/badge/☕_Invítame_un_café-PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/dotngnix)
 
 </div>
 
@@ -220,7 +222,7 @@ repositorio.
 <details>
 <summary><b>¿Es gratis?</b></summary>
 <br>
-Sí, totalmente. Si te sirve y quieres apoyar el proyecto, puedes <a href="https://www.paypal.com/paypalme/dotngnix">invitarme un café ☕</a>.
+Sí, totalmente. Si te sirve y quieres apoyar el proyecto, puedes <a href="https://paypal.me/dotngnix">invitarme un café ☕</a>.
 </details>
 
 <details>
@@ -261,7 +263,7 @@ Tank-G Control Center es **gratis** y lo hago en mi tiempo libre: ingeniería in
 pruebas con la pedalera real y versiones para tres sistemas.
 Si te ahorró tiempo o te dio un sonido nuevo, **un café ayuda a que siga creciendo**.
 
-[![Invítame un café](https://img.shields.io/badge/☕_Invítame_un_café-PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://www.paypal.com/paypalme/dotngnix)
+[![Invítame un café](https://img.shields.io/badge/☕_Invítame_un_café-PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/dotngnix)
 
 También ayuda mucho ⭐ **darle una estrella** a este repositorio y **compartirlo** con otros guitarristas.
 
