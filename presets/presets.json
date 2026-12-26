@@ -229,7 +229,7 @@
         },
         {
          "name": "g315_db",
-         "value": 0
+         "value": -2
         },
         {
          "name": "g800_db",
@@ -263,7 +263,7 @@
       }
      ],
      "gain_in_db": 0,
-     "gain_out_db": -6,
+     "gain_out_db": -5,
      "tempo_bpm": 120,
      "color": "#ffcc80",
      "scenes": []
@@ -358,7 +358,7 @@
         },
         {
          "name": "g315_db",
-         "value": 0
+         "value": -2
         },
         {
          "name": "g800_db",
@@ -392,7 +392,7 @@
       }
      ],
      "gain_in_db": 0,
-     "gain_out_db": 1,
+     "gain_out_db": 2,
      "tempo_bpm": 120,
      "color": "#ef5350",
      "scenes": []
@@ -487,7 +487,7 @@
         },
         {
          "name": "g315_db",
-         "value": 0
+         "value": -2
         },
         {
          "name": "g800_db",
@@ -495,7 +495,7 @@
         },
         {
          "name": "g2k_db",
-         "value": -1
+         "value": -2
         },
         {
          "name": "g5k_db",
@@ -524,6 +524,10 @@
         {
          "name": "amort_pct",
          "value": 45
+        },
+        {
+         "name": "lowcut_hz",
+         "value": 200
         }
        ]
       },
@@ -544,12 +548,16 @@
         {
          "name": "mezcla_pct",
          "value": 16
+        },
+        {
+         "name": "predelay_ms",
+         "value": 60
         }
        ]
       }
      ],
      "gain_in_db": 0,
-     "gain_out_db": 9,
+     "gain_out_db": 10,
      "tempo_bpm": 120,
      "color": "#ab47bc",
      "scenes": []
@@ -854,6 +862,10 @@
         {
          "name": "amort_pct",
          "value": 45
+        },
+        {
+         "name": "lowcut_hz",
+         "value": 200
         }
        ]
       },
@@ -874,6 +886,10 @@
         {
          "name": "mezcla_pct",
          "value": 16
+        },
+        {
+         "name": "predelay_ms",
+         "value": 60
         }
        ]
       }
@@ -1172,6 +1188,14 @@
         {
          "name": "mezcla_pct",
          "value": 20
+        },
+        {
+         "name": "lowcut_hz",
+         "value": 200
+        },
+        {
+         "name": "amort_pct",
+         "value": 45
         }
        ]
       },
@@ -1188,6 +1212,10 @@
         {
          "name": "mezcla_pct",
          "value": 14
+        },
+        {
+         "name": "predelay_ms",
+         "value": 60
         }
        ]
       }
@@ -1244,7 +1272,7 @@
        "params": [
         {
          "name": "umbral_db",
-         "value": -20
+         "value": -21
         },
         {
          "name": "ratio_x10",
@@ -1253,6 +1281,10 @@
         {
          "name": "nivel_db",
          "value": 4
+        },
+        {
+         "name": "ataque_ms",
+         "value": 20
         }
        ]
       }
@@ -1324,7 +1356,7 @@
        "params": [
         {
          "name": "umbral_db",
-         "value": -20
+         "value": -21
         },
         {
          "name": "ratio_x10",
@@ -1333,6 +1365,10 @@
         {
          "name": "nivel_db",
          "value": 4
+        },
+        {
+         "name": "ataque_ms",
+         "value": 20
         }
        ]
       }
@@ -1408,7 +1444,7 @@
        "params": [
         {
          "name": "umbral_db",
-         "value": -19
+         "value": -21
         },
         {
          "name": "ratio_x10",
@@ -1417,6 +1453,10 @@
         {
          "name": "nivel_db",
          "value": 5
+        },
+        {
+         "name": "ataque_ms",
+         "value": 20
         }
        ]
       },
@@ -1512,7 +1552,7 @@
        "params": [
         {
          "name": "umbral_db",
-         "value": -20
+         "value": -21
         },
         {
          "name": "ratio_x10",
@@ -1521,6 +1561,10 @@
         {
          "name": "nivel_db",
          "value": 4
+        },
+        {
+         "name": "ataque_ms",
+         "value": 20
         }
        ]
       },
@@ -1578,6 +1622,14 @@
         {
          "name": "mezcla_pct",
          "value": 18
+        },
+        {
+         "name": "lowcut_hz",
+         "value": 250
+        },
+        {
+         "name": "amort_pct",
+         "value": 45
         }
        ]
       }
@@ -2074,6 +2126,14 @@
         {
          "name": "mezcla_pct",
          "value": 24
+        },
+        {
+         "name": "lowcut_hz",
+         "value": 200
+        },
+        {
+         "name": "amort_pct",
+         "value": 45
         }
        ]
       },
@@ -2094,6 +2154,10 @@
         {
          "name": "mezcla_pct",
          "value": 16
+        },
+        {
+         "name": "predelay_ms",
+         "value": 60
         }
        ]
       }
@@ -2433,6 +2497,14 @@
         {
          "name": "mezcla_pct",
          "value": 20
+        },
+        {
+         "name": "lowcut_hz",
+         "value": 200
+        },
+        {
+         "name": "amort_pct",
+         "value": 45
         }
        ]
       },
@@ -2648,7 +2720,7 @@
        "params": [
         {
          "name": "umbral_db",
-         "value": -21
+         "value": -22
         },
         {
          "name": "ratio_x10",
@@ -2657,6 +2729,10 @@
         {
          "name": "nivel_db",
          "value": 4
+        },
+        {
+         "name": "ataque_ms",
+         "value": 20
         }
        ]
       },
@@ -2763,7 +2839,7 @@
        "params": [
         {
          "name": "umbral_db",
-         "value": -25
+         "value": -27
         },
         {
          "name": "ratio_x10",
@@ -2772,6 +2848,10 @@
         {
          "name": "nivel_db",
          "value": 5
+        },
+        {
+         "name": "ataque_ms",
+         "value": 20
         }
        ]
       },
@@ -2891,7 +2971,7 @@
        "params": [
         {
          "name": "umbral_db",
-         "value": -21
+         "value": -22
         },
         {
          "name": "ratio_x10",
@@ -2900,6 +2980,10 @@
         {
          "name": "nivel_db",
          "value": 4
+        },
+        {
+         "name": "ataque_ms",
+         "value": 20
         }
        ]
       },
@@ -3079,7 +3163,7 @@
        "params": [
         {
          "name": "umbral_db",
-         "value": -21
+         "value": -23
         },
         {
          "name": "ratio_x10",
@@ -3088,6 +3172,10 @@
         {
          "name": "nivel_db",
          "value": 6
+        },
+        {
+         "name": "ataque_ms",
+         "value": 20
         }
        ]
       }
@@ -3455,6 +3543,10 @@
         {
          "name": "amort_pct",
          "value": 45
+        },
+        {
+         "name": "lowcut_hz",
+         "value": 200
         }
        ]
       },
@@ -3475,6 +3567,10 @@
         {
          "name": "mezcla_pct",
          "value": 16
+        },
+        {
+         "name": "predelay_ms",
+         "value": 60
         }
        ]
       }
@@ -3773,6 +3869,14 @@
         {
          "name": "mezcla_pct",
          "value": 20
+        },
+        {
+         "name": "lowcut_hz",
+         "value": 200
+        },
+        {
+         "name": "amort_pct",
+         "value": 45
         }
        ]
       },
@@ -3793,6 +3897,10 @@
         {
          "name": "mezcla_pct",
          "value": 14
+        },
+        {
+         "name": "predelay_ms",
+         "value": 60
         }
        ]
       }
@@ -4103,6 +4211,10 @@
         {
          "name": "amort_pct",
          "value": 45
+        },
+        {
+         "name": "lowcut_hz",
+         "value": 200
         }
        ]
       },
@@ -4123,6 +4235,10 @@
         {
          "name": "mezcla_pct",
          "value": 16
+        },
+        {
+         "name": "predelay_ms",
+         "value": 60
         }
        ]
       }
@@ -4230,6 +4346,10 @@
         {
          "name": "mezcla_pct",
          "value": 18
+        },
+        {
+         "name": "predelay_ms",
+         "value": 40
         }
        ]
       }
@@ -4445,6 +4565,14 @@
         {
          "name": "mezcla_pct",
          "value": 20
+        },
+        {
+         "name": "lowcut_hz",
+         "value": 200
+        },
+        {
+         "name": "amort_pct",
+         "value": 45
         }
        ]
       },
@@ -4461,6 +4589,10 @@
         {
          "name": "mezcla_pct",
          "value": 14
+        },
+        {
+         "name": "predelay_ms",
+         "value": 60
         }
        ]
       }
@@ -4517,7 +4649,7 @@
        "params": [
         {
          "name": "umbral_db",
-         "value": -20
+         "value": -21
         },
         {
          "name": "ratio_x10",
@@ -4526,6 +4658,10 @@
         {
          "name": "nivel_db",
          "value": 4
+        },
+        {
+         "name": "ataque_ms",
+         "value": 20
         }
        ]
       }
@@ -4601,7 +4737,7 @@
        "params": [
         {
          "name": "umbral_db",
-         "value": -21
+         "value": -23
         },
         {
          "name": "ratio_x10",
@@ -4610,6 +4746,10 @@
         {
          "name": "nivel_db",
          "value": 5
+        },
+        {
+         "name": "ataque_ms",
+         "value": 20
         }
        ]
       }
@@ -4685,7 +4825,7 @@
        "params": [
         {
          "name": "umbral_db",
-         "value": -19
+         "value": -21
         },
         {
          "name": "ratio_x10",
@@ -4694,6 +4834,10 @@
         {
          "name": "nivel_db",
          "value": 5
+        },
+        {
+         "name": "ataque_ms",
+         "value": 20
         }
        ]
       },
@@ -4789,7 +4933,7 @@
        "params": [
         {
          "name": "umbral_db",
-         "value": -21
+         "value": -25
         },
         {
          "name": "ratio_x10",
@@ -4797,7 +4941,7 @@
         },
         {
          "name": "ataque_ms",
-         "value": 2
+         "value": 20
         },
         {
          "name": "release_ms",
@@ -5515,6 +5659,14 @@
         {
          "name": "mezcla_pct",
          "value": 22
+        },
+        {
+         "name": "lowcut_hz",
+         "value": 200
+        },
+        {
+         "name": "amort_pct",
+         "value": 45
         }
        ]
       },
@@ -5535,6 +5687,10 @@
         {
          "name": "mezcla_pct",
          "value": 18
+        },
+        {
+         "name": "predelay_ms",
+         "value": 60
         }
        ]
       }
@@ -5816,6 +5972,14 @@
         {
          "name": "mezcla_pct",
          "value": 20
+        },
+        {
+         "name": "lowcut_hz",
+         "value": 200
+        },
+        {
+         "name": "amort_pct",
+         "value": 45
         }
        ]
       },
@@ -5836,6 +6000,10 @@
         {
          "name": "mezcla_pct",
          "value": 14
+        },
+        {
+         "name": "predelay_ms",
+         "value": 60
         }
        ]
       }
@@ -5897,6 +6065,14 @@
         {
          "name": "mezcla_pct",
          "value": 35
+        },
+        {
+         "name": "lowcut_hz",
+         "value": 200
+        },
+        {
+         "name": "amort_pct",
+         "value": 45
         }
        ]
       },
@@ -6243,6 +6419,10 @@
         {
          "name": "amort_pct",
          "value": 45
+        },
+        {
+         "name": "lowcut_hz",
+         "value": 200
         }
        ]
       },
@@ -6263,6 +6443,10 @@
         {
          "name": "mezcla_pct",
          "value": 16
+        },
+        {
+         "name": "predelay_ms",
+         "value": 60
         }
        ]
       }
@@ -6537,6 +6721,10 @@
         {
          "name": "amort_pct",
          "value": 45
+        },
+        {
+         "name": "lowcut_hz",
+         "value": 200
         }
        ]
       },
@@ -6557,6 +6745,10 @@
         {
          "name": "mezcla_pct",
          "value": 16
+        },
+        {
+         "name": "predelay_ms",
+         "value": 60
         }
        ]
       }
@@ -6613,7 +6805,7 @@
        "params": [
         {
          "name": "umbral_db",
-         "value": -21
+         "value": -22
         },
         {
          "name": "ratio_x10",
@@ -6622,6 +6814,10 @@
         {
          "name": "nivel_db",
          "value": 3
+        },
+        {
+         "name": "ataque_ms",
+         "value": 20
         }
        ]
       }
@@ -6697,7 +6893,7 @@
        "params": [
         {
          "name": "umbral_db",
-         "value": -20
+         "value": -21
         },
         {
          "name": "ratio_x10",
@@ -6706,6 +6902,10 @@
         {
          "name": "nivel_db",
          "value": 4
+        },
+        {
+         "name": "ataque_ms",
+         "value": 20
         }
        ]
       },
@@ -6804,7 +7004,7 @@
        "params": [
         {
          "name": "umbral_db",
-         "value": -19
+         "value": -21
         },
         {
          "name": "ratio_x10",
@@ -6813,6 +7013,10 @@
         {
          "name": "nivel_db",
          "value": 6
+        },
+        {
+         "name": "ataque_ms",
+         "value": 20
         }
        ]
       },
@@ -6912,7 +7116,7 @@
        "params": [
         {
          "name": "umbral_db",
-         "value": -20
+         "value": -22
         },
         {
          "name": "ratio_x10",
@@ -6921,6 +7125,10 @@
         {
          "name": "nivel_db",
          "value": 5
+        },
+        {
+         "name": "ataque_ms",
+         "value": 20
         }
        ]
       }
@@ -6974,6 +7182,14 @@
         {
          "name": "mezcla_pct",
          "value": 18
+        },
+        {
+         "name": "lowcut_hz",
+         "value": 250
+        },
+        {
+         "name": "amort_pct",
+         "value": 45
         }
        ]
       },
@@ -7276,6 +7492,10 @@
         {
          "name": "amort_pct",
          "value": 45
+        },
+        {
+         "name": "lowcut_hz",
+         "value": 200
         }
        ]
       },
@@ -7296,6 +7516,10 @@
         {
          "name": "mezcla_pct",
          "value": 16
+        },
+        {
+         "name": "predelay_ms",
+         "value": 60
         }
        ]
       }
@@ -7570,6 +7794,10 @@
         {
          "name": "amort_pct",
          "value": 45
+        },
+        {
+         "name": "lowcut_hz",
+         "value": 200
         }
        ]
       },
@@ -7590,6 +7818,10 @@
         {
          "name": "mezcla_pct",
          "value": 16
+        },
+        {
+         "name": "predelay_ms",
+         "value": 60
         }
        ]
       }
@@ -7863,6 +8095,14 @@
         {
          "name": "mezcla_pct",
          "value": 30
+        },
+        {
+         "name": "lowcut_hz",
+         "value": 200
+        },
+        {
+         "name": "amort_pct",
+         "value": 45
         }
        ]
       },
@@ -8278,6 +8518,10 @@
         {
          "name": "amort_pct",
          "value": 45
+        },
+        {
+         "name": "lowcut_hz",
+         "value": 200
         }
        ]
       },
@@ -8298,6 +8542,10 @@
         {
          "name": "mezcla_pct",
          "value": 16
+        },
+        {
+         "name": "predelay_ms",
+         "value": 60
         }
        ]
       }
@@ -9677,7 +9925,7 @@
         },
         {
          "name": "predelay_ms",
-         "value": 20
+         "value": 40
         },
         {
          "name": "mezcla_pct",
@@ -10184,6 +10432,10 @@
         {
          "name": "mezcla_pct",
          "value": 14
+        },
+        {
+         "name": "predelay_ms",
+         "value": 40
         }
        ]
       }
