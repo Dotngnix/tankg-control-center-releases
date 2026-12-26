@@ -56,15 +56,16 @@ una pantalla completa para ella:
 </tr>
 </table>
 
-## ✨ Lo nuevo · v1.24.1
+## ✨ Lo nuevo · v1.25.0
 
-**Android más simple, ventanas nuevas y todos los presets mejorados.**
+**Compara presets de oído y lleva tu UltraRig a la nube.**
 
-- **Android rehecho**: navegación abajo, botones A–D y cadena a la vista, y barras anchas en lugar de perillas chicas.
-- **Afinador, metrónomo, IA y setlists** con ventanas nuevas en Windows y Linux.
-- **Todos los presets revisados**: compresión justa, distorsiones menos ásperas y volúmenes parejos.
-- **La IA** parte de ejemplos medidos y revisa su propio resultado.
-- **Linux**: corregido el error «CERTIFICATE_VERIFY_FAILED» en Arch, CachyOS, Fedora y openSUSE.
+- **«Volver a 1A»**: un toque te devuelve al preset anterior y otro te trae de vuelta.
+- **UltraRig en Google Drive**: los 32 presets, los nombres de banco y tus setlists, entre computador y teléfono.
+- **La IA** puede guardar cada una de sus 4 escenas como un preset A–D.
+- **Bancos nuevos** de blues, metal, worship y jazz.
+- **Copias más fieles**: los presets AMP EXTRA recuerdan su captura al copiarlos, moverlos o respaldarlos.
+- **Arch, CachyOS y Manjaro**: la app se actualiza sola.
 
 ![Metrónomo, afinador y Crear con IA](img/desktop-tools.png)
 
@@ -92,8 +93,8 @@ Los presets se ajustan con un modelo por computador, así que tu oído manda: mu
 > capturas NAM, es decir, amplificadores reales capturados por la comunidad. La app los busca en TONE3000,
 > los convierte al formato del pedal y los sube. Tú solo apruebas con tu cuenta gratis.
 
-- **15 bancos AMP EXTRA (60 presets)** por marca (Fender, Marshall, Mesa, Orange, Friedman, Ampeg) y por
-  guitarra (Strat, Les Paul, Telecaster, SG, semihueca, offset, PRS, 7 cuerdas y bajo).
+- **19 bancos AMP EXTRA (76 presets)** por marca (Fender, Marshall, Mesa, Orange, Friedman, Ampeg) y por
+  guitarra (Strat, Les Paul, Telecaster, SG, semihueca, offset, PRS, 7 cuerdas y bajo) y por género (blues, metal, worship y jazz).
 - **«Descargar AMP EXTRA»** baja de una vez los amplis que le faltan a un banco.
 - **Cada preset elige su ampli y su gabinete** al cargarse.
 - **Sube tus propias capturas `.nam` e IR `.wav`**, varias a la vez.
