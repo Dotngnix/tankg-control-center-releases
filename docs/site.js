@@ -3,6 +3,23 @@
   var en = document.documentElement.lang === "en", ua = navigator.userAgent;
   document.documentElement.classList.add("js");
 
+  // light or dark: the system's until the visitor chooses; the button names what it changes to
+  var root = document.documentElement, tb = document.getElementById("theme"), sys = matchMedia("(prefers-color-scheme: dark)");
+  function theme(t) {
+    root.dataset.theme = t;
+    tb.textContent = t === "dark" ? tb.dataset.light : tb.dataset.dark;
+    tb.setAttribute("aria-label", tb.title = t === "dark" ? tb.dataset.toLight : tb.dataset.toDark);
+    document.querySelector('meta[name="theme-color"]').content = t === "dark" ? "#202327" : "#e6e8ea";
+  }
+  function saved() { try { return localStorage.getItem("theme"); } catch (e) { return null; } }
+  theme(root.dataset.theme || "light");
+  tb.addEventListener("click", function () {
+    var t = root.dataset.theme === "dark" ? "light" : "dark";
+    theme(t);
+    try { localStorage.setItem("theme", t); } catch (e) { /* private window: only this visit */ }
+  });
+  sys.addEventListener("change", function (e) { if (!saved()) theme(e.matches ? "dark" : "light"); });
+
   // A–D: each one shows its screen, as on the real pedal: number, letter and light
   var SEG = { A: "abcefg", B: "cdefg", C: "adef", D: "bcdeg" };
   var LED = { A: "#00c8ff", B: "#ffc800", C: "#ff3b30", D: "#ff3fa4" };

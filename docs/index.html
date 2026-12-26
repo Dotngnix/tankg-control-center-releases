@@ -85,19 +85,25 @@
   ]
 }
 </script>
+<meta name="color-scheme" content="light dark">
+<script>
+(function (d) { var t; try { t = localStorage.getItem("theme"); } catch (e) {}
+  d.dataset.theme = t || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"); d.classList.add("js"); })(document.documentElement);
+</script>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
 <header class="top">
   <div class="wrap bar">
-    <a class="brand" href="#"><img src="img/logo.png" alt="" width="32" height="32"> Tank-G Control Center</a>
+    <a class="brand" href="#"><img src="img/logo.png" alt="" width="32" height="32"> <span>Tank-G<span class="full"> Control Center</span></span></a>
     <nav aria-label="Secciones">
       <a href="#demo">Demo</a>
       <a href="#amp-extra">Amplis reales</a>
       <a href="#faq">Preguntas</a>
       <a class="keep" href="#descargar">Descargar</a>
       <a class="keep" href="en/" lang="en" hreflang="en">English</a>
+      <button id="theme" type="button" data-to-dark="Cambiar a modo oscuro" data-to-light="Cambiar a modo claro" data-dark="Oscuro" data-light="Claro">Oscuro</button>
     </nav>
   </div>
 </header>
