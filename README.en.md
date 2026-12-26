@@ -19,7 +19,7 @@
 
 [![Download](https://img.shields.io/badge/⬇_Free_download-latest_version-ff7a1a?style=for-the-badge)](https://github.com/Dotngnix/tankrig/releases/latest)
 &nbsp;
-[![Website](https://img.shields.io/badge/🌐_Website-dotngnix.github.io-1f6feb?style=for-the-badge)](https://dotngnix.github.io/tankrig/)
+[![Website](https://img.shields.io/badge/🌐_Website-dotngnix.github.io-1f6feb?style=for-the-badge)](https://dotngnix.github.io/tankrig/en/)
 &nbsp;
 [![Buy me a coffee](https://img.shields.io/badge/☕_Buy_me_a_coffee-PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/dotngnix)
 
@@ -56,17 +56,19 @@ screen:
 </table>
 
 > The app is fully available in **English**: it asks for the language the first time you open it, and you can change
-> it at the bottom of the Menu. The screenshots on this page still show the Spanish version.
+> it at the bottom of the Menu. The demo video is in Spanish.
 
 ## ✨ What's new · v1.27.0
 
 - **The whole app in English**: windows, help, guides, preset names and descriptions, and the AI instructions.
 - **84 new online presets**, sorted by band, style, guitar, bass, acoustic and amp.
 - **Many pedals in parallel**: the signal splits before and after the amp.
+- **More accurate presets**: AMP EXTRA volumes were corrected by measuring each amp's real files.
+- **Better AI instructions**: measured recipes, less saturation and a final check before answering.
 - **"Import files…"**: all your amps and cabinets in a single ZIP.
 - **Mandatory update**: the app asks for it when it opens and installs it by itself.
 
-![Metronome, tuner and Create with AI](img/desktop-tools.png)
+![Metronome, tuner and Create with AI](img/en/desktop-tools.png)
 
 <details>
 <summary><b>🎚️ How the presets are made</b>: what we learned from studies and sound guides</summary>
@@ -84,7 +86,7 @@ The presets are tuned with a computer model, so your ears decide: adjust GAIN an
 
 </details>
 
-![Tank-G editor on the desktop](img/desktop-original.png)
+![Tank-G editor on the desktop](img/en/desktop-original.png)
 
 ### Downloadable amps
 
@@ -101,7 +103,7 @@ The presets are tuned with a computer model, so your ears decide: adjust GAIN an
 
 | AMP EXTRA library | Amp downloads |
 |---|---|
-| ![Library with AMP EXTRA banks](img/desktop-amp-extra.png) | ![Recommended captures and IRs](img/desktop-captures.png) |
+| ![Library with AMP EXTRA banks](img/en/desktop-amp-extra.png) | ![Recommended captures and IRs](img/en/desktop-captures.png) |
 
 ## 🚀 Get started in 3 steps
 
@@ -132,7 +134,7 @@ The presets are tuned with a computer model, so your ears decide: adjust GAIN an
 
 | | |
 |---|---|
-| ![UltraRig editor on the desktop](img/desktop-ultrarig.png) | <img src="img/android-ultrarig.png" width="230" alt="UltraRig editor on Android"> |
+| ![UltraRig editor on the desktop](img/en/desktop-ultrarig.png) | <img src="img/en/android-ultrarig.png" width="230" alt="UltraRig editor on Android"> |
 
 - The app detects a pedal with **UltraRig** (USB or Bluetooth) and opens its own editor: **32 presets** and the block
   chain drawn as pedals on a cable, with rotary knobs.
@@ -213,7 +215,7 @@ The presets are tuned with a computer model, so your ears decide: adjust GAIN an
 
 | | |
 |---|---|
-| <img src="img/android-original.png" width="260" alt="Tank-G editor on Android"> | <img src="img/android-ultrarig.png" width="260" alt="UltraRig editor on Android"> |
+| <img src="img/en/android-original.png" width="260" alt="Tank-G editor on Android"> | <img src="img/en/android-ultrarig.png" width="260" alt="UltraRig editor on Android"> |
 
 - The **same features** as on the desktop, with a layout for phones and another for **tablets**.
 - Connects over **USB-OTG** or **Bluetooth**, by itself when it opens.

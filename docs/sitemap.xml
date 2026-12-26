@@ -16,4 +16,12 @@
       <video:duration>40</video:duration>
     </video:video>
   </url>
+  <url>
+    <loc>https://dotngnix.github.io/tankrig/en/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image><image:loc>https://dotngnix.github.io/tankrig/img/en/desktop-ultrarig.png</image:loc></image:image>
+    <image:image><image:loc>https://dotngnix.github.io/tankrig/img/en/android-ultrarig.png</image:loc></image:image>
+  </url>
 </urlset>

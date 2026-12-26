@@ -5,12 +5,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="google-site-verification" content="vb2IvwOwsue8oaQ79K8cQm8RUZXN6tTJcF3GkJKyf7A" />
 <title>Tank-G Control Center · Editor de presets gratis para la M-VAVE Tank-G (Windows, Linux, Android)</title>
-<meta name="description" content="Editor gratis para la pedalera M-VAVE Tank-G: edita los presets por USB o Bluetooth, más de 700 sonidos listos, firmware UltraRig con escenas y capturas NAM (AMP EXTRA), IA, setlists y afinador. Windows, Linux y Android.">
+<meta name="description" content="Editor gratis para la pedalera M-VAVE Tank-G: edita los presets por USB o Bluetooth, más de 900 sonidos listos, firmware UltraRig con escenas y capturas NAM (AMP EXTRA), IA, setlists y afinador. Windows, Linux y Android.">
 <meta name="keywords" content="M-VAVE Tank-G, Tank-G, Tank G editor, Tank-G presets, Tank-G software, Tank-G app, M-VAVE, MVAVE Tank-G, UltraRig, UltraRig editor, NAM, capturas NAM, TONE3000, editor de presets, pedalera de guitarra, multiefectos, M-EFCS alternativa, Tank-G Android, Tank-G Linux, Tank-G Windows">
 <meta name="author" content="Dotngnix">
 <meta name="robots" content="index, follow, max-image-preview:large">
-<meta name="theme-color" content="#ff7a1a">
+<meta name="theme-color" content="#e6e8ea">
 <link rel="canonical" href="https://dotngnix.github.io/tankrig/">
+<link rel="alternate" hreflang="es" href="https://dotngnix.github.io/tankrig/">
+<link rel="alternate" hreflang="en" href="https://dotngnix.github.io/tankrig/en/">
+<link rel="alternate" hreflang="x-default" href="https://dotngnix.github.io/tankrig/en/">
 <link rel="icon" type="image/png" href="img/logo.png">
 <link rel="apple-touch-icon" href="img/logo.png">
 <link rel="sitemap" type="application/xml" href="sitemap.xml">
@@ -19,7 +22,7 @@
 <meta property="og:site_name" content="Tank-G Control Center">
 <meta property="og:locale" content="es_ES">
 <meta property="og:title" content="Tank-G Control Center · Editor gratis para la M-VAVE Tank-G">
-<meta property="og:description" content="Edita tu Tank-G desde el computador o el teléfono: más de 700 presets, UltraRig con escenas, amplis reales (capturas NAM) gratis, IA y setlists. Windows, Linux y Android.">
+<meta property="og:description" content="Edita tu Tank-G desde el computador o el teléfono: más de 900 presets, UltraRig con escenas, amplis reales (capturas NAM) gratis, IA y setlists. Windows, Linux y Android.">
 <meta property="og:url" content="https://dotngnix.github.io/tankrig/">
 <meta property="og:image" content="https://dotngnix.github.io/tankrig/img/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -27,7 +30,7 @@
 <meta property="og:image:alt" content="Tank-G Control Center: editor de la pedalera M-VAVE Tank-G">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Tank-G Control Center · Editor gratis para la M-VAVE Tank-G">
-<meta name="twitter:description" content="Más de 700 presets, UltraRig, capturas NAM gratis, IA y setlists. Windows, Linux y Android.">
+<meta name="twitter:description" content="Más de 900 presets, UltraRig, capturas NAM gratis, IA y setlists. Windows, Linux y Android.">
 <meta name="twitter:image" content="https://dotngnix.github.io/tankrig/img/og-image.png">
 
 <script type="application/ld+json">
@@ -36,11 +39,11 @@
   "@type": "SoftwareApplication",
   "name": "Tank-G Control Center",
   "alternateName": ["Tank-G Editor", "TankG", "Editor M-VAVE Tank-G"],
-  "description": "Editor de presets gratis para la pedalera de guitarra M-VAVE Tank-G, con soporte para el firmware UltraRig, capturas NAM, biblioteca de más de 700 sonidos, IA, setlists y afinador.",
+  "description": "Editor de presets gratis para la pedalera de guitarra M-VAVE Tank-G, con soporte para el firmware UltraRig, capturas NAM, biblioteca de más de 900 sonidos, IA, setlists y afinador.",
   "applicationCategory": "MultimediaApplication",
   "applicationSubCategory": "Editor de presets para pedalera de guitarra",
   "operatingSystem": "Windows 10, Windows 11, Linux, Android 6+",
-  "inLanguage": "es",
+  "inLanguage": ["es", "en"],
   "url": "https://dotngnix.github.io/tankrig/",
   "downloadUrl": "https://github.com/Dotngnix/tankrig/releases/latest",
   "installUrl": "https://github.com/Dotngnix/tankrig/releases/latest",
@@ -55,7 +58,7 @@
     "Editar los 36 presets de la Tank-G por USB o Bluetooth",
     "Editor del firmware UltraRig con escenas y ramas en paralelo",
     "Descarga de capturas NAM e IR desde TONE3000 (AMP EXTRA)",
-    "Biblioteca de más de 700 presets",
+    "Biblioteca de más de 900 presets",
     "Presets creados con IA",
     "Setlists, modo escenario, afinador y metrónomo",
     "Copias de seguridad y sincronización con Google Drive"
@@ -88,186 +91,155 @@
 
 <header class="top">
   <div class="wrap bar">
-    <a class="brand" href="#"><img src="img/logo.png" alt="" width="34" height="34"> Tank-G Control Center</a>
-    <nav>
-      <a href="#funciones">Funciones</a>
-      <a href="#amp-extra">AMP EXTRA</a>
-      <a href="#descargar">Descargar</a>
+    <a class="brand" href="#"><img src="img/logo.png" alt="" width="32" height="32"> Tank-G Control Center</a>
+    <nav aria-label="Secciones">
+      <a href="#demo">Demo</a>
+      <a href="#amp-extra">Amplis reales</a>
       <a href="#faq">Preguntas</a>
-      <a class="coffee small" href="https://paypal.me/dotngnix" target="_blank" rel="noopener">☕ Café</a>
+      <a class="keep" href="#descargar">Descargar</a>
+      <a class="keep" href="en/" lang="en" hreflang="en">English</a>
     </nav>
   </div>
 </header>
 
 <main>
 <section class="hero">
-  <div class="wrap hero-grid">
-    <div>
-      <p class="eyebrow">Gratis · Windows · Linux · Android</p>
-      <h1>El editor que tu <span>M-VAVE Tank-G</span> se merecía</h1>
-      <p class="lead">Edita tus presets desde el computador o el teléfono, por USB o Bluetooth. Más de
-        <b>700 sonidos listos</b>, el firmware <b>UltraRig</b> con escenas y <b>amplis reales gratis</b>
-        (capturas NAM), IA, setlists y afinador.</p>
-      <div class="cta">
-        <a id="dl-main" class="btn primary" href="https://github.com/Dotngnix/tankrig/releases/latest">⬇ Descargar gratis</a>
-        <a class="btn ghost" href="#demo">▶ Ver demo</a>
-        <a class="btn coffee" href="https://paypal.me/dotngnix" target="_blank" rel="noopener">☕ Invítame un café</a>
+  <div class="wrap">
+    <div class="intro">
+      <h1>Tu <span class="nb">Tank-G</span>, ahora con pantalla</h1>
+      <div>
+        <p class="lead">Edita los presets de tu M-VAVE Tank-G desde el computador o el teléfono, por USB o Bluetooth. Es gratis y funciona con el firmware original y con UltraRig.</p>
+        <div class="actions">
+          <a id="dl-main" class="btn main" href="https://github.com/Dotngnix/tankrig/releases/latest">Descargar gratis</a>
+          <a class="btn" href="#demo">Ver la demo</a>
+        </div>
+        <p class="small">Versión <span id="ver">1.27.0</span> para Windows, Linux y Android. Se actualiza sola.</p>
       </div>
-      <p id="dl-hint" class="hint">Versión <span id="ver">1.27.0</span> · se actualiza sola</p>
     </div>
-    <figure class="hero-shot">
-      <img src="img/desktop-ultrarig.png" alt="Tank-G Control Center: editor de UltraRig con la cadena de efectos, escenas y presets" width="1360" height="860">
-    </figure>
+
+    <div class="pedal">
+      <div class="screen">
+        <div class="view" id="view-A" role="tabpanel" aria-labelledby="sw-A"><img src="img/desktop-original.png" alt="Editor de la Tank-G en el escritorio: pantalla del preset, cadena de señal y todos los módulos con sus perillas" width="1360" height="860"></div>
+        <div class="view" id="view-B" role="tabpanel" aria-labelledby="sw-B"><img src="img/desktop-ultrarig.png" alt="Editor de UltraRig: dos amplificadores en paralelo dibujados como pedales sobre un cable" width="1360" height="860" loading="lazy"></div>
+        <div class="view fit" id="view-C" role="tabpanel" aria-labelledby="sw-C"><img src="img/desktop-amp-extra.png" alt="Biblioteca con los bancos AMP EXTRA por marca de amplificador" width="1047" height="680" loading="lazy"></div>
+        <div class="view phones" id="view-D" role="tabpanel" aria-labelledby="sw-D"><img src="img/android-original.png" alt="Editor de la Tank-G en Android" width="824" height="1696" loading="lazy"><img src="img/android-ultrarig.png" alt="Editor de UltraRig en Android" width="824" height="1696" loading="lazy"><img src="img/android-amp-extra-bank.png" alt="Un banco AMP EXTRA en Android" width="824" height="1696" loading="lazy"></div>
+      </div>
+      <div class="deck" role="tablist" aria-label="Pisa un botón para ver otra pantalla">
+      <button class="sw" role="tab" data-sw="A" id="sw-A" aria-controls="view-A" aria-selected="true"><span class="cap"></span><b>Firmware original</b><span>Los 36 presets y todas las perillas a la vista.</span></button>
+      <button class="sw" role="tab" data-sw="B" id="sw-B" aria-controls="view-B" aria-selected="false"><span class="cap"></span><b>UltraRig</b><span>Cadena libre, 4 escenas y ramas en paralelo.</span></button>
+      <div class="digits" aria-hidden="true"><svg viewBox="-2 -2 126 88"><g transform="skewX(-6) translate(8 0)"><g class="num"><polygon data-s="a" points="4,0 40,0 34,8 10,8"/><polygon data-s="g" points="6,42 10,38 34,38 38,42 34,46 10,46"/><polygon data-s="d" points="10,76 34,76 40,84 4,84"/><polygon data-s="f" points="0,4 8,10 8,36 4,40 0,37"/><polygon data-s="b" class="on" points="44,4 36,10 36,36 40,40 44,37"/><polygon data-s="e" points="0,80 8,74 8,48 4,44 0,47"/><polygon data-s="c" class="on" points="44,80 36,74 36,48 40,44 44,47"/></g><g class="letter"><polygon data-s="a" class="on" points="66,0 102,0 96,8 72,8"/><polygon data-s="g" class="on" points="68,42 72,38 96,38 100,42 96,46 72,46"/><polygon data-s="d" points="72,76 96,76 102,84 66,84"/><polygon data-s="f" class="on" points="62,4 70,10 70,36 66,40 62,37"/><polygon data-s="b" class="on" points="106,4 98,10 98,36 102,40 106,37"/><polygon data-s="e" class="on" points="62,80 70,74 70,48 66,44 62,47"/><polygon data-s="c" class="on" points="106,80 98,74 98,48 102,44 106,47"/></g></g></svg></div>
+      <button class="sw" role="tab" data-sw="C" id="sw-C" aria-controls="view-C" aria-selected="false"><span class="cap"></span><b>Biblioteca</b><span>Más de 900 sonidos, y bancos nuevos en línea.</span></button>
+      <button class="sw" role="tab" data-sw="D" id="sw-D" aria-controls="view-D" aria-selected="false"><span class="cap"></span><b>Android</b><span>Lo mismo en el teléfono y la tableta.</span></button>
+      </div>
+    </div>
   </div>
 </section>
 
-<section class="stats wrap">
-  <div><b>700+</b><span>presets listos</span></div>
-  <div><b>36 / 32</b><span>presets original / UltraRig</span></div>
-  <div><b>32</b><span>bancos AMP EXTRA</span></div>
-  <div><b>3</b><span>plataformas</span></div>
-</section>
-
-<section id="demo" class="wrap split">
-  <div class="phone">
-    <video src="video/TankG-demo-short.mp4" poster="video/TankG-demo-short.png" controls muted playsinline loop preload="none" width="1080" height="1920"></video>
-  </div>
-  <div>
-    <h2>Mírala en 40 segundos</h2>
-    <p>La app real conectada a una pedalera simulada: cambia de preset con un toque, gira las perillas y lo
-      escuchas al instante, pasa entre escenas, elige un banco de la biblioteca, descarga un ampli real y
-      guarda todo en la pedalera.</p>
-    <ul class="checks">
-      <li>Lo que haces en la pantalla suena en la Tank-G</li>
-      <li>Copia de seguridad y verificación en cada escritura</li>
-      <li>Modo demo para probar sin pedalera</li>
-    </ul>
-    <a class="btn ghost" href="https://github.com/Dotngnix/tankrig/releases/latest/download/TankG-UltraRig-tutorial.mp4">▶ Tutorial completo de escenas y botones</a>
+<section id="demo">
+  <div class="wrap pair demo">
+    <video src="video/TankG-demo-short.mp4" poster="video/TankG-demo-short.png" controls playsinline preload="none" width="1080" height="1920"></video>
+    <div>
+      <h2>Mueves una perilla y suena</h2>
+      <p>En 40 segundos: la app cambia de preset, edita un drive en vivo, pasa entre escenas, baja un ampli real y guarda el banco. La pedalera del video es simulada; la app es la real.</p>
+      <p>Antes de escribir en la pedalera se hace una copia de seguridad. Después se lee de vuelta para comprobar que quedó bien.</p>
+      <p><a href="https://github.com/Dotngnix/tankrig/releases/latest/download/TankG-UltraRig-tutorial.mp4">Tutorial de escenas y botones con UltraRig (3 minutos)</a></p>
+    </div>
   </div>
 </section>
 
-<section id="funciones" class="wrap">
-  <h2 class="center">Todo lo que puedes hacer</h2>
-  <p class="center sub">Una sola app para editar, descubrir sonidos y tocar en vivo.</p>
-  <div class="cards">
-    <article><i>🎚️</i><h3>Editor de la Tank-G</h3><p>Los 36 presets con una pedalera virtual igual al panel real, nombres, color del LED, deshacer, copiar y pegar, y escucha en vivo.</p></article>
-    <article><i>⚡</i><h3>Firmware UltraRig</h3><p>32 presets, la cadena de efectos dibujada como pedales, perillas en vivo, 4 escenas por preset, ramas en paralelo y botones A–D a tu gusto.</p></article>
-    <article><i>🔊</i><h3>AMP EXTRA</h3><p>Amplis reales capturados (NAM) e IR de gabinete gratis desde TONE3000: la app los descarga, convierte y sube.</p></article>
-    <article><i>📚</i><h3>Biblioteca de 900+ sonidos</h3><p>Bandas, estilos y tipos de guitarra: Strat, Les Paul, Telecaster, bajo, clásica, acústica… y bancos nuevos en línea sin actualizar.</p></article>
-    <article><i>🤖</i><h3>Crear con IA</h3><p>Describe el sonido («crunch de los 70 con delay corto») y la IA arma el preset o el banco completo.</p></article>
-    <article><i>🎤</i><h3>Para tocar en vivo</h3><p>Setlists con notas, modo escenario a pantalla completa, afinador (también el del pedal) y metrónomo con tap tempo.</p></article>
-    <article><i>💾</i><h3>Sin perder nada</h3><p>Copias automáticas, verificación por relectura y sincronización con Google Drive entre computador y teléfono.</p></article>
-    <article><i>📱</i><h3>También en Android</h3><p>Teléfono y tablet, por USB-OTG o Bluetooth, con las mismas funciones que en el escritorio.</p></article>
+<section id="funciones">
+  <div class="wrap">
+    <div class="head"><h2>Para armar sonidos y para tocar</h2></div>
+    <dl class="list">
+      <div><dt>Crear con IA</dt><dd>Escribe «crunch de los 70 con delay corto» y la app arma el preset o el banco completo. Funciona gratis con Claude, ChatGPT o Gemini.</dd></div>
+      <div><dt>Setlists y escenario</dt><dd>Tus canciones en orden, con notas, en letra grande. Avanzas con un toque o con las flechas.</dd></div>
+      <div><dt>Afinador y metrónomo</dt><dd>Con afinaciones de guitarra y bajo. Con UltraRig usa también el afinador de la pedalera y pone el tempo en el preset.</dd></div>
+      <div><dt>Copias y nube</dt><dd>Una copia automática antes de cada cambio. Si quieres, tus presets quedan en tu Google Drive y pasan del computador al teléfono.</dd></div>
+      <div><dt>Pedales en paralelo</dt><dd>Dos amplis a la vez, o el eco por un lado y la reverb por otro. Con UltraRig, la señal se divide antes y después del ampli.</dd></div>
+      <div><dt>Modo demo</dt><dd>Una pedalera simulada para probar todo antes de conectar la tuya.</dd></div>
+    </dl>
   </div>
 </section>
 
-<section id="novedades" class="wrap split">
-  <div>
-    <h2>Nuevo en 1.27: la app también en inglés</h2>
-    <p>La primera vez te pregunta el idioma, y después lo cambias en el Menú. <span lang="en">The whole app is now available
-      in English: <a href="https://github.com/Dotngnix/tankrig/blob/main/README.en.md">read more</a>.</span></p>
-    <ul class="checks">
-      <li><b>84 presets nuevos en línea</b>, por grupo, estilo, guitarra, bajo, acústica y ampli</li>
-      <li><b>Muchos pedales en paralelo</b>: la señal se divide antes y después del ampli</li>
-      <li><b>«Importar archivos…»</b>: todos tus amplis y gabinetes en un solo ZIP</li>
-      <li>15 amplis y 8 gabinetes recomendados, todos los que caben en la pedalera (1.26)</li>
-    </ul>
-  </div>
-  <div class="stack">
-    <img class="zoom" src="img/desktop-original.png" alt="Editor de la Tank-G en el escritorio: pantalla del preset, cadena de señal y todos los módulos con sus perillas" loading="lazy" width="1360" height="860">
-    <img class="zoom" src="img/desktop-tools.png" alt="Metrónomo, afinador y Crear con IA en el escritorio" loading="lazy" width="1844" height="740">
+<section id="amp-extra">
+  <div class="wrap pair">
+    <div>
+      <h2>15 amplis reales dentro de la pedalera</h2>
+      <p>Con UltraRig, la Tank-G carga capturas NAM: amplificadores de verdad, grabados por la comunidad de TONE3000. Apruebas la descarga con tu cuenta gratis y la app los convierte y los sube.</p>
+      <p class="amps">Fender Super Reverb, Fender Tweed Bassman, Two-Rock, Roland JC-120, Vox AC30, Marshall JTM-100, JCM800 y Silver Jubilee, Friedman BE-100, Orange Rockerverb, Mesa Rectifier, Soldano SLO-100, Peavey 5150, Diezel VH4 y Ampeg SVT</p>
+      <p>Hay 32 bancos hechos para ellos, por marca, estilo y tipo de guitarra. También puedes subir tus archivos .nam y .wav, sueltos o en un ZIP.</p>
+    </div>
+    <img class="shot" src="img/desktop-captures.png" alt="Ventana de capturas e IR: lo que tiene la pedalera y los amplis recomendados para descargar" width="780" height="740" loading="lazy">
   </div>
 </section>
 
-<section id="amp-extra" class="wrap split reverse">
-  <div>
-    <h2>AMP EXTRA: amplis de verdad en tu pedalera</h2>
-    <p>Con el firmware <b>UltraRig</b>, la Tank-G puede usar <b>capturas NAM</b>: amplificadores reales
-      capturados por la comunidad. La app los busca en <b>TONE3000</b>, los convierte al formato del pedal y
-      los sube; tú solo apruebas con tu cuenta gratis.</p>
-    <ul class="checks">
-      <li><b>32 bancos y 128 presets</b> por marca, estilo y tipo de guitarra</li>
-      <li>Y por guitarra: Strat, Les Paul, Telecaster, SG, semihueca, offset, PRS, 7 cuerdas y bajo</li>
-      <li>«Descargar AMP EXTRA» baja de una vez lo que le falta a un banco</li>
-      <li>Sube tus propias capturas <code>.nam</code> e IR <code>.wav</code></li>
-    </ul>
-  </div>
-  <div class="stack">
-    <img class="zoom" src="img/desktop-amp-extra.png" alt="Biblioteca de UltraRig con los bancos AMP EXTRA por marca de amplificador" loading="lazy" width="1048" height="680">
-    <img class="zoom" src="img/desktop-captures.png" alt="Ventana de capturas NAM e IR recomendadas con descarga desde TONE3000" loading="lazy" width="780" height="740">
+<section id="novedades">
+  <div class="wrap pair">
+    <img class="shot" src="img/desktop-tools.png" alt="Metrónomo, afinador y Crear con IA en el escritorio" width="1844" height="740" loading="lazy">
+    <div>
+      <h2>Nuevo en la 1.27</h2>
+      <ul class="news">
+        <li>La app completa en español o en inglés. Te pregunta al abrirla por primera vez.</li>
+        <li>84 presets nuevos en línea, ordenados por grupo, estilo, guitarra, bajo, acústica y ampli.</li>
+        <li>Presets más exactos: el volumen de los AMP EXTRA se corrigió midiendo los archivos de cada ampli.</li>
+        <li>La IA recibe mejores instrucciones, con recetas medidas y una revisión final.</li>
+      </ul>
+    </div>
   </div>
 </section>
 
-<section class="wrap">
-  <h2 class="center">En el teléfono, igual de completo</h2>
-  <div class="phones">
-    <img class="zoom" src="img/android-ultrarig.png" alt="Editor de UltraRig en Android" loading="lazy" width="412" height="848">
-    <img class="zoom" src="img/android-original.png" alt="Editor de la Tank-G en Android: botones A a D, cadena y barras del amplificador" loading="lazy" width="412" height="848">
-    <img class="zoom" src="img/android-captures.png" alt="Descarga de capturas NAM en Android" loading="lazy" width="412" height="848">
+<section id="descargar">
+  <div class="wrap">
+    <h2>Descárgala gratis</h2>
+    <table class="files"><tbody>
+      <tr data-os="windows"><td>Windows 10/11</td><td>Doble clic para abrirla</td><td><a class="btn" href="https://github.com/Dotngnix/tankrig/releases/latest/download/TankG-windows-x64.exe" aria-label="Descargar para Windows 10/11">Descargar</a></td></tr>
+      <tr data-os="android"><td>Android 6+</td><td>Permite «instalar apps de esta fuente»</td><td><a class="btn" href="https://github.com/Dotngnix/tankrig/releases/latest/download/TankG-android.apk" aria-label="Descargar para Android 6+">Descargar</a></td></tr>
+      <tr data-os="deb"><td>Ubuntu, Debian, Mint</td><td><code>sudo apt install ./TankG-linux-amd64.deb</code></td><td><a class="btn" href="https://github.com/Dotngnix/tankrig/releases/latest/download/TankG-linux-amd64.deb" aria-label="Descargar para Ubuntu, Debian, Mint">Descargar</a></td></tr>
+      <tr data-os="arch"><td>Arch, CachyOS, Manjaro</td><td><code>sudo pacman -U TankG-arch-x86_64.pkg.tar.zst</code></td><td><a class="btn" href="https://github.com/Dotngnix/tankrig/releases/latest/download/TankG-arch-x86_64.pkg.tar.zst" aria-label="Descargar para Arch, CachyOS, Manjaro">Descargar</a></td></tr>
+      <tr data-os="linux"><td>Otro Linux x86_64</td><td><code>chmod +x TankG-linux-x86_64</code></td><td><a class="btn" href="https://github.com/Dotngnix/tankrig/releases/latest/download/TankG-linux-x86_64" aria-label="Descargar para Otro Linux x86_64">Descargar</a></td></tr>
+    </tbody></table>
+    <p class="small">No necesita drivers. Puedes comprobar cada archivo con <code>SHA256SUMS</code>, en la <a href="https://github.com/Dotngnix/tankrig/releases/latest">página de la versión</a>.</p>
+    <ol class="steps">
+      <li><b>Instala la app</b><p class="soft">Con el archivo para tu sistema.</p></li>
+      <li><b>Conecta la Tank-G</b><p class="soft">Por USB (en Android, con adaptador OTG) o Bluetooth.</p></li>
+      <li><b>Elige un preset</b><p class="soft">La app lee los tuyos sola. Tócalo y suena.</p></li>
+    </ol>
   </div>
 </section>
 
-<section id="descargar" class="wrap">
-  <h2 class="center">Descárgala gratis</h2>
-  <p class="center sub">Sin drivers ni Python: la Tank-G es USB-MIDI estándar. Las apps se actualizan solas.</p>
-  <div class="downloads">
-    <a class="dl" data-os="windows" href="https://github.com/Dotngnix/tankrig/releases/latest/download/TankG-windows-x64.exe">
-      <b>🪟 Windows 10/11</b><span>TankG-windows-x64.exe · doble clic</span></a>
-    <a class="dl" data-os="deb" href="https://github.com/Dotngnix/tankrig/releases/latest/download/TankG-linux-amd64.deb">
-      <b>🐧 Ubuntu / Debian / Mint</b><span>TankG-linux-amd64.deb · <code>sudo apt install ./TankG-linux-amd64.deb</code></span></a>
-    <a class="dl" data-os="linux" href="https://github.com/Dotngnix/tankrig/releases/latest/download/TankG-linux-x86_64">
-      <b>🐧 Otro Linux x86_64</b><span>TankG-linux-x86_64 · <code>chmod +x</code> y ejecutar</span></a>
-    <a class="dl" data-os="android" href="https://github.com/Dotngnix/tankrig/releases/latest/download/TankG-android.apk">
-      <b>🤖 Android 6+</b><span>TankG-android.apk · permite «instalar apps de esta fuente»</span></a>
+<section id="faq">
+  <div class="wrap faq">
+    <div class="head"><h2>Preguntas</h2></div>
+    <details open><summary>¿Es gratis?</summary><p>Sí, completa. No tiene publicidad ni cuentas.</p></details>
+    <details><summary>¿Funciona con el firmware original o solo con UltraRig?</summary><p>Con los dos. Con el original editas los 36 presets. Si tu Tank-G tiene UltraRig, la app lo detecta y abre su editor de cadena, escenas y capturas.</p></details>
+    <details><summary>¿Cómo conecto la Tank-G?</summary><p>Por USB (en Android, con un adaptador OTG), o por Bluetooth si es una Tank-G v2 o tiene UltraRig.</p></details>
+    <details><summary>¿Puedo dañar mi pedalera?</summary><p>La app hace una copia antes de escribir, escribe solo lo que cambiaste y lo verifica. Rechaza valores fuera de rango y no toca el firmware ni los ajustes globales.</p></details>
+    <details><summary>¿Necesito internet?</summary><p>Para editar y tocar, no. Se usa para actualizar la app, los presets en línea, los amplis, la IA y la nube.</p></details>
+    <details><summary>¿Recoge mis datos?</summary><p>No tiene servidores propios ni telemetría. Lo explica la <a href="https://github.com/Dotngnix/tankrig/blob/main/PRIVACY.md">política de privacidad</a>.</p></details>
   </div>
-  <p class="center small-print">Comprueba cada descarga con <code>SHA256SUMS</code> de la
-    <a href="https://github.com/Dotngnix/tankrig/releases/latest">página de la versión</a>.</p>
 </section>
 
-<section class="wrap steps">
-  <div><b>1</b><h3>Descarga</h3><p>El instalador para tu sistema.</p></div>
-  <div><b>2</b><h3>Conecta</h3><p>USB (OTG en Android) o Bluetooth.</p></div>
-  <div><b>3</b><h3>Toca</h3><p>La app lee tus presets sola. ¿Sin pedalera? Usa el modo demo.</p></div>
-</section>
-
-<section id="faq" class="wrap faq">
-  <h2 class="center">Preguntas frecuentes</h2>
-  <details open><summary>¿Es gratis?</summary><p>Sí, totalmente. Si te sirve y quieres apoyar el proyecto, puedes <a href="https://paypal.me/dotngnix" target="_blank" rel="noopener">invitarme un café ☕</a>.</p></details>
-  <details><summary>¿Funciona con el firmware original o solo con UltraRig?</summary><p>Con los dos. Con el firmware original tienes el editor de los 36 presets; si tu Tank-G tiene UltraRig, la app lo detecta y abre su editor de cadena de efectos, escenas y capturas.</p></details>
-  <details><summary>¿Cómo conecto la Tank-G?</summary><p>Por USB (en Android con un adaptador OTG) o por Bluetooth en la Tank-G v2 y con UltraRig. No necesita drivers.</p></details>
-  <details><summary>¿Puedo dañar mi pedalera?</summary><p>La app hace una copia antes de escribir, escribe solo lo que cambiaste y lo verifica leyendo de vuelta. Rechaza valores fuera de rango y no toca el firmware ni los ajustes globales.</p></details>
-  <details><summary>¿Qué es AMP EXTRA?</summary><p>Amplificadores reales capturados en formato NAM (y gabinetes en IR) que la app descarga gratis de TONE3000 cuando tú lo pides, convierte y sube a la Tank-G con UltraRig. Cada uno se muestra con su autor y licencia.</p></details>
-  <details><summary>¿Necesito internet?</summary><p>No para editar ni tocar. Solo para actualizaciones, presets en línea, descargar amplis, la IA y la nube, siempre cuando tú lo pides.</p></details>
-  <details><summary>¿Recoge mis datos?</summary><p>No: sin servidores propios, sin cuentas, sin publicidad y sin telemetría. Lee la <a href="https://github.com/Dotngnix/tankrig/blob/main/PRIVACY.md">política de privacidad</a>.</p></details>
-</section>
-
-<section class="wrap support">
-  <h2>☕ ¿Te sirvió? Invítame un café</h2>
-  <p>Tank-G Control Center es gratis y lo hago en mi tiempo libre: ingeniería inversa del protocolo, presets,
-    pruebas con la pedalera real y versiones para tres sistemas. Un café ayuda a que siga creciendo.</p>
-  <a class="btn coffee big" href="https://paypal.me/dotngnix" target="_blank" rel="noopener">☕ Invítame un café con PayPal</a>
-  <p class="small-print">También ayuda darle una ⭐ en <a href="https://github.com/Dotngnix/tankrig">GitHub</a> y compartirla con otros guitarristas.</p>
-</section>
-
-<section class="wrap english" lang="en">
-  <h2>In English</h2>
-  <p><b>Tank-G Control Center</b> is a free editor for the <b>M-VAVE Tank-G</b> guitar multi-effects pedal on
-    Windows, Linux and Android, over USB or Bluetooth. Edit all presets with a virtual pedal, browse 700+ ready
-    presets, use the <b>UltraRig</b> firmware with scenes and parallel paths, download real amp captures
-    (<b>NAM</b>) and cabinet IRs from TONE3000, create presets with AI, and play live with setlists, a tuner and a
-    metronome. The interface is in Spanish.</p>
+<section class="coffee-band">
+  <div class="wrap">
+    <div>
+      <h2>¿Te sirvió? Invítame un café</h2>
+      <p>Soy dotnginx y hago esta app en mi tiempo libre. También ayuda que le des una estrella en <a href="https://github.com/Dotngnix/tankrig">GitHub</a> y se la recomiendes a otros guitarristas.</p>
+    </div>
+    <a class="btn coffee" href="https://paypal.me/dotngnix" target="_blank" rel="noopener">Invitar un café con PayPal</a>
+  </div>
 </section>
 </main>
 
 <footer>
   <div class="wrap">
-    <p><img src="img/logo.png" alt="" width="22" height="22"> Tank-G Control Center ·
-      <a href="https://github.com/Dotngnix/tankrig">GitHub</a> ·
-      <a href="https://github.com/Dotngnix/tankrig/blob/main/PRIVACY.md">Privacidad</a> ·
-      <a href="https://github.com/Dotngnix/tankrig/blob/main/TERMS.md">Términos</a> ·
-      <a href="https://github.com/Dotngnix/tankrig/blob/main/SECURITY.md">Seguridad</a> ·
-      <a href="https://paypal.me/dotngnix" target="_blank" rel="noopener">☕ Invítame un café</a></p>
-    <p class="small-print">Proyecto independiente, sin relación con M-VAVE, UltraRig ni TONE3000; las marcas pertenecen a sus dueños.</p>
+    <nav aria-label="Enlaces">
+      <a href="https://github.com/Dotngnix/tankrig">GitHub</a>
+      <a href="https://github.com/Dotngnix/tankrig/issues">Reportar un problema</a>
+      <a href="https://github.com/Dotngnix/tankrig/blob/main/PRIVACY.md">Privacidad</a>
+      <a href="https://github.com/Dotngnix/tankrig/blob/main/TERMS.md">Términos</a>
+      <a href="https://github.com/Dotngnix/tankrig/blob/main/SECURITY.md">Seguridad</a>
+    </nav>
+    <p>Creado por <a href="https://github.com/Dotngnix">dotnginx</a>. Proyecto independiente, sin relación con M-VAVE, UltraRig ni TONE3000; las marcas pertenecen a sus dueños.</p>
   </div>
 </footer>
 

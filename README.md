@@ -65,6 +65,8 @@ una pantalla completa para ella:
 - **Español o inglés**: te lo pregunta la primera vez y lo cambias abajo en el Menú.
 - **84 presets nuevos en línea**, ordenados por grupo, estilo, guitarra, bajo, acústica y ampli.
 - **Muchos pedales en paralelo**: la señal se divide antes y después del ampli.
+- **Presets más exactos**: el volumen de los AMP EXTRA se corrigió midiendo los archivos reales de cada ampli.
+- **Mejores instrucciones para la IA**: recetas medidas, menos saturación y una revisión final antes de responder.
 - **«Importar archivos…»**: todos tus amplis y gabinetes en un solo ZIP.
 - **Actualización obligatoria**: la app la pide al abrir y se instala sola.
 

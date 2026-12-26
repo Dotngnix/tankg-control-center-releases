@@ -1,41 +1,49 @@
-// Download button for the visitor's system, latest version from GitHub, image zoom and fade-in on scroll.
+// The footswitches of the pedal, the download for the visitor's system, the latest version and the image zoom.
 (function () {
-  var REL = "https://github.com/Dotngnix/tankrig/releases/latest/download/";
-  var ua = navigator.userAgent, os = null, label = null;
-  if (/Android/i.test(ua)) { os = "android"; label = "para Android"; }
-  else if (/Windows/i.test(ua)) { os = "windows"; label = "para Windows"; }
-  else if (/Ubuntu|Debian|Mint/i.test(ua)) { os = "deb"; label = "para Ubuntu / Debian"; }
-  else if (/Linux/i.test(ua) && !/CrOS/i.test(ua)) { os = "linux"; label = "para Linux"; }
-  if (os) {
-    var card = document.querySelector('.dl[data-os="' + os + '"]');
-    var main = document.getElementById("dl-main");
-    if (card && main) {
-      card.classList.add("mine");
-      main.href = card.href;
-      main.textContent = "⬇ Descargar gratis " + label;
-    }
+  var en = document.documentElement.lang === "en", ua = navigator.userAgent;
+  document.documentElement.classList.add("js");
+
+  // A–D: each one shows its screen, as on the real pedal: number, letter and light
+  var SEG = { A: "abcefg", B: "cdefg", C: "adef", D: "bcdeg" };
+  var LED = { A: "#00c8ff", B: "#ffc800", C: "#ff3b30", D: "#ff3fa4" };
+  var sw = [].slice.call(document.querySelectorAll(".sw")), pedal = document.querySelector(".pedal");
+  function press(b, focus) {
+    var k = b.dataset.sw;
+    sw.forEach(function (o) {
+      o.setAttribute("aria-selected", String(o === b));
+      o.tabIndex = o === b ? 0 : -1;
+      document.getElementById(o.getAttribute("aria-controls")).hidden = o !== b;
+    });
+    pedal.style.setProperty("--led", LED[k]);
+    pedal.querySelectorAll(".letter polygon").forEach(function (p) { p.classList.toggle("on", SEG[k].indexOf(p.dataset.s) >= 0); });
+    if (focus) b.focus();
+  }
+  sw.forEach(function (b, i) {
+    b.addEventListener("click", function () { press(b); });
+    b.addEventListener("keydown", function (e) {
+      var step = e.key === "ArrowRight" ? 1 : e.key === "ArrowLeft" ? -1 : 0;
+      if (step) { e.preventDefault(); press(sw[(i + step + sw.length) % sw.length], true); }
+    });
+  });
+  if (sw.length) press(sw[0]);
+
+  var os = /Android/i.test(ua) ? ["android", "Android"] : /Windows/i.test(ua) ? ["windows", "Windows"]
+    : /Ubuntu|Debian|Mint/i.test(ua) ? ["deb", "Ubuntu / Debian"] : /Linux/i.test(ua) && !/CrOS/i.test(ua) ? ["linux", "Linux"] : null;
+  var row = os && document.querySelector('tr[data-os="' + os[0] + '"]'), main = document.getElementById("dl-main");
+  if (row && main) {
+    row.classList.add("mine");
+    main.href = row.querySelector("a").href;
+    main.textContent = (en ? "Download for " : "Descargar para ") + os[1];
   }
   fetch("https://api.github.com/repos/Dotngnix/tankrig/releases/latest")
     .then(function (r) { return r.ok ? r.json() : null; })
     .then(function (j) { if (j && j.tag_name) document.getElementById("ver").textContent = j.tag_name.replace(/^v/, ""); })
     .catch(function () {});
+
   var box = document.getElementById("lightbox"), big = box.querySelector("img");
-  document.querySelectorAll("img.zoom, .hero-shot img").forEach(function (img) {
+  document.querySelectorAll(".view img, .shot").forEach(function (img) {
     img.addEventListener("click", function () { big.src = img.src; big.alt = img.alt; box.hidden = false; });
   });
   box.addEventListener("click", function () { box.hidden = true; });
   document.addEventListener("keydown", function (e) { if (e.key === "Escape") box.hidden = true; });
-  var els = document.querySelectorAll("section:not(.hero), .cards article");
-  if ("IntersectionObserver" in window) {
-    var io = new IntersectionObserver(function (es) {
-      es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } });
-    }, { threshold: 0.12 });
-    els.forEach(function (el) { el.classList.add("reveal"); io.observe(el); });
-  }
-  var v = document.querySelector("#demo video");
-  if (v && "IntersectionObserver" in window) {
-    new IntersectionObserver(function (es) {
-      es.forEach(function (e) { if (e.isIntersecting) v.play().catch(function () {}); else v.pause(); });
-    }, { threshold: 0.5 }).observe(v);
-  }
 })();
