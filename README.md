@@ -56,7 +56,18 @@ una pantalla completa para ella:
 </tr>
 </table>
 
-## ✨ Lo nuevo · v1.22.1
+## ✨ Lo nuevo · v1.23.1
+
+**Presets que no saturan y una interfaz de escritorio nueva.**
+
+- **Presets rehechos** para guitarra, bajo y acústica: menos ganancia, puerta de ruido y volúmenes parecidos.
+- **Toda la pedalera a la vista** en Windows y Linux, con una pantalla que muestra el preset en el color de su luz.
+- **«Escuchar»** prueba un preset de UltraRig sin guardarlo.
+- **Menú con 8 temas y buscador**, favoritos ★ y filtro por estilo.
+
+![Editor de la Tank-G en el escritorio](img/desktop-original.png)
+
+### Amplis descargables
 
 > **AMP EXTRA: amplis de verdad dentro de tu pedalera.** Con el firmware UltraRig, la Tank-G puede usar
 > capturas NAM, es decir, amplificadores reales capturados por la comunidad. La app los busca en TONE3000,

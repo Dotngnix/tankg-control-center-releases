@@ -19,7 +19,8 @@ de comandos (`tankg list`, etc.) no se bloquea.
 
 | Versión | Estado |
 |---|---|
-| 1.22.2 | Soportada (última) |
+| 1.23.1 | Soportada (última) |
+| 1.22.2 | Soportada |
 | 1.22.1 | Soportada |
 | 1.22.0 | Soportada |
 | 1.21.0 | Soportada y versión mínima obligatoria |
