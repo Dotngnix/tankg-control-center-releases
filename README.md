@@ -56,14 +56,33 @@ una pantalla completa para ella:
 </tr>
 </table>
 
-## ✨ Lo nuevo · v1.23.1
+## ✨ Lo nuevo · v1.24.1
 
-**Presets que no saturan y una interfaz de escritorio nueva.**
+**Android más simple, ventanas nuevas y todos los presets mejorados.**
 
-- **Presets rehechos** para guitarra, bajo y acústica: menos ganancia, puerta de ruido y volúmenes parecidos.
-- **Toda la pedalera a la vista** en Windows y Linux, con una pantalla que muestra el preset en el color de su luz.
-- **«Escuchar»** prueba un preset de UltraRig sin guardarlo.
-- **Menú con 8 temas y buscador**, favoritos ★ y filtro por estilo.
+- **Android rehecho**: navegación abajo, botones A–D y cadena a la vista, y barras anchas en lugar de perillas chicas.
+- **Afinador, metrónomo, IA y setlists** con ventanas nuevas en Windows y Linux.
+- **Todos los presets revisados**: compresión justa, distorsiones menos ásperas y volúmenes parejos.
+- **La IA** parte de ejemplos medidos y revisa su propio resultado.
+- **Linux**: corregido el error «CERTIFICATE_VERIFY_FAILED» en Arch, CachyOS, Fedora y openSUSE.
+
+![Metrónomo, afinador y Crear con IA](img/desktop-tools.png)
+
+<details>
+<summary><b>🎚️ Cómo se crean los presets</b>: lo que aprendimos de estudios y guías de sonido</summary>
+<br>
+
+- **La mínima ganancia que dé el carácter**, y una sola etapa que sature de verdad.
+- **Alta ganancia para riffs de quintas y solos**: en un
+  [estudio con 171 personas](https://pure.hud.ac.uk/ws/portalfiles/portal/15105454/Herbst_Distortion_and_Rock_Guitar_Harmony.pdf),
+  los acordes menores perdieron mucho más agrado que los de quinta al saturar.
+- **Cuidado entre 2 y 5 kHz**, donde el oído es más sensible: para destacar, sube medios antes que agudos.
+- **Compresor**: unos 6 dB en los picos. **Bajo**: la nota se entiende entre 700 y 1200 Hz.
+- **Reverb** bastante por debajo del sonido directo, y **menos graves** de los que pide el volumen de casa.
+
+Los presets se ajustan con un modelo por computador, así que tu oído manda: mueve GAIN y VOLUME a gusto.
+
+</details>
 
 ![Editor de la Tank-G en el escritorio](img/desktop-original.png)
 
@@ -134,7 +153,7 @@ Toca cada sección para ver el detalle.
 
 | | |
 |---|---|
-| <img src="img/android-amp-extra-bank.png" width="260" alt="Banco AMP EXTRA en Android"> | <img src="img/android-captures.png" width="260" alt="Capturas recomendadas en Android"> |
+| <img src="img/android-captures.png" width="260" alt="Capturas recomendadas en Android"> | <img src="img/desktop-captures.png" width="420" alt="Capturas recomendadas en el escritorio"> |
 
 - **Capturas recomendadas** (Fender Super Reverb, Tweed Bassman, Marshall JTM-100 y Silver Jubilee,
   Friedman BE-100, Orange Rockerverb, Mesa Rectifier, Ampeg SVT) e **IR de gabinete** (4x12 V30, 2x12,
@@ -202,7 +221,7 @@ Toca cada sección para ver el detalle.
 
 | | |
 |---|---|
-| <img src="img/android-amp-extra.png" width="260" alt="Biblioteca en Android"> | <img src="img/android-ultrarig.png" width="260" alt="Editor en Android"> |
+| <img src="img/android-original.png" width="260" alt="Editor de la Tank-G en Android"> | <img src="img/android-ultrarig.png" width="260" alt="Editor en Android"> |
 
 - Las **mismas funciones** que en el escritorio, con diseño para teléfono y para **tablet**.
 - Conexión por **USB-OTG** o **Bluetooth**: se conecta sola al abrir.
@@ -218,6 +237,7 @@ Toca cada sección para ver el detalle.
 |:-:|---|---|---|
 | 🪟 | **Windows 10/11** | `TankG-windows-x64.exe` | Doble clic |
 | 🐧 | **Debian / Ubuntu / Mint** | `TankG-linux-amd64.deb` | `sudo apt install ./TankG-linux-amd64.deb` |
+| 🐧 | **Arch / CachyOS / Manjaro** | `TankG-arch-x86_64.pkg.tar.zst` | `sudo pacman -U TankG-arch-x86_64.pkg.tar.zst` |
 | 🐧 | **Otro Linux x86_64** | `TankG-linux-x86_64` | `chmod +x TankG-linux-x86_64 && ./TankG-linux-x86_64` |
 | 🤖 | **Android 6+** | `TankG-android.apk` | Ábrelo y permite «instalar apps de esta fuente» |
 
