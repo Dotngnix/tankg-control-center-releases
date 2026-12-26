@@ -56,16 +56,14 @@ una pantalla completa para ella:
 </tr>
 </table>
 
-## ✨ Lo nuevo · v1.25.0
+## ✨ Lo nuevo · v1.26.0
 
-**Compara presets de oído y lleva tu UltraRig a la nube.**
+**Dos cadenas a la vez y más amplis para tu UltraRig.**
 
-- **«Volver a 1A»**: un toque te devuelve al preset anterior y otro te trae de vuelta.
-- **UltraRig en Google Drive**: los 32 presets, los nombres de banco y tus setlists, entre computador y teléfono.
-- **La IA** puede guardar cada una de sus 4 escenas como un preset A–D.
-- **Bancos nuevos** de blues, metal, worship y jazz.
-- **Copias más fieles**: los presets AMP EXTRA recuerdan su captura al copiarlos, moverlos o respaldarlos.
-- **Arch, CachyOS y Manjaro**: la app se actualiza sola.
+- **Dos cadenas en paralelo**: 20 presets con dos amplis, dos pedaleras, o el eco y la reverb por separado.
+- **15 amplis y 8 gabinetes** recomendados: se suman Vox AC30, JCM800, JC-120, Soldano, 5150, Diezel y Two-Rock.
+- **Presets en línea ordenados** por instrumento, estilo y ampli.
+- **«Volver a 1A»** para comparar dos presets, y **UltraRig en Google Drive** (1.25).
 
 ![Metrónomo, afinador y Crear con IA](img/desktop-tools.png)
 
@@ -93,7 +91,7 @@ Los presets se ajustan con un modelo por computador, así que tu oído manda: mu
 > capturas NAM, es decir, amplificadores reales capturados por la comunidad. La app los busca en TONE3000,
 > los convierte al formato del pedal y los sube. Tú solo apruebas con tu cuenta gratis.
 
-- **19 bancos AMP EXTRA (76 presets)** por marca (Fender, Marshall, Mesa, Orange, Friedman, Ampeg) y por
+- **20 bancos AMP EXTRA (80 presets)** por marca (Fender, Marshall, Mesa, Orange, Friedman, Ampeg) y por
   guitarra (Strat, Les Paul, Telecaster, SG, semihueca, offset, PRS, 7 cuerdas y bajo) y por género (blues, metal, worship y jazz).
 - **«Descargar AMP EXTRA»** baja de una vez los amplis que le faltan a un banco.
 - **Cada preset elige su ampli y su gabinete** al cargarse.
