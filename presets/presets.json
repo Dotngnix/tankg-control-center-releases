@@ -4992,6 +4992,1542 @@
    ]
   },
   {
+   "name": "AMP EXTRA · Blues",
+   "desc": "Blues de escenario chico: limpio cálido, al borde de saturar, crunch de Texas y solo que canta (la app descarga los que falten).",
+   "presets": [
+    {
+     "name": "Blues Limpio Calido",
+     "explanation": "Super Reverb con agudos suaves y spring: acordes con novena y comping.",
+     "use_capture": true,
+     "capture": "Fender Super Reverb",
+     "cab_ir": "",
+     "amp_on": true,
+     "amp_tone": {
+      "volume": 0,
+      "bass": 0,
+      "mid": 0,
+      "treble": -10,
+      "presence": 0,
+      "drive": -40
+     },
+     "pre": [
+      {
+       "type": "gate",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "umbral_db",
+         "value": -62
+        },
+        {
+         "name": "release_ms",
+         "value": 300
+        }
+       ]
+      },
+      {
+       "type": "comp",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "umbral_db",
+         "value": -22
+        },
+        {
+         "name": "ratio_x10",
+         "value": 25
+        },
+        {
+         "name": "nivel_db",
+         "value": 2
+        }
+       ]
+      }
+     ],
+     "post": [
+      {
+       "type": "spring",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "decay_pct",
+         "value": 35
+        },
+        {
+         "name": "mezcla_pct",
+         "value": 16
+        }
+       ]
+      }
+     ],
+     "gain_in_db": 0,
+     "gain_out_db": 0,
+     "tempo_bpm": 120,
+     "color": "#4fc3f7",
+     "scenes": []
+    },
+    {
+     "name": "Blues Al Borde",
+     "explanation": "El Tweed Bassman solo: limpio si tocas suave, sucio si aprietas.",
+     "use_capture": true,
+     "capture": "Fender Tweed Bassman",
+     "cab_ir": "",
+     "amp_on": true,
+     "amp_tone": {
+      "volume": 0,
+      "bass": 0,
+      "mid": 0,
+      "treble": 0,
+      "presence": 0,
+      "drive": -20
+     },
+     "pre": [
+      {
+       "type": "gate",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "umbral_db",
+         "value": -62
+        }
+       ]
+      }
+     ],
+     "post": [
+      {
+       "type": "spring",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "decay_pct",
+         "value": 30
+        },
+        {
+         "name": "mezcla_pct",
+         "value": 14
+        }
+       ]
+      }
+     ],
+     "gain_in_db": 0,
+     "gain_out_db": 0,
+     "tempo_bpm": 120,
+     "color": "#ffcc80",
+     "scenes": []
+    },
+    {
+     "name": "Blues Texas",
+     "explanation": "Bassman con TS9 de poca ganancia: medios al frente y graves firmes.",
+     "use_capture": true,
+     "capture": "Fender Tweed Bassman",
+     "cab_ir": "",
+     "amp_on": true,
+     "amp_tone": {
+      "volume": 0,
+      "bass": -10,
+      "mid": 0,
+      "treble": 0,
+      "presence": 0,
+      "drive": 0
+     },
+     "pre": [
+      {
+       "type": "gate",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "umbral_db",
+         "value": -56
+        }
+       ]
+      },
+      {
+       "type": "ts9",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "drive_pct",
+         "value": 15
+        },
+        {
+         "name": "tono_pct",
+         "value": 52
+        },
+        {
+         "name": "nivel_db",
+         "value": 3
+        }
+       ]
+      }
+     ],
+     "post": [
+      {
+       "type": "spring",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "decay_pct",
+         "value": 35
+        },
+        {
+         "name": "mezcla_pct",
+         "value": 16
+        }
+       ]
+      }
+     ],
+     "gain_in_db": 0,
+     "gain_out_db": 0,
+     "tempo_bpm": 120,
+     "color": "#ffb74d",
+     "scenes": []
+    },
+    {
+     "name": "Blues Solo",
+     "explanation": "Solo que canta: Klon delante del Bassman, eco de cinta y plate.",
+     "use_capture": true,
+     "capture": "Fender Tweed Bassman",
+     "cab_ir": "",
+     "amp_on": true,
+     "amp_tone": {
+      "volume": 0,
+      "bass": 0,
+      "mid": 15,
+      "treble": 0,
+      "presence": 0,
+      "drive": 0
+     },
+     "pre": [
+      {
+       "type": "gate",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "umbral_db",
+         "value": -56
+        }
+       ]
+      },
+      {
+       "type": "klon",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "ganancia_pct",
+         "value": 30
+        },
+        {
+         "name": "nivel_db",
+         "value": 3
+        }
+       ]
+      }
+     ],
+     "post": [
+      {
+       "type": "vintage",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "tiempo_ms",
+         "value": 340
+        },
+        {
+         "name": "realim_pct",
+         "value": 26
+        },
+        {
+         "name": "mezcla_pct",
+         "value": 18
+        }
+       ]
+      },
+      {
+       "type": "plate",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "decay_pct",
+         "value": 35
+        },
+        {
+         "name": "mezcla_pct",
+         "value": 14
+        },
+        {
+         "name": "predelay_ms",
+         "value": 60
+        }
+       ]
+      }
+     ],
+     "gain_in_db": 0,
+     "gain_out_db": 0,
+     "tempo_bpm": 120,
+     "color": "#ab47bc",
+     "scenes": []
+    }
+   ]
+  },
+  {
+   "name": "AMP EXTRA · Metal",
+   "desc": "Metal en afinación normal o Drop D: limpio de intro, thrash, rítmica moderna y solo (la app descarga los que falten).",
+   "presets": [
+    {
+     "name": "Metal Intro Limpia",
+     "explanation": "Limpio frío para arpegios de intro: chorus lento, delay y hall.",
+     "use_capture": true,
+     "capture": "Fender Super Reverb",
+     "cab_ir": "",
+     "amp_on": true,
+     "amp_tone": {
+      "volume": 0,
+      "bass": -20,
+      "mid": 0,
+      "treble": 0,
+      "presence": 0,
+      "drive": -60
+     },
+     "pre": [
+      {
+       "type": "gate",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "umbral_db",
+         "value": -62
+        },
+        {
+         "name": "release_ms",
+         "value": 300
+        }
+       ]
+      },
+      {
+       "type": "comp",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "umbral_db",
+         "value": -21
+        },
+        {
+         "name": "ratio_x10",
+         "value": 30
+        },
+        {
+         "name": "nivel_db",
+         "value": 3
+        }
+       ]
+      }
+     ],
+     "post": [
+      {
+       "type": "chorus",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "vel_chz",
+         "value": 45
+        },
+        {
+         "name": "prof_pct",
+         "value": 25
+        },
+        {
+         "name": "mezcla_pct",
+         "value": 22
+        }
+       ]
+      },
+      {
+       "type": "delay",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "tiempo_ms",
+         "value": 420
+        },
+        {
+         "name": "realim_pct",
+         "value": 28
+        },
+        {
+         "name": "mezcla_pct",
+         "value": 16
+        },
+        {
+         "name": "lowcut_hz",
+         "value": 200
+        },
+        {
+         "name": "amort_pct",
+         "value": 45
+        }
+       ]
+      },
+      {
+       "type": "reverb2",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "tamano_pct",
+         "value": 55
+        },
+        {
+         "name": "decay_pct",
+         "value": 45
+        },
+        {
+         "name": "mezcla_pct",
+         "value": 18
+        }
+       ]
+      }
+     ],
+     "gain_in_db": 0,
+     "gain_out_db": 0,
+     "tempo_bpm": 120,
+     "color": "#4fc3f7",
+     "scenes": []
+    },
+    {
+     "name": "Metal Thrash",
+     "explanation": "Thrash de los 80: Jubilee con TS9 en cero y nivel alto; púa clara en las corcheas.",
+     "use_capture": true,
+     "capture": "Marshall Jubilee Drive",
+     "cab_ir": "",
+     "amp_on": true,
+     "amp_tone": {
+      "volume": 10,
+      "bass": -15,
+      "mid": -10,
+      "treble": 0,
+      "presence": 0,
+      "drive": -40
+     },
+     "pre": [
+      {
+       "type": "sgate",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "umbral_db",
+         "value": -54
+        },
+        {
+         "name": "hush_pct",
+         "value": 45
+        }
+       ]
+      },
+      {
+       "type": "ts9",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "drive_pct",
+         "value": 0
+        },
+        {
+         "name": "tono_pct",
+         "value": 60
+        },
+        {
+         "name": "nivel_db",
+         "value": 3
+        }
+       ]
+      }
+     ],
+     "post": [
+      {
+       "type": "hybrid",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "tamano_pct",
+         "value": 15
+        },
+        {
+         "name": "mezcla_pct",
+         "value": 6
+        }
+       ]
+      }
+     ],
+     "gain_in_db": 0,
+     "gain_out_db": 0,
+     "tempo_bpm": 120,
+     "color": "#ef5350",
+     "scenes": []
+    },
+    {
+     "name": "Metal Moderno",
+     "explanation": "Rítmica moderna: Rectifier con TS9 de boost y puerta firme; casi sin ambiente.",
+     "use_capture": true,
+     "capture": "Mesa Recto Red Boost",
+     "cab_ir": "",
+     "amp_on": true,
+     "amp_tone": {
+      "volume": 10,
+      "bass": -20,
+      "mid": 0,
+      "treble": 0,
+      "presence": 0,
+      "drive": -40
+     },
+     "pre": [
+      {
+       "type": "sgate",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "umbral_db",
+         "value": -48
+        },
+        {
+         "name": "hush_pct",
+         "value": 55
+        }
+       ]
+      },
+      {
+       "type": "ts9",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "drive_pct",
+         "value": 0
+        },
+        {
+         "name": "tono_pct",
+         "value": 60
+        },
+        {
+         "name": "nivel_db",
+         "value": 3
+        }
+       ]
+      }
+     ],
+     "post": [
+      {
+       "type": "hybrid",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "tamano_pct",
+         "value": 12
+        },
+        {
+         "name": "mezcla_pct",
+         "value": 5
+        }
+       ]
+      }
+     ],
+     "gain_in_db": 0,
+     "gain_out_db": 0,
+     "tempo_bpm": 120,
+     "color": "#b71c1c",
+     "scenes": []
+    },
+    {
+     "name": "Metal Solo",
+     "explanation": "Solo: Friedman con boost, medios al frente, delay doble y hall corto.",
+     "use_capture": true,
+     "capture": "Friedman BE-100 Drive",
+     "cab_ir": "",
+     "amp_on": true,
+     "amp_tone": {
+      "volume": 10,
+      "bass": -10,
+      "mid": 0,
+      "treble": 0,
+      "presence": 0,
+      "drive": -40
+     },
+     "pre": [
+      {
+       "type": "sgate",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "umbral_db",
+         "value": -54
+        },
+        {
+         "name": "hush_pct",
+         "value": 40
+        }
+       ]
+      },
+      {
+       "type": "boost",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "ganancia_db",
+         "value": 2
+        }
+       ]
+      }
+     ],
+     "post": [
+      {
+       "type": "eq",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "medios_db",
+         "value": 2
+        },
+        {
+         "name": "medios_hz",
+         "value": 900
+        }
+       ]
+      },
+      {
+       "type": "dualdelay",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "tiempo_ms",
+         "value": 400
+        },
+        {
+         "name": "realim_pct",
+         "value": 28
+        },
+        {
+         "name": "mezcla_pct",
+         "value": 18
+        },
+        {
+         "name": "lowcut_hz",
+         "value": 200
+        },
+        {
+         "name": "amort_pct",
+         "value": 45
+        }
+       ]
+      },
+      {
+       "type": "reverb2",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "tamano_pct",
+         "value": 45
+        },
+        {
+         "name": "decay_pct",
+         "value": 35
+        },
+        {
+         "name": "mezcla_pct",
+         "value": 12
+        },
+        {
+         "name": "predelay_ms",
+         "value": 60
+        }
+       ]
+      }
+     ],
+     "gain_in_db": 0,
+     "gain_out_db": 0,
+     "tempo_bpm": 120,
+     "color": "#ab47bc",
+     "scenes": []
+    }
+   ]
+  },
+  {
+   "name": "AMP EXTRA · Worship",
+   "desc": "Alabanza y ambient: colchón limpio, corchea con puntillo, crunch de coro y crescendo. Marca el tempo de la canción (la app descarga los que falten).",
+   "presets": [
+    {
+     "name": "Worship Colchon",
+     "explanation": "Limpio amplio para acordes largos y volumen con la mano: chorus suave y hall largo.",
+     "use_capture": true,
+     "capture": "Fender Super Reverb",
+     "cab_ir": "",
+     "amp_on": true,
+     "amp_tone": {
+      "volume": 0,
+      "bass": -15,
+      "mid": 0,
+      "treble": 0,
+      "presence": 0,
+      "drive": -50
+     },
+     "pre": [
+      {
+       "type": "gate",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "umbral_db",
+         "value": -62
+        },
+        {
+         "name": "release_ms",
+         "value": 300
+        }
+       ]
+      },
+      {
+       "type": "comp",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "umbral_db",
+         "value": -21
+        },
+        {
+         "name": "ratio_x10",
+         "value": 30
+        },
+        {
+         "name": "nivel_db",
+         "value": 3
+        }
+       ]
+      }
+     ],
+     "post": [
+      {
+       "type": "chorus",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "vel_chz",
+         "value": 40
+        },
+        {
+         "name": "prof_pct",
+         "value": 20
+        },
+        {
+         "name": "mezcla_pct",
+         "value": 20
+        }
+       ]
+      },
+      {
+       "type": "delay",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "sync",
+         "value": 2
+        },
+        {
+         "name": "realim_pct",
+         "value": 32
+        },
+        {
+         "name": "mezcla_pct",
+         "value": 18
+        },
+        {
+         "name": "amort_pct",
+         "value": 50
+        },
+        {
+         "name": "lowcut_hz",
+         "value": 200
+        }
+       ]
+      },
+      {
+       "type": "reverb2",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "tamano_pct",
+         "value": 75
+        },
+        {
+         "name": "decay_pct",
+         "value": 65
+        },
+        {
+         "name": "mezcla_pct",
+         "value": 24
+        }
+       ]
+      }
+     ],
+     "gain_in_db": 0,
+     "gain_out_db": 0,
+     "tempo_bpm": 120,
+     "color": "#80deea",
+     "scenes": []
+    },
+    {
+     "name": "Worship Puntillo",
+     "explanation": "Limpio con grano y corchea con puntillo al tempo: arpegios que se responden solos.",
+     "use_capture": true,
+     "capture": "Fender Super Reverb",
+     "cab_ir": "",
+     "amp_on": true,
+     "amp_tone": {
+      "volume": 0,
+      "bass": 0,
+      "mid": 0,
+      "treble": 0,
+      "presence": 0,
+      "drive": -20
+     },
+     "pre": [
+      {
+       "type": "gate",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "umbral_db",
+         "value": -56
+        },
+        {
+         "name": "release_ms",
+         "value": 150
+        }
+       ]
+      },
+      {
+       "type": "comp",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "umbral_db",
+         "value": -21
+        },
+        {
+         "name": "ratio_x10",
+         "value": 30
+        },
+        {
+         "name": "nivel_db",
+         "value": 3
+        }
+       ]
+      },
+      {
+       "type": "klon",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "ganancia_pct",
+         "value": 12
+        },
+        {
+         "name": "nivel_db",
+         "value": 0
+        },
+        {
+         "name": "mezcla_pct",
+         "value": 60
+        }
+       ]
+      }
+     ],
+     "post": [
+      {
+       "type": "delay",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "sync",
+         "value": 2
+        },
+        {
+         "name": "realim_pct",
+         "value": 30
+        },
+        {
+         "name": "mezcla_pct",
+         "value": 28
+        },
+        {
+         "name": "amort_pct",
+         "value": 45
+        },
+        {
+         "name": "lowcut_hz",
+         "value": 200
+        }
+       ]
+      },
+      {
+       "type": "plate",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "decay_pct",
+         "value": 45
+        },
+        {
+         "name": "mezcla_pct",
+         "value": 16
+        }
+       ]
+      }
+     ],
+     "gain_in_db": 0,
+     "gain_out_db": 0,
+     "tempo_bpm": 120,
+     "color": "#4fc3f7",
+     "scenes": []
+    },
+    {
+     "name": "Worship Coro",
+     "explanation": "Crunch abierto para el coro: Bassman con Blues Driver suave y eco corto.",
+     "use_capture": true,
+     "capture": "Fender Tweed Bassman",
+     "cab_ir": "",
+     "amp_on": true,
+     "amp_tone": {
+      "volume": 0,
+      "bass": -10,
+      "mid": 0,
+      "treble": 0,
+      "presence": 0,
+      "drive": 0
+     },
+     "pre": [
+      {
+       "type": "gate",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "umbral_db",
+         "value": -56
+        }
+       ]
+      },
+      {
+       "type": "bd2",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "drive_pct",
+         "value": 20
+        },
+        {
+         "name": "tono_pct",
+         "value": 50
+        },
+        {
+         "name": "nivel_db",
+         "value": -1
+        }
+       ]
+      }
+     ],
+     "post": [
+      {
+       "type": "delay",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "sync",
+         "value": 2
+        },
+        {
+         "name": "realim_pct",
+         "value": 24
+        },
+        {
+         "name": "mezcla_pct",
+         "value": 16
+        },
+        {
+         "name": "amort_pct",
+         "value": 50
+        },
+        {
+         "name": "lowcut_hz",
+         "value": 200
+        }
+       ]
+      },
+      {
+       "type": "reverb2",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "tamano_pct",
+         "value": 50
+        },
+        {
+         "name": "decay_pct",
+         "value": 40
+        },
+        {
+         "name": "mezcla_pct",
+         "value": 14
+        }
+       ]
+      }
+     ],
+     "gain_in_db": 0,
+     "gain_out_db": 0,
+     "tempo_bpm": 120,
+     "color": "#ffb74d",
+     "scenes": []
+    },
+    {
+     "name": "Worship Crescendo",
+     "explanation": "El final que crece: Plexi con Klon, delay al tempo y hall grande.",
+     "use_capture": true,
+     "capture": "Marshall JTM-100 Crunch",
+     "cab_ir": "",
+     "amp_on": true,
+     "amp_tone": {
+      "volume": 10,
+      "bass": -15,
+      "mid": 0,
+      "treble": 0,
+      "presence": 0,
+      "drive": -40
+     },
+     "pre": [
+      {
+       "type": "gate",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "umbral_db",
+         "value": -56
+        }
+       ]
+      },
+      {
+       "type": "klon",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "ganancia_pct",
+         "value": 15
+        },
+        {
+         "name": "nivel_db",
+         "value": 2
+        }
+       ]
+      }
+     ],
+     "post": [
+      {
+       "type": "delay",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "sync",
+         "value": 2
+        },
+        {
+         "name": "realim_pct",
+         "value": 32
+        },
+        {
+         "name": "mezcla_pct",
+         "value": 22
+        },
+        {
+         "name": "amort_pct",
+         "value": 50
+        },
+        {
+         "name": "lowcut_hz",
+         "value": 200
+        }
+       ]
+      },
+      {
+       "type": "reverb2",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "tamano_pct",
+         "value": 70
+        },
+        {
+         "name": "decay_pct",
+         "value": 60
+        },
+        {
+         "name": "mezcla_pct",
+         "value": 20
+        }
+       ]
+      }
+     ],
+     "gain_in_db": 0,
+     "gain_out_db": 0,
+     "tempo_bpm": 120,
+     "color": "#ab47bc",
+     "scenes": []
+    }
+   ]
+  },
+  {
+   "name": "AMP EXTRA · Jazz",
+   "desc": "Jazz: limpio redondo de caja, chorus de los 80, fusión con drive suave y solo de fusión (la app descarga los que falten).",
+   "presets": [
+    {
+     "name": "Jazz Redondo",
+     "explanation": "Limpio oscuro para acordes y walking: agudos bajos, casi sin ambiente.",
+     "use_capture": true,
+     "capture": "Fender Super Reverb",
+     "cab_ir": "",
+     "amp_on": true,
+     "amp_tone": {
+      "volume": 0,
+      "bass": 0,
+      "mid": 0,
+      "treble": -35,
+      "presence": -20,
+      "drive": -70
+     },
+     "pre": [
+      {
+       "type": "gate",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "umbral_db",
+         "value": -62
+        },
+        {
+         "name": "release_ms",
+         "value": 300
+        }
+       ]
+      },
+      {
+       "type": "comp",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "umbral_db",
+         "value": -22
+        },
+        {
+         "name": "ratio_x10",
+         "value": 20
+        },
+        {
+         "name": "nivel_db",
+         "value": 1
+        }
+       ]
+      }
+     ],
+     "post": [
+      {
+       "type": "hybrid",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "tamano_pct",
+         "value": 25
+        },
+        {
+         "name": "mezcla_pct",
+         "value": 10
+        }
+       ]
+      }
+     ],
+     "gain_in_db": 0,
+     "gain_out_db": 0,
+     "tempo_bpm": 120,
+     "color": "#4fc3f7",
+     "scenes": []
+    },
+    {
+     "name": "Jazz Chorus 80",
+     "explanation": "Limpio con chorus ancho y plate: baladas y comping de los 80.",
+     "use_capture": true,
+     "capture": "Fender Super Reverb",
+     "cab_ir": "",
+     "amp_on": true,
+     "amp_tone": {
+      "volume": 0,
+      "bass": 0,
+      "mid": 0,
+      "treble": -10,
+      "presence": 0,
+      "drive": -60
+     },
+     "pre": [
+      {
+       "type": "gate",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "umbral_db",
+         "value": -62
+        },
+        {
+         "name": "release_ms",
+         "value": 300
+        }
+       ]
+      },
+      {
+       "type": "comp",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "umbral_db",
+         "value": -21
+        },
+        {
+         "name": "ratio_x10",
+         "value": 30
+        },
+        {
+         "name": "nivel_db",
+         "value": 3
+        }
+       ]
+      }
+     ],
+     "post": [
+      {
+       "type": "chorus",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "vel_chz",
+         "value": 55
+        },
+        {
+         "name": "prof_pct",
+         "value": 35
+        },
+        {
+         "name": "mezcla_pct",
+         "value": 32
+        }
+       ]
+      },
+      {
+       "type": "plate",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "decay_pct",
+         "value": 40
+        },
+        {
+         "name": "mezcla_pct",
+         "value": 16
+        }
+       ]
+      }
+     ],
+     "gain_in_db": 0,
+     "gain_out_db": 0,
+     "tempo_bpm": 120,
+     "color": "#26c6da",
+     "scenes": []
+    },
+    {
+     "name": "Fusion Crunch",
+     "explanation": "Drive suave que deja oír todas las notas del acorde: Klon mezclado con el limpio.",
+     "use_capture": true,
+     "capture": "Fender Tweed Bassman",
+     "cab_ir": "",
+     "amp_on": true,
+     "amp_tone": {
+      "volume": 0,
+      "bass": 0,
+      "mid": 0,
+      "treble": -15,
+      "presence": 0,
+      "drive": -30
+     },
+     "pre": [
+      {
+       "type": "gate",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "umbral_db",
+         "value": -56
+        }
+       ]
+      },
+      {
+       "type": "klon",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "ganancia_pct",
+         "value": 22
+        },
+        {
+         "name": "nivel_db",
+         "value": 1
+        },
+        {
+         "name": "mezcla_pct",
+         "value": 55
+        }
+       ]
+      }
+     ],
+     "post": [
+      {
+       "type": "hybrid",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "tamano_pct",
+         "value": 30
+        },
+        {
+         "name": "mezcla_pct",
+         "value": 12
+        }
+       ]
+      }
+     ],
+     "gain_in_db": 0,
+     "gain_out_db": 0,
+     "tempo_bpm": 120,
+     "color": "#ffb74d",
+     "scenes": []
+    },
+    {
+     "name": "Fusion Solo",
+     "explanation": "Solo líquido: Jubilee con la entrada reducida, compresor, delay y plate.",
+     "use_capture": true,
+     "capture": "Marshall Jubilee Drive",
+     "cab_ir": "",
+     "amp_on": true,
+     "amp_tone": {
+      "volume": 10,
+      "bass": 0,
+      "mid": 10,
+      "treble": -20,
+      "presence": 0,
+      "drive": -80
+     },
+     "pre": [
+      {
+       "type": "gate",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "umbral_db",
+         "value": -62
+        }
+       ]
+      },
+      {
+       "type": "comp",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "umbral_db",
+         "value": -21
+        },
+        {
+         "name": "ratio_x10",
+         "value": 30
+        },
+        {
+         "name": "nivel_db",
+         "value": 2
+        }
+       ]
+      }
+     ],
+     "post": [
+      {
+       "type": "delay",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "tiempo_ms",
+         "value": 380
+        },
+        {
+         "name": "realim_pct",
+         "value": 28
+        },
+        {
+         "name": "mezcla_pct",
+         "value": 20
+        },
+        {
+         "name": "amort_pct",
+         "value": 50
+        },
+        {
+         "name": "lowcut_hz",
+         "value": 200
+        }
+       ]
+      },
+      {
+       "type": "plate",
+       "on": true,
+       "branch": "",
+       "branch_db": 0,
+       "params": [
+        {
+         "name": "decay_pct",
+         "value": 40
+        },
+        {
+         "name": "mezcla_pct",
+         "value": 14
+        },
+        {
+         "name": "predelay_ms",
+         "value": 60
+        }
+       ]
+      }
+     ],
+     "gain_in_db": 0,
+     "gain_out_db": 0,
+     "tempo_bpm": 120,
+     "color": "#ab47bc",
+     "scenes": []
+    }
+   ]
+  },
+  {
    "name": "AMP EXTRA · Fender",
    "desc": "Amplis Fender: Super Reverb y Tweed Bassman, de limpio con chorus a blues saturado (la app descarga los que falten).",
    "presets": [
