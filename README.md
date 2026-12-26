@@ -4,6 +4,8 @@
 
 # Tank-G Control Center
 
+**Español** · [English](README.en.md)
+
 **Tu M-VAVE Tank-G, a otro nivel: edita, organiza y descubre sonidos desde el computador o el teléfono.**
 
 [![Última versión](https://img.shields.io/github/v/release/Dotngnix/tankrig?label=versi%C3%B3n&style=flat-square&color=ff7a1a)](https://github.com/Dotngnix/tankrig/releases/latest)
@@ -43,7 +45,7 @@ una pantalla completa para ella:
 
 - 🎛️ **Ves y editas todo**: una pedalera virtual igual al panel real, o la cadena completa de efectos si
   usas el firmware **UltraRig**.
-- 🎸 **Más de 700 sonidos listos**: bandas, estilos y tipos de guitarra, con un clic a la pedalera.
+- 🎸 **Más de 900 sonidos listos**: bandas, estilos y tipos de guitarra, con un clic a la pedalera.
 - 🔊 **Amplis reales gratis (AMP EXTRA)**: capturas NAM de TONE3000 que la app descarga, convierte y sube.
 - 🤖 **Crea con IA**: describe el sonido que buscas y la app arma el preset.
 - 🎤 **Lista para tocar en vivo**: setlists, modo escenario, afinador y metrónomo.
@@ -56,14 +58,15 @@ una pantalla completa para ella:
 </tr>
 </table>
 
-## ✨ Lo nuevo · v1.26.0
+## ✨ Lo nuevo · v1.27.0
 
-**Dos cadenas a la vez y más amplis para tu UltraRig.**
+**La app completa, ahora también en inglés.**
 
-- **Dos cadenas en paralelo**: 20 presets con dos amplis, dos pedaleras, o el eco y la reverb por separado.
-- **15 amplis y 8 gabinetes** recomendados: se suman Vox AC30, JCM800, JC-120, Soldano, 5150, Diezel y Two-Rock.
-- **Presets en línea ordenados** por instrumento, estilo y ampli.
-- **«Volver a 1A»** para comparar dos presets, y **UltraRig en Google Drive** (1.25).
+- **Español o inglés**: te lo pregunta la primera vez y lo cambias abajo en el Menú.
+- **84 presets nuevos en línea**, ordenados por grupo, estilo, guitarra, bajo, acústica y ampli.
+- **Muchos pedales en paralelo**: la señal se divide antes y después del ampli.
+- **«Importar archivos…»**: todos tus amplis y gabinetes en un solo ZIP.
+- **Actualización obligatoria**: la app la pide al abrir y se instala sola.
 
 ![Metrónomo, afinador y Crear con IA](img/desktop-tools.png)
 
@@ -91,8 +94,8 @@ Los presets se ajustan con un modelo por computador, así que tu oído manda: mu
 > capturas NAM, es decir, amplificadores reales capturados por la comunidad. La app los busca en TONE3000,
 > los convierte al formato del pedal y los sube. Tú solo apruebas con tu cuenta gratis.
 
-- **20 bancos AMP EXTRA (80 presets)** por marca (Fender, Marshall, Mesa, Orange, Friedman, Ampeg) y por
-  guitarra (Strat, Les Paul, Telecaster, SG, semihueca, offset, PRS, 7 cuerdas y bajo) y por género (blues, metal, worship y jazz).
+- **32 bancos AMP EXTRA (128 presets)** por marca (Fender, Marshall, Vox, Mesa, Orange, Friedman, Ampeg…), por
+  guitarra (Strat, Les Paul, Telecaster, SG, semihueca, offset, PRS, 7 cuerdas y bajo) y por estilo (blues, jazz, funk, country, worship, metal…).
 - **«Descargar AMP EXTRA»** baja de una vez los amplis que le faltan a un banco.
 - **Cada preset elige su ampli y su gabinete** al cargarse.
 - **Sube tus propias capturas `.nam` e IR `.wav`**, varias a la vez.
@@ -165,7 +168,7 @@ Toca cada sección para ver el detalle.
 </details>
 
 <details>
-<summary><b>📚 Biblioteca de sonidos</b>: más de 700 presets y bancos nuevos sin actualizar</summary>
+<summary><b>📚 Biblioteca de sonidos</b>: más de 900 presets y bancos nuevos sin actualizar</summary>
 <br>
 
 - **Más de 600 presets de bandas y estilos** (limpio, rítmica, variante y solo por banda).
@@ -303,5 +306,6 @@ También ayuda mucho ⭐ **darle una estrella** a este repositorio y **compartir
 
 <div align="center"><sub>
 Proyecto independiente, sin relación con M-VAVE, UltraRig ni TONE3000; las marcas pertenecen a sus dueños.
+· Creado por <a href="https://github.com/Dotngnix">dotnginx</a>
 · <a href="PRIVACY.md">Privacidad</a> · <a href="TERMS.md">Términos</a> · <a href="SECURITY.md">Seguridad</a>
 </sub></div>
